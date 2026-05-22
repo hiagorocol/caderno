@@ -7,9 +7,9 @@ data_criacao: 2025-10-30
 tags: [A, workflow, meta, zettelkasten]
 conexoes_ascendentes: []
 conexoes_relacionadas:
-  - [[A.02 Glossário multilíngue (PT-EN-ES-DE)]]
-  - [[A.03 Método dialético]]
-  - [[I.01 Mapa de argumentos]]
+  - [[A/A.02 Glossário multilíngue (PT-EN-ES-DE)]]
+  - [[A/A.03 Método dialético]]
+  - [[I/I.01 Mapa de argumentos]]
 conexoes_descendentes: []
 ---
 
@@ -79,7 +79,7 @@ Localização: `2 - Source Material/Fichamentos/`
 
 ### 2. FICHAMENTO → NOTA PERMANENTE
 ```
-Fichamento → Nota permanente em 4 - Zettelkasten/ (todos os blocos do Zettelkasten)
+Fichamento → Nota permanente em  (todos os blocos do Zettelkasten)
                 ↓
            Conexões ↑↔↓ com outras notas
 ```
@@ -90,7 +90,7 @@ Como criar nota permanente:
 - Crítico: estabeleça ao menos duas conexões (↑ mais abstrata, ↔ relacionada, ↓ mais concreta)
 - Diferença chave: fichamento registra o que o autor disse; a nota permanente desenvolve o que você pensa
 
-Localização: `4 - Zettelkasten/` (cada bloco tem sua subpasta de letra única: A, B, C, D, E, F, G, H, I, J)
+Localização: `` (cada bloco tem sua subpasta de letra única: A, B, C, D, E, F, G, H, I, J)
 
 ---
 
@@ -156,7 +156,7 @@ G (teorias) — atravessa todos
 2 - Source Material/ → FICHAMENTOS ficam aqui
    └── Fichamentos/  → Organizar por autor ou por bloco (sua escolha)
 3 - Index/           → MOC.md fica aqui + trilhas de leitura
-4 - Zettelkasten/    → NOTAS PERMANENTES (todos os blocos: A–J)
+    → NOTAS PERMANENTES (todos os blocos: A–J)
    ├── A/
    ├── B/
    ├── C/
@@ -318,9 +318,9 @@ Certo: criar versão inicial, marcar status "em-desenvolvimento", refinar depois
 Esta nota é infraestrutural; não há notas mais abstratas no sentido categorial. A articulação metodológica substantiva está em A.03.
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/A/A.02 Glossário multilíngue (PT-EN-ES-DE)]]: termos técnicos do sistema.
-- [[4 - Zettelkasten/A/A.03 Método dialético]]: a operação metodológica que o sistema materializa.
-- [[4 - Zettelkasten/I/I.01 Mapa de argumentos]]: planejamento de escrita.
+- [[A/A.02 Glossário multilíngue (PT-EN-ES-DE)]]: termos técnicos do sistema.
+- [[A/A.03 Método dialético]]: a operação metodológica que o sistema materializa.
+- [[I/I.01 Mapa de argumentos]]: planejamento de escrita.
 
 ### ↓ Manifestações práticas
 - Todos os blocos B–G aplicam este workflow.

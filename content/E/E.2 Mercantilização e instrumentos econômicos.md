@@ -6,23 +6,23 @@ status: rascunho
 data_criacao: 2026-05-09
 tags: [RamoIII, mercantilizacao, commodity-form, mercado-de-carbono, PSA, REDD, financeirizacao-verde, commodity-form-approach]
 conexoes_ascendentes:
-  - [[C.01 Forma jurídica, propriedade; contrato; personalidade]]
-  - [[C.04 Dinheiro, crédito; finança como forma social]]
-  - [[B.02 Mercadoria; dinheiro; capital (circuitos)]]
-  - [[B.05 Ruptura metabólica — dedução e limites]]
-  - [[D.02 Financeirização (pós-1980)]]
+  - [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]]
+  - [[C/C.04 Dinheiro, crédito; finança como forma social]]
+  - [[B/B.02 Mercadoria; dinheiro; capital (circuitos)]]
+  - [[B/B.05 Ruptura metabólica — dedução e limites]]
+  - [[D/D.02 Financeirização (pós-1980)]]
 conexoes_relacionadas:
-  - [[E.1 Regulação estatal por comando-e-controle]]
-  - [[E.3 Governança corporativa e disclosure]]
-  - [[E.4 Judicialização e responsabilização]]
-  - [[E.5 Governança internacional e participação]]
+  - [[E/E.1 Regulação estatal por comando-e-controle]]
+  - [[E/E.3 Governança corporativa e disclosure]]
+  - [[E/E.4 Judicialização e responsabilização]]
+  - [[E/E.5 Governança internacional e participação]]
 conexoes_descendentes:
-  - [[F.1 Território e recursos naturais]]
-  - [[F.2 Energia, carbono e clima]]
-  - [[G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]
-  - [[G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]
-  - [[G.80 Violência lenta & zonas de sacrifício]]
-  - [[H.02 Corpus jurídico-documental (protocolo de extração)]]
+  - [[F/F.1 Território e recursos naturais]]
+  - [[F/F.2 Energia, carbono e clima]]
+  - [[G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]
+  - [[G/G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]
+  - [[G/G.80 Violência lenta & zonas de sacrifício]]
+  - [[H/H.02 Corpus jurídico-documental (protocolo de extração)]]
 ---
 
 # E.2 Mercantilização e instrumentos econômicos
@@ -79,22 +79,22 @@ A tensão preservada na nota é tripla. Primeiro, instrumentos econômicos como 
 ## Conexões
 
 ### ↑ Fundamentação
-- [[4 - Zettelkasten/C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: a forma jurídica como homologia da forma-mercadoria que a mercantilização ambiental opera.
-- [[4 - Zettelkasten/C/C.04 Dinheiro, crédito; finança como forma social]]: a finança como forma social cuja face contemporânea articula a financeirização verde.
-- [[4 - Zettelkasten/B/B.02 Mercadoria; dinheiro; capital (circuitos)]]: a forma-mercadoria cuja extensão à ecologia é a operação central.
-- [[4 - Zettelkasten/B/B.05 Ruptura metabólica — dedução e limites]]: a ruptura cuja gestão por mercantilização é o dispositivo aqui tematizado.
-- [[4 - Zettelkasten/D/D.02 Financeirização (pós-1980)]]: a financeirização contemporânea cuja face ecológica é a financeirização verde.
+- [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: a forma jurídica como homologia da forma-mercadoria que a mercantilização ambiental opera.
+- [[C/C.04 Dinheiro, crédito; finança como forma social]]: a finança como forma social cuja face contemporânea articula a financeirização verde.
+- [[B/B.02 Mercadoria; dinheiro; capital (circuitos)]]: a forma-mercadoria cuja extensão à ecologia é a operação central.
+- [[B/B.05 Ruptura metabólica — dedução e limites]]: a ruptura cuja gestão por mercantilização é o dispositivo aqui tematizado.
+- [[D/D.02 Financeirização (pós-1980)]]: a financeirização contemporânea cuja face ecológica é a financeirização verde.
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/E/E.1 Regulação estatal por comando-e-controle]]: a base regulatória sobre a qual os instrumentos econômicos operam.
-- [[4 - Zettelkasten/E/E.3 Governança corporativa e disclosure]]: as certificadoras privadas e os esquemas voluntários como faces convergentes.
-- [[4 - Zettelkasten/E/E.4 Judicialização e responsabilização]]: o REDD jurisdicional e os contratos de *offset* envolvem litigância.
-- [[4 - Zettelkasten/E/E.5 Governança internacional e participação]]: o regime climático internacional como arquitetura da mercantilização.
+- [[E/E.1 Regulação estatal por comando-e-controle]]: a base regulatória sobre a qual os instrumentos econômicos operam.
+- [[E/E.3 Governança corporativa e disclosure]]: as certificadoras privadas e os esquemas voluntários como faces convergentes.
+- [[E/E.4 Judicialização e responsabilização]]: o REDD jurisdicional e os contratos de *offset* envolvem litigância.
+- [[E/E.5 Governança internacional e participação]]: o regime climático internacional como arquitetura da mercantilização.
 
 ### ↓ Manifestações concretas
-- [[4 - Zettelkasten/F/F.1 Território e recursos naturais]]: *green grabbing* e apropriação territorial sob mercantilização ambiental.
-- [[4 - Zettelkasten/F/F.2 Energia, carbono e clima]]: mercados de carbono e instrumentos climáticos como aplicação ao domínio energia-clima.
-- [[4 - Zettelkasten/G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]: mercantilização como mecanismo Norte-Sul de transferência ecológica.
-- [[4 - Zettelkasten/G/G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]: mercantilização como modo de evasão da responsabilidade climática diferenciada.
-- [[4 - Zettelkasten/G/G.80 Violência lenta & zonas de sacrifício]]: REDD+ e *green grabbing* como modalidades contemporâneas de violência lenta.
-- [[4 - Zettelkasten/H/H.02 Corpus jurídico-documental (protocolo de extração)]]: corpus normativo (Lei 15.042/2024, Lei 14.119/2021, Acordo de Paris artigo 6, regulações EU ETS).
+- [[F/F.1 Território e recursos naturais]]: *green grabbing* e apropriação territorial sob mercantilização ambiental.
+- [[F/F.2 Energia, carbono e clima]]: mercados de carbono e instrumentos climáticos como aplicação ao domínio energia-clima.
+- [[G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]: mercantilização como mecanismo Norte-Sul de transferência ecológica.
+- [[G/G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]: mercantilização como modo de evasão da responsabilidade climática diferenciada.
+- [[G/G.80 Violência lenta & zonas de sacrifício]]: REDD+ e *green grabbing* como modalidades contemporâneas de violência lenta.
+- [[H/H.02 Corpus jurídico-documental (protocolo de extração)]]: corpus normativo (Lei 15.042/2024, Lei 14.119/2021, Acordo de Paris artigo 6, regulações EU ETS).

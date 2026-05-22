@@ -6,23 +6,23 @@ status: rascunho
 data_criacao: 2026-05-09
 tags: [RamoIII, judicializacao, litigio-climatico, responsabilizacao, rights-of-nature, ISDS, ISDS-arbitragem, violencia-juridica]
 conexoes_ascendentes:
-  - [[C.01 Forma jurídica, propriedade; contrato; personalidade]]
-  - [[C.02 Estado (escolas contemporâneas)]]
-  - [[C.05 Mercado mundial]]
-  - [[B.05 Ruptura metabólica — dedução e limites]]
+  - [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]]
+  - [[C/C.02 Estado (escolas contemporâneas)]]
+  - [[C/C.05 Mercado mundial]]
+  - [[B/B.05 Ruptura metabólica — dedução e limites]]
 conexoes_relacionadas:
-  - [[E.1 Regulação estatal por comando-e-controle]]
-  - [[E.2 Mercantilização e instrumentos econômicos]]
-  - [[E.3 Governança corporativa e disclosure]]
-  - [[E.5 Governança internacional e participação]]
+  - [[E/E.1 Regulação estatal por comando-e-controle]]
+  - [[E/E.2 Mercantilização e instrumentos econômicos]]
+  - [[E/E.3 Governança corporativa e disclosure]]
+  - [[E/E.5 Governança internacional e participação]]
 conexoes_descendentes:
-  - [[F.1 Território e recursos naturais]]
-  - [[F.2 Energia, carbono e clima]]
-  - [[F.3 Resíduos, poluição e urbanização]]
-  - [[G.20 Racismo ambiental & justiça ambiental crítica]]
-  - [[G.60 Ecologia decolonial & colonialismo ambiental]]
-  - [[G.70 Ecologismo dos pobres & conflitos territoriais]]
-  - [[H.02 Corpus jurídico-documental (protocolo de extração)]]
+  - [[F/F.1 Território e recursos naturais]]
+  - [[F/F.2 Energia, carbono e clima]]
+  - [[F/F.3 Resíduos, poluição e urbanização]]
+  - [[G/G.20 Racismo ambiental & justiça ambiental crítica]]
+  - [[G/G.60 Ecologia decolonial & colonialismo ambiental]]
+  - [[G/G.70 Ecologismo dos pobres & conflitos territoriais]]
+  - [[H/H.02 Corpus jurídico-documental (protocolo de extração)]]
 ---
 
 # E.4 Judicialização e responsabilização
@@ -91,22 +91,22 @@ A tensão preservada na nota é tripla. Primeiro, judicialização como espaço 
 ## Conexões
 
 ### ↑ Fundamentação
-- [[4 - Zettelkasten/C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: a forma jurídica cuja face processual é a judicialização e cuja face proprietária é o que os RoN questionam.
-- [[4 - Zettelkasten/C/C.02 Estado (escolas contemporâneas)]]: o Estado cuja função jurisdicional é o terreno da judicialização.
-- [[4 - Zettelkasten/C/C.05 Mercado mundial]]: a arquitetura internacional dos investimentos cuja face é o ISDS.
-- [[4 - Zettelkasten/B/B.05 Ruptura metabólica — dedução e limites]]: a ruptura cuja responsabilização processual é tematizada.
+- [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: a forma jurídica cuja face processual é a judicialização e cuja face proprietária é o que os RoN questionam.
+- [[C/C.02 Estado (escolas contemporâneas)]]: o Estado cuja função jurisdicional é o terreno da judicialização.
+- [[C/C.05 Mercado mundial]]: a arquitetura internacional dos investimentos cuja face é o ISDS.
+- [[B/B.05 Ruptura metabólica — dedução e limites]]: a ruptura cuja responsabilização processual é tematizada.
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/E/E.1 Regulação estatal por comando-e-controle]]: a litigância opera frequentemente sobre o descumprimento da regulação estatal.
-- [[4 - Zettelkasten/E/E.2 Mercantilização e instrumentos econômicos]]: contratos de *offset* privado e REDD jurisdicional envolvem litigância.
-- [[4 - Zettelkasten/E/E.3 Governança corporativa e disclosure]]: litigância climática contra empresas opera sobre compromissos de *disclosure* e diligência devida.
-- [[4 - Zettelkasten/E/E.5 Governança internacional e participação]]: o regime climático internacional opera com instâncias que se aproximam da função jurisdicional (ITLOS, CIJ).
+- [[E/E.1 Regulação estatal por comando-e-controle]]: a litigância opera frequentemente sobre o descumprimento da regulação estatal.
+- [[E/E.2 Mercantilização e instrumentos econômicos]]: contratos de *offset* privado e REDD jurisdicional envolvem litigância.
+- [[E/E.3 Governança corporativa e disclosure]]: litigância climática contra empresas opera sobre compromissos de *disclosure* e diligência devida.
+- [[E/E.5 Governança internacional e participação]]: o regime climático internacional opera com instâncias que se aproximam da função jurisdicional (ITLOS, CIJ).
 
 ### ↓ Manifestações concretas
-- [[4 - Zettelkasten/F/F.1 Território e recursos naturais]]: judicialização de conflitos fundiários e mineração.
-- [[4 - Zettelkasten/F/F.2 Energia, carbono e clima]]: litigância climática estratégica.
-- [[4 - Zettelkasten/F/F.3 Resíduos, poluição e urbanização]]: responsabilização por danos urbanos e poluição.
-- [[4 - Zettelkasten/G/G.20 Racismo ambiental & justiça ambiental crítica]]: judicialização do racismo ambiental nos Estados Unidos e no Brasil.
-- [[4 - Zettelkasten/G/G.60 Ecologia decolonial & colonialismo ambiental]]: RoN articulados a cosmologias indígenas.
-- [[4 - Zettelkasten/G/G.70 Ecologismo dos pobres & conflitos territoriais]]: criminalização de defensores ambientais e judicialização da resistência.
-- [[4 - Zettelkasten/H/H.02 Corpus jurídico-documental (protocolo de extração)]]: jurisprudência sistematizada (Sabin Center, LSE, casos brasileiros).
+- [[F/F.1 Território e recursos naturais]]: judicialização de conflitos fundiários e mineração.
+- [[F/F.2 Energia, carbono e clima]]: litigância climática estratégica.
+- [[F/F.3 Resíduos, poluição e urbanização]]: responsabilização por danos urbanos e poluição.
+- [[G/G.20 Racismo ambiental & justiça ambiental crítica]]: judicialização do racismo ambiental nos Estados Unidos e no Brasil.
+- [[G/G.60 Ecologia decolonial & colonialismo ambiental]]: RoN articulados a cosmologias indígenas.
+- [[G/G.70 Ecologismo dos pobres & conflitos territoriais]]: criminalização de defensores ambientais e judicialização da resistência.
+- [[H/H.02 Corpus jurídico-documental (protocolo de extração)]]: jurisprudência sistematizada (Sabin Center, LSE, casos brasileiros).

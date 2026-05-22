@@ -5,9 +5,9 @@ bloco: A
 status: rascunho
 data_criacao: 2026-05-15
 tags: [A, metodo, NML, neue-marx-lektuere, wertformanalyse, backhaus, heinrich, fausto, goncalves-leite]
-conexoes_ascendentes: "[[A.01]], [[A.02]], [[A.03]], [[A.04]], [[A.05]], [[A.06]]"
-conexoes_relacionadas: "[[B.01]], [[B.05]], [[B.06]], [[B.90]]"
-conexoes_descendentes: "[[C.01]], [[C.02]], [[C.04]], [[C.05]], [[D.04]]"
+conexoes_ascendentes: "[[A/A.01]], [[A/A.02]], [[A/A.03]], [[A/A.04]], [[A/A.05]], [[A/A.06]]"
+conexoes_relacionadas: "[[B/B.01]], [[B/B.05]], [[B/B.06]], [[B/B.90]]"
+conexoes_descendentes: "[[C/C.01]], [[C/C.02]], [[C/C.04]], [[C/C.05]], [[D/D.04]]"
 ---
 
 # A.07 NML como matriz metodológica
@@ -55,22 +55,22 @@ A NML organiza-se em torno de duas tensões distintivas que esta nota preserva, 
 ## Conexões
 
 ### ↑ Fundamentação
-- [[4 - Zettelkasten/A/A.01 Como funciona este sistema]]: o workflow do Zettelkasten cuja operação cotidiana materializa o trabalho NML.
-- [[4 - Zettelkasten/A/A.02 Glossário multilíngue (PT-EN-ES-DE)]]: o registro lexical dos termos técnicos da NML (Wert, Wertform, Geltung, Darstellung, Forschung) nas quatro línguas mobilizadas.
-- [[4 - Zettelkasten/A/A.03 Método dialético]]: a operação metodológica geral cuja matriz contemporânea é a NML.
-- [[4 - Zettelkasten/A/A.04 Níveis de abstração]]: a organização dos níveis articulada pela tradição NML em chave de determinações reflexivas.
-- [[4 - Zettelkasten/A/A.05 Forschung e Darstellung]]: a distinção investigação/exposição como núcleo metodológico densificado pela NML.
-- [[4 - Zettelkasten/A/A.06 Crítica imanente]]: a operação crítica articulada pela NML em continuidade com a tradição frankfurtiana.
+- [[A/A.01 Como funciona este sistema]]: o workflow do Zettelkasten cuja operação cotidiana materializa o trabalho NML.
+- [[A/A.02 Glossário multilíngue (PT-EN-ES-DE)]]: o registro lexical dos termos técnicos da NML (Wert, Wertform, Geltung, Darstellung, Forschung) nas quatro línguas mobilizadas.
+- [[A/A.03 Método dialético]]: a operação metodológica geral cuja matriz contemporânea é a NML.
+- [[A/A.04 Níveis de abstração]]: a organização dos níveis articulada pela tradição NML em chave de determinações reflexivas.
+- [[A/A.05 Forschung e Darstellung]]: a distinção investigação/exposição como núcleo metodológico densificado pela NML.
+- [[A/A.06 Crítica imanente]]: a operação crítica articulada pela NML em continuidade com a tradição frankfurtiana.
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/B/B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]: a forma-valor como objeto central da *Wertformanalyse* da NML.
-- [[4 - Zettelkasten/B/B.05 Ruptura metabólica — dedução e limites]]: a operação concreta de dedução categorial articulada à NML aplicada à ecologia.
-- [[4 - Zettelkasten/B/B.06 Reprodução ampliada (esquemas)]]: a reprodução ampliada como categoria articulada pela NML às quatro faces da reprodução.
-- [[4 - Zettelkasten/B/B.90 Síntese B]]: a síntese do bloco B em que a operação NML é sistematizada.
+- [[B/B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]: a forma-valor como objeto central da *Wertformanalyse* da NML.
+- [[B/B.05 Ruptura metabólica — dedução e limites]]: a operação concreta de dedução categorial articulada à NML aplicada à ecologia.
+- [[B/B.06 Reprodução ampliada (esquemas)]]: a reprodução ampliada como categoria articulada pela NML às quatro faces da reprodução.
+- [[B/B.90 Síntese B]]: a síntese do bloco B em que a operação NML é sistematizada.
 
 ### ↓ Manifestações concretas
-- [[4 - Zettelkasten/C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: a forma jurídica como aplicação NML à crítica do direito, em recusa explícita da via Pachukanis-Mascaro/USP.
-- [[4 - Zettelkasten/C/C.02 Estado (escolas contemporâneas)]]: o Estado capitalista como aplicação NML em diálogo com a *Staatsableitung*.
-- [[4 - Zettelkasten/C/C.04 Dinheiro, crédito; finança como forma social]]: a finança como aplicação da leitura monetária heinrichiana do valor.
-- [[4 - Zettelkasten/C/C.05 Mercado mundial]]: o mercado mundial como aplicação NML em escala internacional.
-- [[4 - Zettelkasten/D/D.04 Periodizações da crise]]: a periodização histórica como articulação NML entre dialética categorial e história concreta.
+- [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: a forma jurídica como aplicação NML à crítica do direito, em recusa explícita da via Pachukanis-Mascaro/USP.
+- [[C/C.02 Estado (escolas contemporâneas)]]: o Estado capitalista como aplicação NML em diálogo com a *Staatsableitung*.
+- [[C/C.04 Dinheiro, crédito; finança como forma social]]: a finança como aplicação da leitura monetária heinrichiana do valor.
+- [[C/C.05 Mercado mundial]]: o mercado mundial como aplicação NML em escala internacional.
+- [[D/D.04 Periodizações da crise]]: a periodização histórica como articulação NML entre dialética categorial e história concreta.

@@ -5,9 +5,9 @@ bloco: B
 status: rascunho
 data_criacao: 2026-05-15
 tags: [B, expropriacao, acumulacao-primitiva, despossessao, landnahme, NLM, RamoI]
-conexoes_ascendentes: "[[B.01]], [[B.02]], [[B.03]]"
-conexoes_relacionadas: "[[B.05]], [[B.06]], [[C.01]], [[C.02]]"
-conexoes_descendentes: "[[D.02]], [[D.03]], [[D.05]], [[F.1]], [[G.20]], [[G.30]], [[G.60]], [[G.70]]"
+conexoes_ascendentes: "[[B/B.01]], [[B/B.02]], [[B/B.03]]"
+conexoes_relacionadas: "[[B/B.05]], [[B/B.06]], [[C/C.01]], [[C/C.02]]"
+conexoes_descendentes: "[[D/D.02]], [[D/D.03]], [[D/D.05]], [[F/F.1]], [[G/G.20]], [[G/G.30]], [[G/G.60]], [[G/G.70]]"
 ---
 
 # B.07 Expropriação como categoria
@@ -56,13 +56,13 @@ A literatura sobre expropriação organiza-se em torno de três tensões que est
 ## Conexões
 
 ### ↑ Fundamentação
-- [[4 - Zettelkasten/B/B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]: a forma-valor face à qual o estatuto categorial da expropriação é debatido (autonomia versus dimensão da exploração).
-- [[4 - Zettelkasten/B/B.02 Mercadoria; dinheiro; capital (circuitos)]]: os circuitos do capital cuja constituição pressupõe operações expropriativas.
-- [[4 - Zettelkasten/B/B.03 Mais-valor; TTSN]]: o mais-valor cuja produção é articulada à expropriação como segunda forma de apropriação.
+- [[B/B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]: a forma-valor face à qual o estatuto categorial da expropriação é debatido (autonomia versus dimensão da exploração).
+- [[B/B.02 Mercadoria; dinheiro; capital (circuitos)]]: os circuitos do capital cuja constituição pressupõe operações expropriativas.
+- [[B/B.03 Mais-valor; TTSN]]: o mais-valor cuja produção é articulada à expropriação como segunda forma de apropriação.
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/B/B.05 Ruptura metabólica — dedução e limites]]: a categoria paritária com a qual B.07 opera no mesmo plano lógico-conceitual.
-- [[4 - Zettelkasten/B/B.06 Reprodução ampliada (esquemas)]]: a reprodução ampliada sobre cujas quatro faces a expropriação opera.
+- [[B/B.05 Ruptura metabólica — dedução e limites]]: a categoria paritária com a qual B.07 opera no mesmo plano lógico-conceitual.
+- [[B/B.06 Reprodução ampliada (esquemas)]]: a reprodução ampliada sobre cujas quatro faces a expropriação opera.
 - [[2 - Source Material/BACKUP_2026-05-16/C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: a forma jurídica como mediação constitutiva da expropriação.
 - [[2 - Source Material/BACKUP_2026-05-16/C/C.02 Estado (escolas contemporâneas)]]: o Estado cuja função expropriativa é articulada à forma estatal periférica brasileira.
 

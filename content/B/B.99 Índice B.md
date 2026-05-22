@@ -13,16 +13,16 @@ criacao: 2026-05-09
 
 ## Notas substantivas do bloco B
 
-- [[4 - Zettelkasten/B/B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]: o valor como categoria social, o duplo caráter da mercadoria e a controvérsia sobre o trabalho abstrato na Neue Marx-Lektüre.
-- [[4 - Zettelkasten/B/B.02 Mercadoria; dinheiro; capital (circuitos)]]: o desdobramento mercadoria-dinheiro-capital e os três circuitos do livro II, com o capital fictício do livro III.
-- [[4 - Zettelkasten/B/B.03 Mais-valor; TTSN]]: o mais-valor absoluto e relativo e a controvérsia sobre a taxa tendencial de queda da taxa de lucro.
-- [[4 - Zettelkasten/B/B.04 Metabolismo social (Stoffwechsel)]]: a categoria ontológica da relação humano-natureza via trabalho, com cartografia das três tradições do metabolismo (já preenchida no vault).
-- [[4 - Zettelkasten/B/B.05 Ruptura metabólica — dedução e limites]]: a dedução da ruptura metabólica a partir da forma-valor, com limites internos e controvérsias contemporâneas.
-- [[4 - Zettelkasten/B/B.06 Reprodução ampliada (esquemas)]]: as quatro faces da reprodução ampliada (produtiva, social, metabólica, sociojurídica) como categoria-ponte para C.
+- [[B/B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]: o valor como categoria social, o duplo caráter da mercadoria e a controvérsia sobre o trabalho abstrato na Neue Marx-Lektüre.
+- [[B/B.02 Mercadoria; dinheiro; capital (circuitos)]]: o desdobramento mercadoria-dinheiro-capital e os três circuitos do livro II, com o capital fictício do livro III.
+- [[B/B.03 Mais-valor; TTSN]]: o mais-valor absoluto e relativo e a controvérsia sobre a taxa tendencial de queda da taxa de lucro.
+- [[B/B.04 Metabolismo social (Stoffwechsel)]]: a categoria ontológica da relação humano-natureza via trabalho, com cartografia das três tradições do metabolismo (já preenchida no vault).
+- [[B/B.05 Ruptura metabólica — dedução e limites]]: a dedução da ruptura metabólica a partir da forma-valor, com limites internos e controvérsias contemporâneas.
+- [[B/B.06 Reprodução ampliada (esquemas)]]: as quatro faces da reprodução ampliada (produtiva, social, metabólica, sociojurídica) como categoria-ponte para C.
 
 ## Síntese e nota meta
 
-- [[4 - Zettelkasten/B/B.90 Síntese B]]: articulação do bloco B como *Wertformanalyse* e transição para C.
+- [[B/B.90 Síntese B]]: articulação do bloco B como *Wertformanalyse* e transição para C.
 
 ## Notas de B em outros lugares do vault
 

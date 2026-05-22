@@ -6,24 +6,24 @@ status: rascunho
 data_criacao: 2026-05-09
 tags: [RamoV, ecologismo-dos-pobres, conflitos-territoriais, martinez-alier, svampa, feminismos-ecoterritoriais, ecologia-politica-latinoamericana, defensores-ambientais]
 conexoes_ascendentes:
-  - [[B.05 Ruptura metabólica — dedução e limites]]
-  - [[C.01 Forma jurídica, propriedade; contrato; personalidade]]
-  - [[D.03 Reprimarização e neoextrativismo]]
-  - [[D.05 Centro–periferia (estrutura histórica)]]
+  - [[B/B.05 Ruptura metabólica — dedução e limites]]
+  - [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]]
+  - [[D/D.03 Reprimarização e neoextrativismo]]
+  - [[D/D.05 Centro–periferia (estrutura histórica)]]
 conexoes_relacionadas:
-  - [[G.10 Ecofeminismos]]
-  - [[G.20 Racismo ambiental & justiça ambiental crítica]]
-  - [[G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]
-  - [[G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]
-  - [[G.60 Ecologia decolonial & colonialismo ambiental]]
-  - [[G.80 Violência lenta & zonas de sacrifício]]
+  - [[G/G.10 Ecofeminismos]]
+  - [[G/G.20 Racismo ambiental & justiça ambiental crítica]]
+  - [[G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]
+  - [[G/G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]
+  - [[G/G.60 Ecologia decolonial & colonialismo ambiental]]
+  - [[G/G.80 Violência lenta & zonas de sacrifício]]
 conexoes_descendentes:
-  - [[E.1 Regulação estatal por comando-e-controle]]
-  - [[E.4 Judicialização e responsabilização]]
-  - [[E.5 Governança internacional e participação]]
-  - [[F.1 Território e recursos naturais]]
-  - [[F.3 Resíduos, poluição e urbanização]]
-  - [[H.01 Evidências, indicadores empíricos, dados]]
+  - [[E/E.1 Regulação estatal por comando-e-controle]]
+  - [[E/E.4 Judicialização e responsabilização]]
+  - [[E/E.5 Governança internacional e participação]]
+  - [[F/F.1 Território e recursos naturais]]
+  - [[F/F.3 Resíduos, poluição e urbanização]]
+  - [[H/H.01 Evidências, indicadores empíricos, dados]]
 ---
 
 # G.70 Ecologismo dos pobres & conflitos territoriais
@@ -95,23 +95,23 @@ A tensão preservada na nota é tripla. Primeiro, ecologismo dos pobres como cat
 ## Conexões
 
 ### ↑ Fundamentação
-- [[4 - Zettelkasten/B/B.05 Ruptura metabólica — dedução e limites]]: a ruptura metabólica em sua face de conflito territorial.
-- [[4 - Zettelkasten/C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: a forma proprietária cujo conflito é tematizado.
-- [[4 - Zettelkasten/D/D.03 Reprimarização e neoextrativismo]]: a reprimarização cuja face conflitiva é tematizada.
-- [[4 - Zettelkasten/D/D.05 Centro–periferia (estrutura histórica)]]: a estrutura centro-periferia em sua face latino-americana.
+- [[B/B.05 Ruptura metabólica — dedução e limites]]: a ruptura metabólica em sua face de conflito territorial.
+- [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: a forma proprietária cujo conflito é tematizado.
+- [[D/D.03 Reprimarização e neoextrativismo]]: a reprimarização cuja face conflitiva é tematizada.
+- [[D/D.05 Centro–periferia (estrutura histórica)]]: a estrutura centro-periferia em sua face latino-americana.
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/G/G.10 Ecofeminismos]]: feminismos ecoterritoriais como articulação direta.
-- [[4 - Zettelkasten/G/G.20 Racismo ambiental & justiça ambiental crítica]]: vulnerabilidades racializadas dos defensores.
-- [[4 - Zettelkasten/G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]: face material dos conflitos.
-- [[4 - Zettelkasten/G/G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]: face climática dos conflitos.
-- [[4 - Zettelkasten/G/G.60 Ecologia decolonial & colonialismo ambiental]]: face epistêmica e cosmológica.
-- [[4 - Zettelkasten/G/G.80 Violência lenta & zonas de sacrifício]]: a face temporal e territorial da violência.
+- [[G/G.10 Ecofeminismos]]: feminismos ecoterritoriais como articulação direta.
+- [[G/G.20 Racismo ambiental & justiça ambiental crítica]]: vulnerabilidades racializadas dos defensores.
+- [[G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]: face material dos conflitos.
+- [[G/G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]: face climática dos conflitos.
+- [[G/G.60 Ecologia decolonial & colonialismo ambiental]]: face epistêmica e cosmológica.
+- [[G/G.80 Violência lenta & zonas de sacrifício]]: a face temporal e territorial da violência.
 
 ### ↓ Manifestações concretas
-- [[4 - Zettelkasten/E/E.1 Regulação estatal por comando-e-controle]]: criminalização de comunidades tradicionais sob aparato regulatório.
-- [[4 - Zettelkasten/E/E.4 Judicialização e responsabilização]]: criminalização de defensores ambientais e judicialização da resistência.
-- [[4 - Zettelkasten/E/E.5 Governança internacional e participação]]: Acordo de Escazú e governança da participação.
-- [[4 - Zettelkasten/F/F.1 Território e recursos naturais]]: ecologia política latino-americana e conflitos territoriais.
-- [[4 - Zettelkasten/F/F.3 Resíduos, poluição e urbanização]]: lutas urbanas por saneamento e contra poluição.
-- [[4 - Zettelkasten/H/H.01 Evidências, indicadores empíricos, dados]]: dados sobre defensores ambientais (Global Witness, EJAtlas, CPT).
+- [[E/E.1 Regulação estatal por comando-e-controle]]: criminalização de comunidades tradicionais sob aparato regulatório.
+- [[E/E.4 Judicialização e responsabilização]]: criminalização de defensores ambientais e judicialização da resistência.
+- [[E/E.5 Governança internacional e participação]]: Acordo de Escazú e governança da participação.
+- [[F/F.1 Território e recursos naturais]]: ecologia política latino-americana e conflitos territoriais.
+- [[F/F.3 Resíduos, poluição e urbanização]]: lutas urbanas por saneamento e contra poluição.
+- [[H/H.01 Evidências, indicadores empíricos, dados]]: dados sobre defensores ambientais (Global Witness, EJAtlas, CPT).

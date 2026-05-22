@@ -6,23 +6,23 @@ status: rascunho
 data_criacao: 2026-05-09
 tags: [RamoV, racismo-ambiental, justica-ambiental, zona-de-sacrificio, wastelanding, capitaloceno-racial, raca, wynter, yusoff]
 conexoes_ascendentes:
-  - [[B.05 Ruptura metabólica — dedução e limites]]
-  - [[B.06 Reprodução ampliada (esquemas)]]
-  - [[C.01 Forma jurídica, propriedade; contrato; personalidade]]
-  - [[D.05 Centro–periferia (estrutura histórica)]]
+  - [[B/B.05 Ruptura metabólica — dedução e limites]]
+  - [[B/B.06 Reprodução ampliada (esquemas)]]
+  - [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]]
+  - [[D/D.05 Centro–periferia (estrutura histórica)]]
 conexoes_relacionadas:
-  - [[G.10 Ecofeminismos]]
-  - [[G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]
-  - [[G.40 Modo de vida imperial & externalização]]
-  - [[G.60 Ecologia decolonial & colonialismo ambiental]]
-  - [[G.70 Ecologismo dos pobres & conflitos territoriais]]
-  - [[G.80 Violência lenta & zonas de sacrifício]]
+  - [[G/G.10 Ecofeminismos]]
+  - [[G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]
+  - [[G/G.40 Modo de vida imperial & externalização]]
+  - [[G/G.60 Ecologia decolonial & colonialismo ambiental]]
+  - [[G/G.70 Ecologismo dos pobres & conflitos territoriais]]
+  - [[G/G.80 Violência lenta & zonas de sacrifício]]
 conexoes_descendentes:
-  - [[E.1 Regulação estatal por comando-e-controle]]
-  - [[E.4 Judicialização e responsabilização]]
-  - [[F.1 Território e recursos naturais]]
-  - [[F.3 Resíduos, poluição e urbanização]]
-  - [[H.01 Evidências, indicadores empíricos, dados]]
+  - [[E/E.1 Regulação estatal por comando-e-controle]]
+  - [[E/E.4 Judicialização e responsabilização]]
+  - [[F/F.1 Território e recursos naturais]]
+  - [[F/F.3 Resíduos, poluição e urbanização]]
+  - [[H/H.01 Evidências, indicadores empíricos, dados]]
 ---
 
 # G.20 Racismo ambiental & justiça ambiental crítica
@@ -96,22 +96,22 @@ A tensão preservada na nota é tripla. Primeiro, racismo ambiental como dado em
 ## Conexões
 
 ### ↑ Fundamentação
-- [[4 - Zettelkasten/B/B.05 Ruptura metabólica — dedução e limites]]: a ruptura metabólica cuja distribuição racializada é tematizada.
-- [[4 - Zettelkasten/B/B.06 Reprodução ampliada (esquemas)]]: a reprodução cuja face racializada é dimensão constitutiva.
-- [[4 - Zettelkasten/C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: a forma jurídica em sua face racializada (propriedade racializada de Bhandar, sujeito de direito como construção branca em Wynter).
-- [[4 - Zettelkasten/D/D.05 Centro–periferia (estrutura histórica)]]: a estrutura centro-periferia cuja face racial é tematizada por Capitaloceno racial.
+- [[B/B.05 Ruptura metabólica — dedução e limites]]: a ruptura metabólica cuja distribuição racializada é tematizada.
+- [[B/B.06 Reprodução ampliada (esquemas)]]: a reprodução cuja face racializada é dimensão constitutiva.
+- [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: a forma jurídica em sua face racializada (propriedade racializada de Bhandar, sujeito de direito como construção branca em Wynter).
+- [[D/D.05 Centro–periferia (estrutura histórica)]]: a estrutura centro-periferia cuja face racial é tematizada por Capitaloceno racial.
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/G/G.10 Ecofeminismos]]: o ecofeminismo materialista articulado ao racismo ambiental por Vergès, Federici, Salleh.
-- [[4 - Zettelkasten/G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]: a transferência internacional de resíduos como racismo ambiental em escala internacional.
-- [[4 - Zettelkasten/G/G.40 Modo de vida imperial & externalização]]: o modo de vida imperial como externalização racializada.
-- [[4 - Zettelkasten/G/G.60 Ecologia decolonial & colonialismo ambiental]]: vertente caribenha e latino-americana com a qual G.20 dialoga substantivamente.
-- [[4 - Zettelkasten/G/G.70 Ecologismo dos pobres & conflitos territoriais]]: vertente latino-americana com convergências analíticas.
-- [[4 - Zettelkasten/G/G.80 Violência lenta & zonas de sacrifício]]: a categoria de zona de sacrifício articulada à violência lenta.
+- [[G/G.10 Ecofeminismos]]: o ecofeminismo materialista articulado ao racismo ambiental por Vergès, Federici, Salleh.
+- [[G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]: a transferência internacional de resíduos como racismo ambiental em escala internacional.
+- [[G/G.40 Modo de vida imperial & externalização]]: o modo de vida imperial como externalização racializada.
+- [[G/G.60 Ecologia decolonial & colonialismo ambiental]]: vertente caribenha e latino-americana com a qual G.20 dialoga substantivamente.
+- [[G/G.70 Ecologismo dos pobres & conflitos territoriais]]: vertente latino-americana com convergências analíticas.
+- [[G/G.80 Violência lenta & zonas de sacrifício]]: a categoria de zona de sacrifício articulada à violência lenta.
 
 ### ↓ Manifestações concretas
-- [[4 - Zettelkasten/E/E.1 Regulação estatal por comando-e-controle]]: distribuição racializada do risco ambiental sob regulação formal igualitária.
-- [[4 - Zettelkasten/E/E.4 Judicialização e responsabilização]]: judicialização do racismo ambiental nos Estados Unidos e no Brasil.
-- [[4 - Zettelkasten/F/F.1 Território e recursos naturais]]: distribuição racializada do risco territorial.
-- [[4 - Zettelkasten/F/F.3 Resíduos, poluição e urbanização]]: distribuição racializada das zonas de sacrifício e da poluição.
-- [[4 - Zettelkasten/H/H.01 Evidências, indicadores empíricos, dados]]: dados sobre afetação ecológica racializada.
+- [[E/E.1 Regulação estatal por comando-e-controle]]: distribuição racializada do risco ambiental sob regulação formal igualitária.
+- [[E/E.4 Judicialização e responsabilização]]: judicialização do racismo ambiental nos Estados Unidos e no Brasil.
+- [[F/F.1 Território e recursos naturais]]: distribuição racializada do risco territorial.
+- [[F/F.3 Resíduos, poluição e urbanização]]: distribuição racializada das zonas de sacrifício e da poluição.
+- [[H/H.01 Evidências, indicadores empíricos, dados]]: dados sobre afetação ecológica racializada.

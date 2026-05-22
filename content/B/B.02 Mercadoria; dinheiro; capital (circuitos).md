@@ -6,16 +6,16 @@ status: rascunho
 data_criacao: 2026-05-09
 tags: [B, RamoI, wertformanalyse, mercadoria, dinheiro, capital, circuitos, NLM]
 conexoes_ascendentes:
-  - [[B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]
-  - [[A.03 Método dialético]]
+  - [[B/B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]
+  - [[A/A.03 Método dialético]]
 conexoes_relacionadas:
-  - [[B.03 Mais-valor; TTSN]]
-  - [[B.06 Reprodução ampliada (esquemas)]]
+  - [[B/B.03 Mais-valor; TTSN]]
+  - [[B/B.06 Reprodução ampliada (esquemas)]]
 conexoes_descendentes:
-  - [[C.01 Forma jurídica, propriedade; contrato; personalidade]]
-  - [[C.04 Dinheiro, crédito; finança como forma social]]
-  - [[C.05 Mercado mundial]]
-  - [[D.02 Financeirização (pós-1980)]]
+  - [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]]
+  - [[C/C.04 Dinheiro, crédito; finança como forma social]]
+  - [[C/C.05 Mercado mundial]]
+  - [[D/D.02 Financeirização (pós-1980)]]
 ---
 
 # B.02 Mercadoria; dinheiro; capital (circuitos)
@@ -68,12 +68,12 @@ A operação preserva duas tensões internas que atravessam a tradição. Primei
 ## Conexões
 
 ### ↑ Fundamentação
-- [[4 - Zettelkasten/B/B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]: a forma-valor cuja exposição B.02 prossegue.
+- [[B/B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]: a forma-valor cuja exposição B.02 prossegue.
 - [[2 - Source Material/BACKUP_2026-05-16/A/A.03 Método dialético]]: a operação metodológica que articula a passagem entre níveis de abstração.
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/B/B.03 Mais-valor; TTSN]]: o excedente cuja produção e apropriação são tema do desdobramento D-M-D'.
-- [[4 - Zettelkasten/B/B.06 Reprodução ampliada (esquemas)]]: condições de proporcionalidade dos circuitos articulados em escala expandida.
+- [[B/B.03 Mais-valor; TTSN]]: o excedente cuja produção e apropriação são tema do desdobramento D-M-D'.
+- [[B/B.06 Reprodução ampliada (esquemas)]]: condições de proporcionalidade dos circuitos articulados em escala expandida.
 
 ### ↓ Manifestações concretas
 - [[2 - Source Material/BACKUP_2026-05-16/C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: a forma jurídica que pressupõe os sujeitos do circuito e suas trocas.

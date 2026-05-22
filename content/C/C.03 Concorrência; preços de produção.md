@@ -6,16 +6,16 @@ status: rascunho
 data_criacao: 2026-05-09
 tags: [C, RamoII, concorrencia, precos-de-producao, renda-fundiaria, transformacao-valor-preco, NLM]
 conexoes_ascendentes:
-  - [[B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]
-  - [[B.02 Mercadoria; dinheiro; capital (circuitos)]]
-  - [[B.03 Mais-valor; TTSN]]
+  - [[B/B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]
+  - [[B/B.02 Mercadoria; dinheiro; capital (circuitos)]]
+  - [[B/B.03 Mais-valor; TTSN]]
 conexoes_relacionadas:
-  - [[C.04 Dinheiro, crédito; finança como forma social]]
+  - [[C/C.04 Dinheiro, crédito; finança como forma social]]
 conexoes_descendentes:
-  - [[D.02 Financeirização (pós-1980)]]
-  - [[D.03 Reprimarização e neoextrativismo]]
-  - [[E.2 Mercantilização e instrumentos econômicos]]
-  - [[G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]
+  - [[D/D.02 Financeirização (pós-1980)]]
+  - [[D/D.03 Reprimarização e neoextrativismo]]
+  - [[E/E.2 Mercantilização e instrumentos econômicos]]
+  - [[G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]
 ---
 
 # C.03 Concorrência; preços de produção
@@ -60,15 +60,15 @@ A tensão preservada em C.03 é entre a leitura categorial pura da concorrência
 ## Conexões
 
 ### ↑ Fundamentação
-- [[4 - Zettelkasten/B/B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]: a lei do valor cuja forma de movimento é a concorrência.
-- [[4 - Zettelkasten/B/B.02 Mercadoria; dinheiro; capital (circuitos)]]: os muitos capitais cuja relação concorrencial é tema desta nota.
-- [[4 - Zettelkasten/B/B.03 Mais-valor; TTSN]]: o tempo de trabalho socialmente necessário determinado na concorrência intra-setorial.
+- [[B/B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]: a lei do valor cuja forma de movimento é a concorrência.
+- [[B/B.02 Mercadoria; dinheiro; capital (circuitos)]]: os muitos capitais cuja relação concorrencial é tema desta nota.
+- [[B/B.03 Mais-valor; TTSN]]: o tempo de trabalho socialmente necessário determinado na concorrência intra-setorial.
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/C/C.04 Dinheiro, crédito; finança como forma social]]: o capital portador de juros como autonomização categorial decorrente da concorrência.
+- [[C/C.04 Dinheiro, crédito; finança como forma social]]: o capital portador de juros como autonomização categorial decorrente da concorrência.
 
 ### ↓ Manifestações concretas
-- [[4 - Zettelkasten/D/D.02 Financeirização (pós-1980)]]: a financeirização da renda da natureza como atualização contemporânea.
-- [[4 - Zettelkasten/D/D.03 Reprimarização e neoextrativismo]]: a renda diferencial e absoluta no neoextrativismo periférico.
-- [[4 - Zettelkasten/E/E.2 Mercantilização e instrumentos econômicos]]: precificação de carbono e mercados de serviços ambientais como cristalização da renda da natureza.
-- [[4 - Zettelkasten/G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]: troca ecologicamente desigual como concorrência em escala mundial.
+- [[D/D.02 Financeirização (pós-1980)]]: a financeirização da renda da natureza como atualização contemporânea.
+- [[D/D.03 Reprimarização e neoextrativismo]]: a renda diferencial e absoluta no neoextrativismo periférico.
+- [[E/E.2 Mercantilização e instrumentos econômicos]]: precificação de carbono e mercados de serviços ambientais como cristalização da renda da natureza.
+- [[G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]: troca ecologicamente desigual como concorrência em escala mundial.

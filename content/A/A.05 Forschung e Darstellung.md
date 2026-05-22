@@ -5,9 +5,9 @@ bloco: A
 status: rascunho
 data_criacao: 2026-05-15
 tags: [A, metodo, forschung, darstellung, NLM, wertformanalyse, exposicao]
-conexoes_ascendentes: "[[A.01]], [[A.02]], [[A.03]], [[A.04]]"
-conexoes_relacionadas: "[[B.01]], [[B.05]], [[B.90]], [[I.01]]"
-conexoes_descendentes: "[[C.01]], [[C.02]], [[D.04]], [[J.01]], [[J.99]]"
+conexoes_ascendentes: "[[A/A.01]], [[A/A.02]], [[A/A.03]], [[A/A.04]]"
+conexoes_relacionadas: "[[B/B.01]], [[B/B.05]], [[B/B.90]], [[I/I.01]]"
+conexoes_descendentes: "[[C/C.01]], [[C/C.02]], [[D/D.04]], [[J/J.01]], [[J/J.99]]"
 ---
 
 # A.05 Forschung e Darstellung
@@ -47,20 +47,20 @@ A reflexão sobre Forschung e Darstellung organiza-se em torno de duas tensões 
 ## Conexões
 
 ### ↑ Fundamentação
-- [[4 - Zettelkasten/A/A.01 Como funciona este sistema]]: o workflow do Zettelkasten que materializa, na operação cotidiana, o trabalho de Forschung do vault.
-- [[4 - Zettelkasten/A/A.02 Glossário multilíngue (PT-EN-ES-DE)]]: o registro lexical dos termos técnicos da *Wertformanalyse* nas quatro línguas mobilizadas pela pesquisa.
-- [[4 - Zettelkasten/A/A.03 Método dialético]]: a operação metodológica geral cuja face de distinção investigação/exposição é tematizada aqui.
-- [[4 - Zettelkasten/A/A.04 Níveis de abstração]]: a organização dos níveis cuja articulação metodológica concreta opera por Forschung e Darstellung.
+- [[A/A.01 Como funciona este sistema]]: o workflow do Zettelkasten que materializa, na operação cotidiana, o trabalho de Forschung do vault.
+- [[A/A.02 Glossário multilíngue (PT-EN-ES-DE)]]: o registro lexical dos termos técnicos da *Wertformanalyse* nas quatro línguas mobilizadas pela pesquisa.
+- [[A/A.03 Método dialético]]: a operação metodológica geral cuja face de distinção investigação/exposição é tematizada aqui.
+- [[A/A.04 Níveis de abstração]]: a organização dos níveis cuja articulação metodológica concreta opera por Forschung e Darstellung.
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/B/B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]: a forma-valor como ponto de partida sistemático da Darstellung.
-- [[4 - Zettelkasten/B/B.05 Ruptura metabólica — dedução e limites]]: a operação concreta de dedução categorial em que a Darstellung opera.
-- [[4 - Zettelkasten/B/B.90 Síntese B]]: a síntese do bloco B em que a operação metodológica é sistematizada.
-- [[4 - Zettelkasten/I/I.01 Mapa de argumentos]]: o instrumento operacional concreto da Darstellung, que articula vault e capítulos da tese.
+- [[B/B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]: a forma-valor como ponto de partida sistemático da Darstellung.
+- [[B/B.05 Ruptura metabólica — dedução e limites]]: a operação concreta de dedução categorial em que a Darstellung opera.
+- [[B/B.90 Síntese B]]: a síntese do bloco B em que a operação metodológica é sistematizada.
+- [[I/I.01 Mapa de argumentos]]: o instrumento operacional concreto da Darstellung, que articula vault e capítulos da tese.
 
 ### ↓ Manifestações concretas
-- [[4 - Zettelkasten/C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: a forma jurídica como derivação dialética que ilustra concretamente a operação da Darstellung.
-- [[4 - Zettelkasten/C/C.02 Estado (escolas contemporâneas)]]: o Estado capitalista cuja derivação opera no terreno mais avançado da Darstellung das formas sociais.
-- [[4 - Zettelkasten/D/D.04 Periodizações da crise]]: a periodização histórica como articulação entre Darstellung categorial e Forschung histórica.
-- [[4 - Zettelkasten/J/J.01 Capítulo 1]]: o capítulo de abertura como momento inaugural da Darstellung da tese.
-- [[4 - Zettelkasten/J/J.99 Mapa geral dos capítulos]]: o mapa que organiza a Darstellung tese inteira.
+- [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: a forma jurídica como derivação dialética que ilustra concretamente a operação da Darstellung.
+- [[C/C.02 Estado (escolas contemporâneas)]]: o Estado capitalista cuja derivação opera no terreno mais avançado da Darstellung das formas sociais.
+- [[D/D.04 Periodizações da crise]]: a periodização histórica como articulação entre Darstellung categorial e Forschung histórica.
+- [[J/J.01 Capítulo 1]]: o capítulo de abertura como momento inaugural da Darstellung da tese.
+- [[J/J.99 Mapa geral dos capítulos]]: o mapa que organiza a Darstellung tese inteira.

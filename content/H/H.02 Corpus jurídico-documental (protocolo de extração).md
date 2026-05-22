@@ -86,26 +86,26 @@ A operação metodológica central é articular a operação categorial das nota
 ## Conexões
 
 ### ↑ Fundamentação
-- [[4 - Zettelkasten/A/A.01 Como funciona este sistema]]: o workflow do vault que organiza a articulação entre material primário, fichamento e nota permanente.
-- [[4 - Zettelkasten/A/A.02 Glossário multilíngue (PT-EN-ES-DE)]]: o vocabulário técnico que organiza a articulação entre material em quatro línguas e nota permanente em português.
+- [[A/A.01 Como funciona este sistema]]: o workflow do vault que organiza a articulação entre material primário, fichamento e nota permanente.
+- [[A/A.02 Glossário multilíngue (PT-EN-ES-DE)]]: o vocabulário técnico que organiza a articulação entre material em quatro línguas e nota permanente em português.
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/H/H.01 Evidências, indicadores empíricos, dados]]: a ancoragem empírica quantitativa que H.02 complementa com material documental qualitativo.
-- [[4 - Zettelkasten/H/H.90 Síntese H]] [a criar]: a articulação geral entre H.01 e H.02 como infraestrutura da tese.
-- [[4 - Zettelkasten/H/H.99 Índice H]] [a criar]: a navegação do bloco H.
+- [[H/H.01 Evidências, indicadores empíricos, dados]]: a ancoragem empírica quantitativa que H.02 complementa com material documental qualitativo.
+- [[H/H.90 Síntese H]] [a criar]: a articulação geral entre H.01 e H.02 como infraestrutura da tese.
+- [[H/H.99 Índice H]] [a criar]: a navegação do bloco H.
 
 ### ↓ Manifestações concretas
-- [[4 - Zettelkasten/C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: material documental sobre forma proprietária, sujeito de direito, contratos.
-- [[4 - Zettelkasten/C/C.05 Mercado mundial]]: tratados internacionais sobre comércio, investimento, soberania.
-- [[4 - Zettelkasten/D/D.05 Centro–periferia (estrutura histórica)]]: material sobre formação social brasileira e dependência.
-- [[4 - Zettelkasten/E/E.1 Regulação estatal por comando-e-controle]]: legislação ambiental brasileira (PNMA, CONAMA, licenciamento).
-- [[4 - Zettelkasten/E/E.2 Mercantilização e instrumentos econômicos]]: Lei 15.042/2024, Lei 14.119/2021, EU ETS, Acordo de Paris artigo 6.
-- [[4 - Zettelkasten/E/E.3 Governança corporativa e disclosure]]: CSRD, CSDDD, EUDR, padrões privados (FSC, MSC, RSPO, GRI, ISSB).
-- [[4 - Zettelkasten/E/E.4 Judicialização e responsabilização]]: jurisprudência climática (Sabin Center, LACLIMA), casos brasileiros (ADO 59, ADPF 708, Mariana, Brumadinho), *Rights of Nature*, ISDS.
-- [[4 - Zettelkasten/E/E.5 Governança internacional e participação]]: UNFCCC, Paris, CDB, Aarhus, Escazú, Convenção 169 OIT.
-- [[4 - Zettelkasten/F/F.1 Território e recursos naturais]]: legislação fundiária brasileira (Lei de Terras, regularização amazônica, Marco Temporal).
-- [[4 - Zettelkasten/F/F.2 Energia, carbono e clima]]: Política Nacional sobre Mudança do Clima, NDC brasileira, regimes climáticos internacionais.
-- [[4 - Zettelkasten/F/F.3 Resíduos, poluição e urbanização]]: Política Nacional de Resíduos Sólidos, Marco do Saneamento, padrões CONAMA.
+- [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: material documental sobre forma proprietária, sujeito de direito, contratos.
+- [[C/C.05 Mercado mundial]]: tratados internacionais sobre comércio, investimento, soberania.
+- [[D/D.05 Centro–periferia (estrutura histórica)]]: material sobre formação social brasileira e dependência.
+- [[E/E.1 Regulação estatal por comando-e-controle]]: legislação ambiental brasileira (PNMA, CONAMA, licenciamento).
+- [[E/E.2 Mercantilização e instrumentos econômicos]]: Lei 15.042/2024, Lei 14.119/2021, EU ETS, Acordo de Paris artigo 6.
+- [[E/E.3 Governança corporativa e disclosure]]: CSRD, CSDDD, EUDR, padrões privados (FSC, MSC, RSPO, GRI, ISSB).
+- [[E/E.4 Judicialização e responsabilização]]: jurisprudência climática (Sabin Center, LACLIMA), casos brasileiros (ADO 59, ADPF 708, Mariana, Brumadinho), *Rights of Nature*, ISDS.
+- [[E/E.5 Governança internacional e participação]]: UNFCCC, Paris, CDB, Aarhus, Escazú, Convenção 169 OIT.
+- [[F/F.1 Território e recursos naturais]]: legislação fundiária brasileira (Lei de Terras, regularização amazônica, Marco Temporal).
+- [[F/F.2 Energia, carbono e clima]]: Política Nacional sobre Mudança do Clima, NDC brasileira, regimes climáticos internacionais.
+- [[F/F.3 Resíduos, poluição e urbanização]]: Política Nacional de Resíduos Sólidos, Marco do Saneamento, padrões CONAMA.
 
 ## Lacunas e referências a confirmar
 

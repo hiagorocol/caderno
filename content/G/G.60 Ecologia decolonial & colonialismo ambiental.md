@@ -6,23 +6,23 @@ status: rascunho
 data_criacao: 2026-05-09
 tags: [RamoV, ecologia-decolonial, colonialismo-ambiental, ferdinand, verges, whyte, bem-viver, cosmologias-indigenas, colonialidade]
 conexoes_ascendentes:
-  - [[B.05 Ruptura metabólica — dedução e limites]]
-  - [[C.01 Forma jurídica, propriedade; contrato; personalidade]]
-  - [[C.05 Mercado mundial]]
-  - [[D.05 Centro–periferia (estrutura histórica)]]
+  - [[B/B.05 Ruptura metabólica — dedução e limites]]
+  - [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]]
+  - [[C/C.05 Mercado mundial]]
+  - [[D/D.05 Centro–periferia (estrutura histórica)]]
 conexoes_relacionadas:
-  - [[G.10 Ecofeminismos]]
-  - [[G.20 Racismo ambiental & justiça ambiental crítica]]
-  - [[G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]
-  - [[G.40 Modo de vida imperial & externalização]]
-  - [[G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]
-  - [[G.70 Ecologismo dos pobres & conflitos territoriais]]
-  - [[G.80 Violência lenta & zonas de sacrifício]]
+  - [[G/G.10 Ecofeminismos]]
+  - [[G/G.20 Racismo ambiental & justiça ambiental crítica]]
+  - [[G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]
+  - [[G/G.40 Modo de vida imperial & externalização]]
+  - [[G/G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]
+  - [[G/G.70 Ecologismo dos pobres & conflitos territoriais]]
+  - [[G/G.80 Violência lenta & zonas de sacrifício]]
 conexoes_descendentes:
-  - [[E.4 Judicialização e responsabilização]]
-  - [[E.5 Governança internacional e participação]]
-  - [[F.1 Território e recursos naturais]]
-  - [[H.01 Evidências, indicadores empíricos, dados]]
+  - [[E/E.4 Judicialização e responsabilização]]
+  - [[E/E.5 Governança internacional e participação]]
+  - [[F/F.1 Território e recursos naturais]]
+  - [[H/H.01 Evidências, indicadores empíricos, dados]]
 ---
 
 # G.60 Ecologia decolonial & colonialismo ambiental
@@ -94,22 +94,22 @@ A tensão preservada na nota é tripla. Primeiro, ecologia decolonial como categ
 ## Conexões
 
 ### ↑ Fundamentação
-- [[4 - Zettelkasten/B/B.05 Ruptura metabólica — dedução e limites]]: a ruptura metabólica em sua face colonial-continuada.
-- [[4 - Zettelkasten/C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: a forma proprietária moderna cuja crítica decolonial articula G.60.
-- [[4 - Zettelkasten/C/C.05 Mercado mundial]]: a divisão internacional do trabalho racializada articulada por Quijano.
-- [[4 - Zettelkasten/D/D.05 Centro–periferia (estrutura histórica)]]: a estrutura centro-periferia em sua face colonial.
+- [[B/B.05 Ruptura metabólica — dedução e limites]]: a ruptura metabólica em sua face colonial-continuada.
+- [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: a forma proprietária moderna cuja crítica decolonial articula G.60.
+- [[C/C.05 Mercado mundial]]: a divisão internacional do trabalho racializada articulada por Quijano.
+- [[D/D.05 Centro–periferia (estrutura histórica)]]: a estrutura centro-periferia em sua face colonial.
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/G/G.10 Ecofeminismos]]: o feminismo decolonial articulado por Vergès e Lugones.
-- [[4 - Zettelkasten/G/G.20 Racismo ambiental & justiça ambiental crítica]]: a vertente racial-estadunidense com convergências analíticas.
-- [[4 - Zettelkasten/G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]: a vertente estrutural-marxista com convergências analíticas.
-- [[4 - Zettelkasten/G/G.40 Modo de vida imperial & externalização]]: a vertente sociológica-alemã com convergências analíticas.
-- [[4 - Zettelkasten/G/G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]: colonialidade climática como articulação direta.
-- [[4 - Zettelkasten/G/G.70 Ecologismo dos pobres & conflitos territoriais]]: vertente latino-americana com diálogo direto via Acosta, Gudynas, *bem viver*.
-- [[4 - Zettelkasten/G/G.80 Violência lenta & zonas de sacrifício]]: a face temporal da continuidade colonial.
+- [[G/G.10 Ecofeminismos]]: o feminismo decolonial articulado por Vergès e Lugones.
+- [[G/G.20 Racismo ambiental & justiça ambiental crítica]]: a vertente racial-estadunidense com convergências analíticas.
+- [[G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]: a vertente estrutural-marxista com convergências analíticas.
+- [[G/G.40 Modo de vida imperial & externalização]]: a vertente sociológica-alemã com convergências analíticas.
+- [[G/G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]: colonialidade climática como articulação direta.
+- [[G/G.70 Ecologismo dos pobres & conflitos territoriais]]: vertente latino-americana com diálogo direto via Acosta, Gudynas, *bem viver*.
+- [[G/G.80 Violência lenta & zonas de sacrifício]]: a face temporal da continuidade colonial.
 
 ### ↓ Manifestações concretas
-- [[4 - Zettelkasten/E/E.4 Judicialização e responsabilização]]: *Rights of Nature* articulados a cosmologias indígenas.
-- [[4 - Zettelkasten/E/E.5 Governança internacional e participação]]: continuidade colonial do regime internacional ambiental.
-- [[4 - Zettelkasten/F/F.1 Território e recursos naturais]]: território como cosmologia indígena versus território como propriedade moderna; demarcação de terras indígenas, Marco Temporal.
-- [[4 - Zettelkasten/H/H.01 Evidências, indicadores empíricos, dados]]: dados sobre povos indígenas, conflitos territoriais, defensores ambientais.
+- [[E/E.4 Judicialização e responsabilização]]: *Rights of Nature* articulados a cosmologias indígenas.
+- [[E/E.5 Governança internacional e participação]]: continuidade colonial do regime internacional ambiental.
+- [[F/F.1 Território e recursos naturais]]: território como cosmologia indígena versus território como propriedade moderna; demarcação de terras indígenas, Marco Temporal.
+- [[H/H.01 Evidências, indicadores empíricos, dados]]: dados sobre povos indígenas, conflitos territoriais, defensores ambientais.

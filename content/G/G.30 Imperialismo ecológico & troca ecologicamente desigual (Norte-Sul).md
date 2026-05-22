@@ -6,25 +6,25 @@ status: rascunho
 data_criacao: 2026-05-09
 tags: [RamoV, imperialismo-ecologico, troca-ecologicamente-desigual, norte-sul, dependencia, dependencia-ecologica, capital-imperialismo, hornborg, hickel, patnaik]
 conexoes_ascendentes:
-  - [[B.05 Ruptura metabólica — dedução e limites]]
-  - [[B.06 Reprodução ampliada (esquemas)]]
-  - [[C.05 Mercado mundial]]
-  - [[D.03 Reprimarização e neoextrativismo]]
-  - [[D.05 Centro–periferia (estrutura histórica)]]
+  - [[B/B.05 Ruptura metabólica — dedução e limites]]
+  - [[B/B.06 Reprodução ampliada (esquemas)]]
+  - [[C/C.05 Mercado mundial]]
+  - [[D/D.03 Reprimarização e neoextrativismo]]
+  - [[D/D.05 Centro–periferia (estrutura histórica)]]
 conexoes_relacionadas:
-  - [[G.20 Racismo ambiental & justiça ambiental crítica]]
-  - [[G.40 Modo de vida imperial & externalização]]
-  - [[G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]
-  - [[G.60 Ecologia decolonial & colonialismo ambiental]]
-  - [[G.70 Ecologismo dos pobres & conflitos territoriais]]
-  - [[G.80 Violência lenta & zonas de sacrifício]]
+  - [[G/G.20 Racismo ambiental & justiça ambiental crítica]]
+  - [[G/G.40 Modo de vida imperial & externalização]]
+  - [[G/G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]
+  - [[G/G.60 Ecologia decolonial & colonialismo ambiental]]
+  - [[G/G.70 Ecologismo dos pobres & conflitos territoriais]]
+  - [[G/G.80 Violência lenta & zonas de sacrifício]]
 conexoes_descendentes:
-  - [[E.2 Mercantilização e instrumentos econômicos]]
-  - [[E.5 Governança internacional e participação]]
-  - [[F.1 Território e recursos naturais]]
-  - [[F.2 Energia, carbono e clima]]
-  - [[F.3 Resíduos, poluição e urbanização]]
-  - [[H.01 Evidências, indicadores empíricos, dados]]
+  - [[E/E.2 Mercantilização e instrumentos econômicos]]
+  - [[E/E.5 Governança internacional e participação]]
+  - [[F/F.1 Território e recursos naturais]]
+  - [[F/F.2 Energia, carbono e clima]]
+  - [[F/F.3 Resíduos, poluição e urbanização]]
+  - [[H/H.01 Evidências, indicadores empíricos, dados]]
 ---
 
 # G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)
@@ -88,24 +88,24 @@ A tensão preservada na nota é tripla. Primeiro, troca ecologicamente desigual 
 ## Conexões
 
 ### ↑ Fundamentação
-- [[4 - Zettelkasten/B/B.05 Ruptura metabólica — dedução e limites]]: a ruptura metabólica em sua face de internacionalização Norte-Sul.
-- [[4 - Zettelkasten/B/B.06 Reprodução ampliada (esquemas)]]: a reprodução em escala internacional cuja face ecológica articula G.30.
-- [[4 - Zettelkasten/C/C.05 Mercado mundial]]: o mercado mundial cuja face de transferência ecológica é tematizada.
-- [[4 - Zettelkasten/D/D.03 Reprimarização e neoextrativismo]]: a reprimarização do Sul global cuja face categorial é o imperialismo ecológico.
-- [[4 - Zettelkasten/D/D.05 Centro–periferia (estrutura histórica)]]: a estrutura centro-periferia cuja face ecológica é tematizada.
+- [[B/B.05 Ruptura metabólica — dedução e limites]]: a ruptura metabólica em sua face de internacionalização Norte-Sul.
+- [[B/B.06 Reprodução ampliada (esquemas)]]: a reprodução em escala internacional cuja face ecológica articula G.30.
+- [[C/C.05 Mercado mundial]]: o mercado mundial cuja face de transferência ecológica é tematizada.
+- [[D/D.03 Reprimarização e neoextrativismo]]: a reprimarização do Sul global cuja face categorial é o imperialismo ecológico.
+- [[D/D.05 Centro–periferia (estrutura histórica)]]: a estrutura centro-periferia cuja face ecológica é tematizada.
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/G/G.20 Racismo ambiental & justiça ambiental crítica]]: o Capitaloceno racial articula a face racial do imperialismo ecológico.
-- [[4 - Zettelkasten/G/G.40 Modo de vida imperial & externalização]]: vertente alemã do mesmo problema, articulada por Brand e Wissen.
-- [[4 - Zettelkasten/G/G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]: dívida climática como manifestação categorial do imperialismo ecológico.
-- [[4 - Zettelkasten/G/G.60 Ecologia decolonial & colonialismo ambiental]]: vertente decolonial com convergências analíticas.
-- [[4 - Zettelkasten/G/G.70 Ecologismo dos pobres & conflitos territoriais]]: vertente latino-americana com convergências analíticas.
-- [[4 - Zettelkasten/G/G.80 Violência lenta & zonas de sacrifício]]: a face temporal do imperialismo ecológico.
+- [[G/G.20 Racismo ambiental & justiça ambiental crítica]]: o Capitaloceno racial articula a face racial do imperialismo ecológico.
+- [[G/G.40 Modo de vida imperial & externalização]]: vertente alemã do mesmo problema, articulada por Brand e Wissen.
+- [[G/G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]: dívida climática como manifestação categorial do imperialismo ecológico.
+- [[G/G.60 Ecologia decolonial & colonialismo ambiental]]: vertente decolonial com convergências analíticas.
+- [[G/G.70 Ecologismo dos pobres & conflitos territoriais]]: vertente latino-americana com convergências analíticas.
+- [[G/G.80 Violência lenta & zonas de sacrifício]]: a face temporal do imperialismo ecológico.
 
 ### ↓ Manifestações concretas
-- [[4 - Zettelkasten/E/E.2 Mercantilização e instrumentos econômicos]]: mercantilização como mecanismo Norte-Sul de transferência ecológica.
-- [[4 - Zettelkasten/E/E.5 Governança internacional e participação]]: assimetria sistemática Norte-Sul no regime climático.
-- [[4 - Zettelkasten/F/F.1 Território e recursos naturais]]: *land grabbing* internacional como manifestação concreta.
-- [[4 - Zettelkasten/F/F.2 Energia, carbono e clima]]: *carbon imperialism* e dívida climática.
-- [[4 - Zettelkasten/F/F.3 Resíduos, poluição e urbanização]]: transferência internacional de resíduos como face residual.
-- [[4 - Zettelkasten/H/H.01 Evidências, indicadores empíricos, dados]]: dados quantitativos sobre troca ecologicamente desigual.
+- [[E/E.2 Mercantilização e instrumentos econômicos]]: mercantilização como mecanismo Norte-Sul de transferência ecológica.
+- [[E/E.5 Governança internacional e participação]]: assimetria sistemática Norte-Sul no regime climático.
+- [[F/F.1 Território e recursos naturais]]: *land grabbing* internacional como manifestação concreta.
+- [[F/F.2 Energia, carbono e clima]]: *carbon imperialism* e dívida climática.
+- [[F/F.3 Resíduos, poluição e urbanização]]: transferência internacional de resíduos como face residual.
+- [[H/H.01 Evidências, indicadores empíricos, dados]]: dados quantitativos sobre troca ecologicamente desigual.

@@ -25,43 +25,43 @@ A lista abaixo registra os dez itens de demanda que aparecem em três ou mais ca
 
 1. **Conceito: forma da equivalência e princípio da expropriação como faces co-constitutivas.**
    - Aparece em: J.01 (1.3), J.02 (2.2 e 2.4), J.05 (5.7), J.06 (6.1).
-   - Casa proposta: [[4 - Zettelkasten/C/C.01 Forma jurídica, propriedade; contrato; personalidade]].
+   - Casa proposta: [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]].
 
 2. **Conceito: *Landnahme* ecológica e temporal como categoria-chave da financeirização verde.**
    - Aparece em: J.01 (1.3), J.02 (2.2), J.04 (4.4), J.05 (5.6), J.06 (6.4 nas três frentes).
-   - Casa proposta: [[4 - Zettelkasten/C/C.04 Dinheiro, crédito; finança como forma social]] com subnota dedicada C.04.x; possibilidade de nota transversal nova.
+   - Casa proposta: [[C/C.04 Dinheiro, crédito; finança como forma social]] com subnota dedicada C.04.x; possibilidade de nota transversal nova.
 
 3. **Operação: campo internacional em formação da crítica jurídica materialista da forma-mercadoria aplicada à ecologia (Quastel 2016, Knox 2018-2024, Telésforo 2024, O'Sullivan 2024, Baars 2019, Tzouvala 2020, Özsu 2023, Dehm 2020-2021, TWAIL).**
    - Aparece em: J.01 (1.2), J.03 (3.5), J.05 (5.1, 5.2, 5.3), J.06 (6.4).
-   - Casa proposta: [[4 - Zettelkasten/C/C.99 Índice C]] como mapa de campo, ou nova nota transversal C.06 dedicada.
+   - Casa proposta: [[C/C.99 Índice C]] como mapa de campo, ou nova nota transversal C.06 dedicada.
 
 4. **Conceito: reprodução sociojurídica como momento da reprodução capitalista ecologicamente desigual.**
    - Aparece em: J.01 (1.3), J.02 (2.4), J.06 (6.1).
-   - Casa proposta: [[4 - Zettelkasten/C/C.01 Forma jurídica, propriedade; contrato; personalidade]] em cruzamento com [[4 - Zettelkasten/B/B.06 Reprodução ampliada (esquemas)]].
+   - Casa proposta: [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]] em cruzamento com [[B/B.06 Reprodução ampliada (esquemas)]].
 
 5. **Conceito: violência jurídica como categoria de trânsito entre níveis de abstração (Gonçalves Leite revisitado e ampliado em chave ecológica).**
    - Aparece em: J.01 (1.3), J.02 (2.2), J.06 (6.1).
-   - Casa proposta: [[4 - Zettelkasten/C/C.01 Forma jurídica, propriedade; contrato; personalidade]] como subnota dedicada.
+   - Casa proposta: [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]] como subnota dedicada.
 
 6. **Conceito: capital-imperialismo dependente (Fontes) e a expropriação ecológica diferencial.**
    - Aparece em: J.02 (2.2), J.03 (3.3), J.06 (6.3).
-   - Casa proposta: [[4 - Zettelkasten/D/D.05 Centro–periferia (estrutura histórica)]] em cruzamento com [[4 - Zettelkasten/C/C.01 Forma jurídica, propriedade; contrato; personalidade]].
+   - Casa proposta: [[D/D.05 Centro–periferia (estrutura histórica)]] em cruzamento com [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]].
 
 7. **Conceito: forma-mercadoria pachukaniana aplicada à ecologia (Quastel em Mount Polley como precedente analítico, Knox 2024 e o *commodity-form approach* aplicado ao clima).**
    - Aparece em: J.01 (1.3), J.05 (5.1), J.06 (6.4).
-   - Casa proposta: [[4 - Zettelkasten/C/C.01 Forma jurídica, propriedade; contrato; personalidade]] em cruzamento com [[4 - Zettelkasten/E/E.2 Mercantilização e instrumentos econômicos]].
+   - Casa proposta: [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]] em cruzamento com [[E/E.2 Mercantilização e instrumentos econômicos]].
 
 8. **Operação: TWAIL contemporâneo (Pahuja, Anghie, Chimni) e o regime climático em chave de violência lenta (Dehm).**
    - Aparece em: J.01 (1.2), J.05 (5.2), J.06 (6.4).
-   - Casa proposta: [[4 - Zettelkasten/C/C.05 Mercado mundial]] em cruzamento com [[4 - Zettelkasten/E/E.5 Governança internacional e participação]] e [[4 - Zettelkasten/G/G.80 Violência lenta & zonas de sacrifício]]; possibilidade de subnota dedicada na nota de campo internacional.
+   - Casa proposta: [[C/C.05 Mercado mundial]] em cruzamento com [[E/E.5 Governança internacional e participação]] e [[G/G.80 Violência lenta & zonas de sacrifício]]; possibilidade de subnota dedicada na nota de campo internacional.
 
 9. **Conceito: financeirização verde como categoria.**
    - Aparece em: J.01 (1.3), J.04 (4.4), J.05 (5.6).
-   - Casa proposta: [[4 - Zettelkasten/D/D.02 Financeirização (pós-1980)]] como subdivisão dedicada D.02.x ou nova nota transversal entre D, C e E.
+   - Casa proposta: [[D/D.02 Financeirização (pós-1980)]] como subdivisão dedicada D.02.x ou nova nota transversal entre D, C e E.
 
 10. **Achado: silêncio partilhado das tradições materialistas sobre as mediações jurídico-estatais que organizam a distribuição assimétrica.**
     - Aparece em: J.02 (2.1.6, 2.2.9 como limite-interno), J.03 (3.5 como achado central), J.06 (6.1 como tese demonstrada).
-    - Casa proposta: [[4 - Zettelkasten/G/G.90 Síntese G]] em conexão com [[4 - Zettelkasten/C/C.01 Forma jurídica, propriedade; contrato; personalidade]] como achado fundador da hipótese.
+    - Casa proposta: [[G/G.90 Síntese G]] em conexão com [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]] como achado fundador da hipótese.
 
 ## Observações operacionais
 

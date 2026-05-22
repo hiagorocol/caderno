@@ -6,15 +6,15 @@ status: rascunho
 data_criacao: 2026-05-09
 tags: [B, RamoI, wertformanalyse, valor, trabalho-abstrato, NLM]
 conexoes_ascendentes:
-  - [[A.01 Como funciona este sistema]]
-  - [[A.03 Método dialético]]
+  - [[A/A.01 Como funciona este sistema]]
+  - [[A/A.03 Método dialético]]
 conexoes_relacionadas:
-  - [[B.02 Mercadoria; dinheiro; capital (circuitos)]]
-  - [[B.04 Metabolismo social (Stoffwechsel)]]
+  - [[B/B.02 Mercadoria; dinheiro; capital (circuitos)]]
+  - [[B/B.04 Metabolismo social (Stoffwechsel)]]
 conexoes_descendentes:
-  - [[B.03 Mais-valor; TTSN]]
-  - [[C.01 Forma jurídica, propriedade; contrato; personalidade]]
-  - [[C.04 Dinheiro, crédito; finança como forma social]]
+  - [[B/B.03 Mais-valor; TTSN]]
+  - [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]]
+  - [[C/C.04 Dinheiro, crédito; finança como forma social]]
 ---
 
 # B.01 Valor; valor de uso × valor de troca; trabalho abstrato
@@ -67,10 +67,10 @@ A tradição da *Wertformanalyse* preserva tensão dupla. Primeiro, leitura natu
 - [[2 - Source Material/BACKUP_2026-05-16/A/A.03 Método dialético]]: o método dialético cuja operação metodológica concreta começa pela forma-valor.
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/B/B.02 Mercadoria; dinheiro; capital (circuitos)]]: desdobramento sistemático do valor em mercadoria, dinheiro e capital.
-- [[4 - Zettelkasten/B/B.04 Metabolismo social (Stoffwechsel)]]: a categoria ontológica que se cruza com a forma-valor como sua condição material.
+- [[B/B.02 Mercadoria; dinheiro; capital (circuitos)]]: desdobramento sistemático do valor em mercadoria, dinheiro e capital.
+- [[B/B.04 Metabolismo social (Stoffwechsel)]]: a categoria ontológica que se cruza com a forma-valor como sua condição material.
 
 ### ↓ Manifestações concretas
-- [[4 - Zettelkasten/B/B.03 Mais-valor; TTSN]]: o valor que se valoriza pela apropriação do trabalho excedente.
+- [[B/B.03 Mais-valor; TTSN]]: o valor que se valoriza pela apropriação do trabalho excedente.
 - [[2 - Source Material/BACKUP_2026-05-16/C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: forma jurídica como mediação coextensiva à forma-valor.
 - [[2 - Source Material/BACKUP_2026-05-16/C/C.04 Dinheiro, crédito; finança como forma social]]: dinheiro como forma de manifestação do valor que se autonomiza no crédito.

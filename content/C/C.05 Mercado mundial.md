@@ -6,17 +6,17 @@ status: rascunho
 data_criacao: 2026-05-09
 tags: [C, RamoII, mercado-mundial, imperialismo, soberania, TWAIL, NLM]
 conexoes_ascendentes:
-  - [[B.02 Mercadoria; dinheiro; capital (circuitos)]]
-  - [[B.06 Reprodução ampliada (esquemas)]]
+  - [[B/B.02 Mercadoria; dinheiro; capital (circuitos)]]
+  - [[B/B.06 Reprodução ampliada (esquemas)]]
 conexoes_relacionadas:
-  - [[C.01 Forma jurídica, propriedade; contrato; personalidade]]
-  - [[C.02 Estado (escolas contemporâneas)]]
-  - [[C.04 Dinheiro, crédito; finança como forma social]]
+  - [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]]
+  - [[C/C.02 Estado (escolas contemporâneas)]]
+  - [[C/C.04 Dinheiro, crédito; finança como forma social]]
 conexoes_descendentes:
-  - [[D.03 Reprimarização e neoextrativismo]]
-  - [[D.05 Centro–periferia (estrutura histórica)]]
-  - [[E.5 Governança internacional e participação]]
-  - [[G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]
+  - [[D/D.03 Reprimarização e neoextrativismo]]
+  - [[D/D.05 Centro–periferia (estrutura histórica)]]
+  - [[E/E.5 Governança internacional e participação]]
+  - [[G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]
 ---
 
 # C.05 Mercado mundial
@@ -60,16 +60,16 @@ A tensão preservada em C.05 é tripla. Primeiro, mercado mundial como categoria
 ## Conexões
 
 ### ↑ Fundamentação
-- [[4 - Zettelkasten/B/B.02 Mercadoria; dinheiro; capital (circuitos)]]: os circuitos cuja escala internacional é o mercado mundial.
-- [[4 - Zettelkasten/B/B.06 Reprodução ampliada (esquemas)]]: as condições de reprodução em escala internacional e o problema das esferas não-capitalistas.
+- [[B/B.02 Mercadoria; dinheiro; capital (circuitos)]]: os circuitos cuja escala internacional é o mercado mundial.
+- [[B/B.06 Reprodução ampliada (esquemas)]]: as condições de reprodução em escala internacional e o problema das esferas não-capitalistas.
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: a soberania como forma jurídica proprietária aplicada aos Estados.
-- [[4 - Zettelkasten/C/C.02 Estado (escolas contemporâneas)]]: o Estado capitalista em escala internacional.
-- [[4 - Zettelkasten/C/C.04 Dinheiro, crédito; finança como forma social]]: a finança em escala internacional e a dívida soberana.
+- [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: a soberania como forma jurídica proprietária aplicada aos Estados.
+- [[C/C.02 Estado (escolas contemporâneas)]]: o Estado capitalista em escala internacional.
+- [[C/C.04 Dinheiro, crédito; finança como forma social]]: a finança em escala internacional e a dívida soberana.
 
 ### ↓ Manifestações concretas
-- [[4 - Zettelkasten/D/D.03 Reprimarização e neoextrativismo]]: a reprimarização das economias periféricas pós-2000.
-- [[4 - Zettelkasten/D/D.05 Centro–periferia (estrutura histórica)]]: capital-imperialismo dependente brasileiro e hierarquia interna ao Sul.
-- [[4 - Zettelkasten/E/E.5 Governança internacional e participação]]: tratados climáticos, ISDS e arquitetura institucional internacional.
-- [[4 - Zettelkasten/G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]: troca ecologicamente desigual como manifestação contemporânea.
+- [[D/D.03 Reprimarização e neoextrativismo]]: a reprimarização das economias periféricas pós-2000.
+- [[D/D.05 Centro–periferia (estrutura histórica)]]: capital-imperialismo dependente brasileiro e hierarquia interna ao Sul.
+- [[E/E.5 Governança internacional e participação]]: tratados climáticos, ISDS e arquitetura institucional internacional.
+- [[G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]: troca ecologicamente desigual como manifestação contemporânea.

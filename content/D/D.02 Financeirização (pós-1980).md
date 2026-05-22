@@ -6,17 +6,17 @@ status: rascunho
 data_criacao: 2026-05-09
 tags: [RamoIII, financeirizacao, financeirizacao-verde, wall-street-consensus, landnahme-temporal, capital-ficticio]
 conexoes_ascendentes:
-  - [[B.02 Mercadoria; dinheiro; capital (circuitos)]]
-  - [[B.03 Mais-valor; TTSN]]
-  - [[C.04 Dinheiro, crédito; finança como forma social]]
+  - [[B/B.02 Mercadoria; dinheiro; capital (circuitos)]]
+  - [[B/B.03 Mais-valor; TTSN]]
+  - [[C/C.04 Dinheiro, crédito; finança como forma social]]
 conexoes_relacionadas:
-  - [[D.01 Neoliberalismo e reestruturação produtiva]]
-  - [[D.04 Periodizações da crise]]
+  - [[D/D.01 Neoliberalismo e reestruturação produtiva]]
+  - [[D/D.04 Periodizações da crise]]
 conexoes_descendentes:
-  - [[D.05 Centro–periferia (estrutura histórica)]]
-  - [[E.2 Mercantilização e instrumentos econômicos]]
-  - [[E.5 Governança internacional e participação]]
-  - [[G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]
+  - [[D/D.05 Centro–periferia (estrutura histórica)]]
+  - [[E/E.2 Mercantilização e instrumentos econômicos]]
+  - [[E/E.5 Governança internacional e participação]]
+  - [[G/G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]
 ---
 
 # D.02 Financeirização (pós-1980)
@@ -78,16 +78,16 @@ A tensão preservada em D.02 é tripla. Primeiro, financeirização como autonom
 ## Conexões
 
 ### ↑ Fundamentação
-- [[4 - Zettelkasten/B/B.02 Mercadoria; dinheiro; capital (circuitos)]]: o capital fictício cuja exposição categorial sustenta a financeirização contemporânea.
-- [[4 - Zettelkasten/B/B.03 Mais-valor; TTSN]]: a financeirização como contratendência efetiva à queda da taxa de lucro.
-- [[4 - Zettelkasten/C/C.04 Dinheiro, crédito; finança como forma social]]: a finança como forma social cuja configuração histórica é tematizada aqui.
+- [[B/B.02 Mercadoria; dinheiro; capital (circuitos)]]: o capital fictício cuja exposição categorial sustenta a financeirização contemporânea.
+- [[B/B.03 Mais-valor; TTSN]]: a financeirização como contratendência efetiva à queda da taxa de lucro.
+- [[C/C.04 Dinheiro, crédito; finança como forma social]]: a finança como forma social cuja configuração histórica é tematizada aqui.
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/D/D.01 Neoliberalismo e reestruturação produtiva]]: a reestruturação cujo aspecto financeiro é a financeirização.
-- [[4 - Zettelkasten/D/D.04 Periodizações da crise]]: a periodização da crise pós-2008 que articula a financeirização contemporânea.
+- [[D/D.01 Neoliberalismo e reestruturação produtiva]]: a reestruturação cujo aspecto financeiro é a financeirização.
+- [[D/D.04 Periodizações da crise]]: a periodização da crise pós-2008 que articula a financeirização contemporânea.
 
 ### ↓ Manifestações concretas
-- [[4 - Zettelkasten/D/D.05 Centro–periferia (estrutura histórica)]]: dívida climática brasileira como manifestação categorial.
-- [[4 - Zettelkasten/E/E.2 Mercantilização e instrumentos econômicos]]: *green bonds*, *blended finance* e *derisking* como dispositivos.
-- [[4 - Zettelkasten/E/E.5 Governança internacional e participação]]: arquitetura institucional internacional da financeirização verde.
-- [[4 - Zettelkasten/G/G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]: dívida climática e reparações como contraposição.
+- [[D/D.05 Centro–periferia (estrutura histórica)]]: dívida climática brasileira como manifestação categorial.
+- [[E/E.2 Mercantilização e instrumentos econômicos]]: *green bonds*, *blended finance* e *derisking* como dispositivos.
+- [[E/E.5 Governança internacional e participação]]: arquitetura institucional internacional da financeirização verde.
+- [[G/G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]: dívida climática e reparações como contraposição.

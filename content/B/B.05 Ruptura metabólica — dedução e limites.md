@@ -6,19 +6,19 @@ status: rascunho
 data_criacao: 2026-05-09
 tags: [B, RamoI, ruptura-metabolica, metabolismo-social, MEGA2, NLM, decrescimento]
 conexoes_ascendentes:
-  - [[B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]
-  - [[B.02 Mercadoria; dinheiro; capital (circuitos)]]
-  - [[B.04 Metabolismo social (Stoffwechsel)]]
+  - [[B/B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]
+  - [[B/B.02 Mercadoria; dinheiro; capital (circuitos)]]
+  - [[B/B.04 Metabolismo social (Stoffwechsel)]]
 conexoes_relacionadas:
-  - [[B.06 Reprodução ampliada (esquemas)]]
-  - [[B.03 Mais-valor; TTSN]]
+  - [[B/B.06 Reprodução ampliada (esquemas)]]
+  - [[B/B.03 Mais-valor; TTSN]]
 conexoes_descendentes:
-  - [[F.1 Território e recursos naturais]]
-  - [[F.2 Energia, carbono e clima]]
-  - [[F.3 Resíduos, poluição e urbanização]]
-  - [[G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]
-  - [[D.02 Financeirização (pós-1980)]]
-  - [[C.01 Forma jurídica, propriedade; contrato; personalidade]]
+  - [[F/F.1 Território e recursos naturais]]
+  - [[F/F.2 Energia, carbono e clima]]
+  - [[F/F.3 Resíduos, poluição e urbanização]]
+  - [[G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]
+  - [[D/D.02 Financeirização (pós-1980)]]
+  - [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]]
 ---
 
 # B.05 Ruptura metabólica — dedução e limites
@@ -65,13 +65,13 @@ Os limites internos da categoria de ruptura metabólica organizam a transição 
 ## Conexões
 
 ### ↑ Fundamentação
-- [[4 - Zettelkasten/B/B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]: a forma-valor cuja contradição com o metabolismo natural se desdobra na ruptura.
-- [[4 - Zettelkasten/B/B.02 Mercadoria; dinheiro; capital (circuitos)]]: os circuitos de valorização que produzem a ruptura como sua condição material.
-- [[4 - Zettelkasten/B/B.04 Metabolismo social (Stoffwechsel)]]: a categoria ontológica que precede a ruptura como sua condição lógica.
+- [[B/B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]: a forma-valor cuja contradição com o metabolismo natural se desdobra na ruptura.
+- [[B/B.02 Mercadoria; dinheiro; capital (circuitos)]]: os circuitos de valorização que produzem a ruptura como sua condição material.
+- [[B/B.04 Metabolismo social (Stoffwechsel)]]: a categoria ontológica que precede a ruptura como sua condição lógica.
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/B/B.06 Reprodução ampliada (esquemas)]]: a reprodução produtiva pressupõe metabolismo material cuja ruptura é tema desta nota.
-- [[4 - Zettelkasten/B/B.03 Mais-valor; TTSN]]: a contradição ecológica articulada à crise de lucratividade pela tradição Foster-Magdoff.
+- [[B/B.06 Reprodução ampliada (esquemas)]]: a reprodução produtiva pressupõe metabolismo material cuja ruptura é tema desta nota.
+- [[B/B.03 Mais-valor; TTSN]]: a contradição ecológica articulada à crise de lucratividade pela tradição Foster-Magdoff.
 
 ### ↓ Manifestações concretas
 - [[2 - Source Material/BACKUP_2026-05-16/F/F.1 Território e recursos naturais]]: o domínio material em que a ruptura se manifesta como conflito territorial.

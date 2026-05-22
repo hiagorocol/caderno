@@ -6,16 +6,16 @@ status: rascunho
 data_criacao: 2026-05-09
 tags: [C, RamoII, dinheiro, credito, capital-ficticio, financeirizacao, landnahme-temporal, NLM]
 conexoes_ascendentes:
-  - [[B.02 Mercadoria; dinheiro; capital (circuitos)]]
-  - [[B.03 Mais-valor; TTSN]]
-  - [[C.03 Concorrência; preços de produção]]
+  - [[B/B.02 Mercadoria; dinheiro; capital (circuitos)]]
+  - [[B/B.03 Mais-valor; TTSN]]
+  - [[C/C.03 Concorrência; preços de produção]]
 conexoes_relacionadas:
-  - [[C.01 Forma jurídica, propriedade; contrato; personalidade]]
-  - [[C.05 Mercado mundial]]
+  - [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]]
+  - [[C/C.05 Mercado mundial]]
 conexoes_descendentes:
-  - [[D.02 Financeirização (pós-1980)]]
-  - [[D.05 Centro–periferia (estrutura histórica)]]
-  - [[E.2 Mercantilização e instrumentos econômicos]]
+  - [[D/D.02 Financeirização (pós-1980)]]
+  - [[D/D.05 Centro–periferia (estrutura histórica)]]
+  - [[E/E.2 Mercantilização e instrumentos econômicos]]
 ---
 
 # C.04 Dinheiro, crédito; finança como forma social
@@ -57,15 +57,15 @@ A tensão preservada é entre Bellofiore e Lapavitsas sobre o estatuto categoria
 ## Conexões
 
 ### ↑ Fundamentação
-- [[4 - Zettelkasten/B/B.02 Mercadoria; dinheiro; capital (circuitos)]]: o dinheiro e o capital fictício cuja exposição C.04 prossegue.
-- [[4 - Zettelkasten/B/B.03 Mais-valor; TTSN]]: a contratendência da financeirização à queda da taxa de lucro.
-- [[4 - Zettelkasten/C/C.03 Concorrência; preços de produção]]: o capital portador de juros como autonomização da concorrência.
+- [[B/B.02 Mercadoria; dinheiro; capital (circuitos)]]: o dinheiro e o capital fictício cuja exposição C.04 prossegue.
+- [[B/B.03 Mais-valor; TTSN]]: a contratendência da financeirização à queda da taxa de lucro.
+- [[C/C.03 Concorrência; preços de produção]]: o capital portador de juros como autonomização da concorrência.
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: a forma jurídica da propriedade que sustenta o capital fictício como título.
-- [[4 - Zettelkasten/C/C.05 Mercado mundial]]: a finança em escala internacional e a dívida soberana periférica.
+- [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: a forma jurídica da propriedade que sustenta o capital fictício como título.
+- [[C/C.05 Mercado mundial]]: a finança em escala internacional e a dívida soberana periférica.
 
 ### ↓ Manifestações concretas
-- [[4 - Zettelkasten/D/D.02 Financeirização (pós-1980)]]: a financeirização como configuração histórico-estrutural pós-1980.
-- [[4 - Zettelkasten/D/D.05 Centro–periferia (estrutura histórica)]]: dívida climática brasileira e capital-imperialismo dependente.
-- [[4 - Zettelkasten/E/E.2 Mercantilização e instrumentos econômicos]]: *green bonds*, *blended finance* e *derisking* como cristalização institucional da *Landnahme* temporal.
+- [[D/D.02 Financeirização (pós-1980)]]: a financeirização como configuração histórico-estrutural pós-1980.
+- [[D/D.05 Centro–periferia (estrutura histórica)]]: dívida climática brasileira e capital-imperialismo dependente.
+- [[E/E.2 Mercantilização e instrumentos econômicos]]: *green bonds*, *blended finance* e *derisking* como cristalização institucional da *Landnahme* temporal.

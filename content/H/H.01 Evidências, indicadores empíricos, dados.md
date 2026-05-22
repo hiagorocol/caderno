@@ -18,21 +18,21 @@ tags:
   - "#agua"
   - "#clima"
 conexoes_ascendentes:
-  - "[[D.01 Quadro metodológico (Marx, NML; herm. jurídica; revisão sistemática)]]"
-  - "[[D.05 Categoria de evidência empírica na crítica da economia política]]"
-  - "[[E.01 Bibliografia primária (Marx, NML, marxismo brasileiro)]]"
-  - "[[F.01 Domínios materiais; F.2 Solo, alimento e cadeias agrárias; F.4 Água]]"
+  - "[[D/D.01 Quadro metodológico (Marx, NML; herm. jurídica; revisão sistemática)]]"
+  - "[[D/D.05 Categoria de evidência empírica na crítica da economia política]]"
+  - "[[E/E.01 Bibliografia primária (Marx, NML, marxismo brasileiro)]]"
+  - "[[F/F.01 Domínios materiais; F.2 Solo, alimento e cadeias agrárias; F.4 Água]]"
 conexoes_relacionadas:
-  - "[[4 - Zettelkasten/G/G.10 Ecofeminismos]]"
-  - "[[4 - Zettelkasten/G/G.20 Racismo ambiental & justiça ambiental crítica]]"
-  - "[[4 - Zettelkasten/G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]"
-  - "[[4 - Zettelkasten/G/G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]"
-  - "[[4 - Zettelkasten/G/G.60 Ecologia decolonial & colonialismo ambiental]]"
-  - "[[4 - Zettelkasten/G/G.70 Ecologismo dos pobres & conflitos territoriais]]"
-  - "[[4 - Zettelkasten/G/G.80 Violência lenta & zonas de sacrifício]]"
+  - "[[G/G.10 Ecofeminismos]]"
+  - "[[G/G.20 Racismo ambiental & justiça ambiental crítica]]"
+  - "[[G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]"
+  - "[[G/G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]"
+  - "[[G/G.60 Ecologia decolonial & colonialismo ambiental]]"
+  - "[[G/G.70 Ecologismo dos pobres & conflitos territoriais]]"
+  - "[[G/G.80 Violência lenta & zonas de sacrifício]]"
 conexoes_descendentes:
-  - "[[4 - Zettelkasten/H/H.02 Corpus jurídico-documental (protocolo de extração)]]"
-  - "[[4 - Zettelkasten/H/H.90 Síntese H]]"
+  - "[[H/H.02 Corpus jurídico-documental (protocolo de extração)]]"
+  - "[[H/H.90 Síntese H]]"
 ---
 
 # H.01 Evidências, indicadores empíricos, dados
@@ -200,39 +200,39 @@ A articulação com G.30 (imperialismo ecológico e troca ecologicamente desigua
 ## Conexões
 
 Ascendentes:
-- [[D.01 Quadro metodológico (Marx, NML; herm. jurídica; revisão sistemática)]]
-- [[D.02 Materialismo histórico-geográfico (NML aplicado)]]
-- [[D.03 Hermenêutica jurídica crítica]]
-- [[D.05 Categoria de evidência empírica na crítica da economia política]]
-- [[E.1 Bibliografia primária (Marx, NML, marxismo brasileiro)]]
-- [[E.2 Bibliografia ambiental crítica]]
-- [[E.4 Bibliografia jurídico-ambiental]]
-- [[E.5 Bibliografia metodológica]]
-- [[F.1 Domínios materiais (eixo)]]
-- [[F.2 Solo, alimento e cadeias agrárias]]
-- [[F.3 Florestas e biodiversidade]]
-- [[F.4 Água]]
-- [[F.5 Energia e clima]]
+- [[D/D.01 Quadro metodológico (Marx, NML; herm. jurídica; revisão sistemática)]]
+- [[D/D.02 Materialismo histórico-geográfico (NML aplicado)]]
+- [[D/D.03 Hermenêutica jurídica crítica]]
+- [[D/D.05 Categoria de evidência empírica na crítica da economia política]]
+- [[E/E.1 Bibliografia primária (Marx, NML, marxismo brasileiro)]]
+- [[E/E.2 Bibliografia ambiental crítica]]
+- [[E/E.4 Bibliografia jurídico-ambiental]]
+- [[E/E.5 Bibliografia metodológica]]
+- [[F/F.1 Domínios materiais (eixo)]]
+- [[F/F.2 Solo, alimento e cadeias agrárias]]
+- [[F/F.3 Florestas e biodiversidade]]
+- [[F/F.4 Água]]
+- [[F/F.5 Energia e clima]]
 
 Relacionadas:
-- [[B.05 Bloco categorial ambiental marxista]]
-- [[B.06 Bloco categorial jurídico]]
-- [[B.07 Bloco categorial político]]
-- [[C.01 Antinomias capital-natureza]]
-- [[4 - Zettelkasten/G/G.10 Ecofeminismos]]
-- [[4 - Zettelkasten/G/G.20 Racismo ambiental & justiça ambiental crítica]]
-- [[4 - Zettelkasten/G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]
-- [[G.40 Modo de vida imperial]]
-- [[4 - Zettelkasten/G/G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]
-- [[4 - Zettelkasten/G/G.60 Ecologia decolonial & colonialismo ambiental]]
-- [[4 - Zettelkasten/G/G.70 Ecologismo dos pobres & conflitos territoriais]]
-- [[4 - Zettelkasten/G/G.80 Violência lenta & zonas de sacrifício]]
+- [[B/B.05 Bloco categorial ambiental marxista]]
+- [[B/B.06 Bloco categorial jurídico]]
+- [[B/B.07 Bloco categorial político]]
+- [[C/C.01 Antinomias capital-natureza]]
+- [[G/G.10 Ecofeminismos]]
+- [[G/G.20 Racismo ambiental & justiça ambiental crítica]]
+- [[G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]
+- [[G/G.40 Modo de vida imperial & externalização|G.40 Modo de vida imperial]]
+- [[G/G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]
+- [[G/G.60 Ecologia decolonial & colonialismo ambiental]]
+- [[G/G.70 Ecologismo dos pobres & conflitos territoriais]]
+- [[G/G.80 Violência lenta & zonas de sacrifício]]
 
 Descendentes:
-- [[4 - Zettelkasten/H/H.02 Corpus jurídico-documental (protocolo de extração)]]
-- [[J.01 Síntese conceitual-categorial]]
-- [[J.02 Síntese metodológica]]
-- [[J.03 Síntese jurídica]]
-- [[J.04 Síntese empírica]]
-- [[J.05 Síntese categorial transversal]]
-- [[J.06 Síntese arquitetônica final]]
+- [[H/H.02 Corpus jurídico-documental (protocolo de extração)]]
+- [[J/J.01 Capítulo 1|J.01 Síntese conceitual-categorial]]
+- [[J/J.02 Capítulo 2|J.02 Síntese metodológica]]
+- [[J/J.03 Síntese jurídica]]
+- [[J/J.04 Síntese empírica]]
+- [[J/J.05 Síntese categorial transversal]]
+- [[J/J.06 Síntese arquitetônica final]]

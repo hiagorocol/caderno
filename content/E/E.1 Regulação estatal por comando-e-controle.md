@@ -6,22 +6,22 @@ status: rascunho
 data_criacao: 2026-05-09
 tags: [RamoIII, regulacao-ambiental, comando-e-controle, licenciamento, violencia-juridica, forma-juridica]
 conexoes_ascendentes:
-  - [[C.01 Forma jurídica, propriedade; contrato; personalidade]]
-  - [[C.02 Estado (escolas contemporâneas)]]
-  - [[D.01 Neoliberalismo e reestruturação produtiva]]
-  - [[B.05 Ruptura metabólica — dedução e limites]]
+  - [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]]
+  - [[C/C.02 Estado (escolas contemporâneas)]]
+  - [[D/D.01 Neoliberalismo e reestruturação produtiva]]
+  - [[B/B.05 Ruptura metabólica — dedução e limites]]
 conexoes_relacionadas:
-  - [[E.2 Mercantilização e instrumentos econômicos]]
-  - [[E.3 Governança corporativa e disclosure]]
-  - [[E.4 Judicialização e responsabilização]]
-  - [[E.5 Governança internacional e participação]]
+  - [[E/E.2 Mercantilização e instrumentos econômicos]]
+  - [[E/E.3 Governança corporativa e disclosure]]
+  - [[E/E.4 Judicialização e responsabilização]]
+  - [[E/E.5 Governança internacional e participação]]
 conexoes_descendentes:
-  - [[F.1 Território e recursos naturais]]
-  - [[F.2 Energia, carbono e clima]]
-  - [[F.3 Resíduos, poluição e urbanização]]
-  - [[G.20 Racismo ambiental & justiça ambiental crítica]]
-  - [[G.70 Ecologismo dos pobres & conflitos territoriais]]
-  - [[H.02 Corpus jurídico-documental (protocolo de extração)]]
+  - [[F/F.1 Território e recursos naturais]]
+  - [[F/F.2 Energia, carbono e clima]]
+  - [[F/F.3 Resíduos, poluição e urbanização]]
+  - [[G/G.20 Racismo ambiental & justiça ambiental crítica]]
+  - [[G/G.70 Ecologismo dos pobres & conflitos territoriais]]
+  - [[H/H.02 Corpus jurídico-documental (protocolo de extração)]]
 ---
 
 # E.1 Regulação estatal por comando-e-controle
@@ -76,21 +76,21 @@ A tensão preservada na nota é tripla. Primeiro, comando-e-controle como técni
 ## Conexões
 
 ### ↑ Fundamentação
-- [[4 - Zettelkasten/C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: a forma jurídica cuja concretização institucional o dispositivo realiza.
-- [[4 - Zettelkasten/C/C.02 Estado (escolas contemporâneas)]]: o Estado regulador ambiental como configuração da forma estatal.
-- [[4 - Zettelkasten/D/D.01 Neoliberalismo e reestruturação produtiva]]: a hegemonia neoliberal sob a qual o comando-e-controle se reposicionou como infraestrutura.
-- [[4 - Zettelkasten/B/B.05 Ruptura metabólica — dedução e limites]]: a ruptura cuja gestão administrativa o dispositivo opera.
+- [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: a forma jurídica cuja concretização institucional o dispositivo realiza.
+- [[C/C.02 Estado (escolas contemporâneas)]]: o Estado regulador ambiental como configuração da forma estatal.
+- [[D/D.01 Neoliberalismo e reestruturação produtiva]]: a hegemonia neoliberal sob a qual o comando-e-controle se reposicionou como infraestrutura.
+- [[B/B.05 Ruptura metabólica — dedução e limites]]: a ruptura cuja gestão administrativa o dispositivo opera.
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/E/E.2 Mercantilização e instrumentos econômicos]]: os instrumentos econômicos pressupõem o comando-e-controle como base regulatória.
-- [[4 - Zettelkasten/E/E.3 Governança corporativa e disclosure]]: a governança privada pressupõe os parâmetros legais da regulação estatal.
-- [[4 - Zettelkasten/E/E.4 Judicialização e responsabilização]]: a litigância ambiental opera frequentemente sobre o descumprimento de normas regulatórias.
-- [[4 - Zettelkasten/E/E.5 Governança internacional e participação]]: a regulação internacional ambiental opera por arquitetura análoga em escala interestatal.
+- [[E/E.2 Mercantilização e instrumentos econômicos]]: os instrumentos econômicos pressupõem o comando-e-controle como base regulatória.
+- [[E/E.3 Governança corporativa e disclosure]]: a governança privada pressupõe os parâmetros legais da regulação estatal.
+- [[E/E.4 Judicialização e responsabilização]]: a litigância ambiental opera frequentemente sobre o descumprimento de normas regulatórias.
+- [[E/E.5 Governança internacional e participação]]: a regulação internacional ambiental opera por arquitetura análoga em escala interestatal.
 
 ### ↓ Manifestações concretas
-- [[4 - Zettelkasten/F/F.1 Território e recursos naturais]]: licenciamento de empreendimentos como dispositivo concreto de apropriação territorial.
-- [[4 - Zettelkasten/F/F.2 Energia, carbono e clima]]: padrões regulatórios de emissões como modulação do regime fóssil.
-- [[4 - Zettelkasten/F/F.3 Resíduos, poluição e urbanização]]: padrões de poluição e gestão de resíduos como face urbana da regulação.
-- [[4 - Zettelkasten/G/G.20 Racismo ambiental & justiça ambiental crítica]]: distribuição racializada do risco ambiental sob regulação formal igualitária.
-- [[4 - Zettelkasten/G/G.70 Ecologismo dos pobres & conflitos territoriais]]: criminalização de comunidades tradicionais sob aparato regulatório.
-- [[4 - Zettelkasten/H/H.02 Corpus jurídico-documental (protocolo de extração)]]: corpus normativo brasileiro do licenciamento ambiental.
+- [[F/F.1 Território e recursos naturais]]: licenciamento de empreendimentos como dispositivo concreto de apropriação territorial.
+- [[F/F.2 Energia, carbono e clima]]: padrões regulatórios de emissões como modulação do regime fóssil.
+- [[F/F.3 Resíduos, poluição e urbanização]]: padrões de poluição e gestão de resíduos como face urbana da regulação.
+- [[G/G.20 Racismo ambiental & justiça ambiental crítica]]: distribuição racializada do risco ambiental sob regulação formal igualitária.
+- [[G/G.70 Ecologismo dos pobres & conflitos territoriais]]: criminalização de comunidades tradicionais sob aparato regulatório.
+- [[H/H.02 Corpus jurídico-documental (protocolo de extração)]]: corpus normativo brasileiro do licenciamento ambiental.

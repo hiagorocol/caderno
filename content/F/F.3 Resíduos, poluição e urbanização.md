@@ -6,26 +6,26 @@ status: rascunho
 data_criacao: 2026-05-09
 tags: [RamoIV, residuos, poluicao, urbanizacao, metabolismo-urbano, ruptura-cidade-campo, zona-de-sacrificio, wastelanding]
 conexoes_ascendentes:
-  - [[B.05 Ruptura metabólica — dedução e limites]]
-  - [[B.06 Reprodução ampliada (esquemas)]]
-  - [[C.04 Dinheiro, crédito; finança como forma social]]
-  - [[D.01 Neoliberalismo e reestruturação produtiva]]
+  - [[B/B.05 Ruptura metabólica — dedução e limites]]
+  - [[B/B.06 Reprodução ampliada (esquemas)]]
+  - [[C/C.04 Dinheiro, crédito; finança como forma social]]
+  - [[D/D.01 Neoliberalismo e reestruturação produtiva]]
 conexoes_relacionadas:
-  - [[F.1 Território e recursos naturais]]
-  - [[F.2 Energia, carbono e clima]]
-  - [[F.4 Água como domínio material da desigualdade ecológica]]
-  - [[F.5 Cadeias alimentares e agricultura como domínio material da desigualdade ecológica]]
+  - [[F/F.1 Território e recursos naturais]]
+  - [[F/F.2 Energia, carbono e clima]]
+  - [[F/F.4 Água como domínio material da desigualdade ecológica]]
+  - [[F/F.5 Cadeias alimentares e agricultura como domínio material da desigualdade ecológica]]
 conexoes_descendentes:
-  - [[E.1 Regulação estatal por comando-e-controle]]
-  - [[E.2 Mercantilização e instrumentos econômicos]]
-  - [[E.3 Governança corporativa e disclosure]]
-  - [[E.4 Judicialização e responsabilização]]
-  - [[G.20 Racismo ambiental & justiça ambiental crítica]]
-  - [[G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]
-  - [[G.70 Ecologismo dos pobres & conflitos territoriais]]
-  - [[G.80 Violência lenta & zonas de sacrifício]]
-  - [[H.01 Evidências, indicadores empíricos, dados]]
-  - [[H.02 Corpus jurídico-documental (protocolo de extração)]]
+  - [[E/E.1 Regulação estatal por comando-e-controle]]
+  - [[E/E.2 Mercantilização e instrumentos econômicos]]
+  - [[E/E.3 Governança corporativa e disclosure]]
+  - [[E/E.4 Judicialização e responsabilização]]
+  - [[G/G.20 Racismo ambiental & justiça ambiental crítica]]
+  - [[G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]
+  - [[G/G.70 Ecologismo dos pobres & conflitos territoriais]]
+  - [[G/G.80 Violência lenta & zonas de sacrifício]]
+  - [[H/H.01 Evidências, indicadores empíricos, dados]]
+  - [[H/H.02 Corpus jurídico-documental (protocolo de extração)]]
 ---
 
 # F.3 Resíduos, poluição e urbanização
@@ -103,25 +103,25 @@ A tensão preservada na nota é tripla. Primeiro, resíduos e poluição como pr
 ## Conexões
 
 ### ↑ Fundamentação
-- [[4 - Zettelkasten/B/B.05 Ruptura metabólica — dedução e limites]]: a ruptura cidade-campo originária e sua manifestação contemporânea.
-- [[4 - Zettelkasten/B/B.06 Reprodução ampliada (esquemas)]]: a reprodução cuja base urbana e residual é o substrato em questão.
-- [[4 - Zettelkasten/C/C.04 Dinheiro, crédito; finança como forma social]]: a financeirização imobiliária como articulação do urbano.
-- [[4 - Zettelkasten/D/D.01 Neoliberalismo e reestruturação produtiva]]: a reestruturação industrial cuja face urbana e residual é F.3.
+- [[B/B.05 Ruptura metabólica — dedução e limites]]: a ruptura cidade-campo originária e sua manifestação contemporânea.
+- [[B/B.06 Reprodução ampliada (esquemas)]]: a reprodução cuja base urbana e residual é o substrato em questão.
+- [[C/C.04 Dinheiro, crédito; finança como forma social]]: a financeirização imobiliária como articulação do urbano.
+- [[D/D.01 Neoliberalismo e reestruturação produtiva]]: a reestruturação industrial cuja face urbana e residual é F.3.
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/F/F.1 Território e recursos naturais]]: o domínio articulado ao substrato territorial em que zonas de sacrifício se inscrevem.
-- [[4 - Zettelkasten/F/F.2 Energia, carbono e clima]]: o domínio articulado às emissões industriais e às catástrofes climáticas urbanas.
-- [[4 - Zettelkasten/F/F.4 Água como domínio material da desigualdade ecológica]]: o domínio articulado ao saneamento e à contaminação hídrica urbana.
-- [[4 - Zettelkasten/F/F.5 Cadeias alimentares e agricultura como domínio material da desigualdade ecológica]]: contaminação por agrotóxicos e ruptura cidade-campo.
+- [[F/F.1 Território e recursos naturais]]: o domínio articulado ao substrato territorial em que zonas de sacrifício se inscrevem.
+- [[F/F.2 Energia, carbono e clima]]: o domínio articulado às emissões industriais e às catástrofes climáticas urbanas.
+- [[F/F.4 Água como domínio material da desigualdade ecológica]]: o domínio articulado ao saneamento e à contaminação hídrica urbana.
+- [[F/F.5 Cadeias alimentares e agricultura como domínio material da desigualdade ecológica]]: contaminação por agrotóxicos e ruptura cidade-campo.
 
 ### ↓ Manifestações concretas
-- [[4 - Zettelkasten/E/E.1 Regulação estatal por comando-e-controle]]: padrões regulatórios de poluição, gestão de resíduos, saneamento.
-- [[4 - Zettelkasten/E/E.2 Mercantilização e instrumentos econômicos]]: privatização do saneamento e mercados de resíduos.
-- [[4 - Zettelkasten/E/E.3 Governança corporativa e disclosure]]: padrões corporativos de gestão de resíduos e emissões industriais.
-- [[4 - Zettelkasten/E/E.4 Judicialização e responsabilização]]: responsabilização por danos urbanos e poluição (Mariana, Brumadinho, Cubatão).
-- [[4 - Zettelkasten/G/G.20 Racismo ambiental & justiça ambiental crítica]]: distribuição racializada das zonas de sacrifício e da poluição.
-- [[4 - Zettelkasten/G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]: transferência internacional de resíduos como manifestação da troca ecologicamente desigual.
-- [[4 - Zettelkasten/G/G.70 Ecologismo dos pobres & conflitos territoriais]]: lutas urbanas por saneamento e contra poluição.
-- [[4 - Zettelkasten/G/G.80 Violência lenta & zonas de sacrifício]]: violência lenta da poluição química e das zonas de sacrifício.
-- [[4 - Zettelkasten/H/H.01 Evidências, indicadores empíricos, dados]]: dados sobre poluição, mortalidade ambiental, vulnerabilidade urbana.
-- [[4 - Zettelkasten/H/H.02 Corpus jurídico-documental (protocolo de extração)]]: legislação brasileira (Lei 14.026/2020, Política Nacional de Resíduos Sólidos, leis estaduais).
+- [[E/E.1 Regulação estatal por comando-e-controle]]: padrões regulatórios de poluição, gestão de resíduos, saneamento.
+- [[E/E.2 Mercantilização e instrumentos econômicos]]: privatização do saneamento e mercados de resíduos.
+- [[E/E.3 Governança corporativa e disclosure]]: padrões corporativos de gestão de resíduos e emissões industriais.
+- [[E/E.4 Judicialização e responsabilização]]: responsabilização por danos urbanos e poluição (Mariana, Brumadinho, Cubatão).
+- [[G/G.20 Racismo ambiental & justiça ambiental crítica]]: distribuição racializada das zonas de sacrifício e da poluição.
+- [[G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]: transferência internacional de resíduos como manifestação da troca ecologicamente desigual.
+- [[G/G.70 Ecologismo dos pobres & conflitos territoriais]]: lutas urbanas por saneamento e contra poluição.
+- [[G/G.80 Violência lenta & zonas de sacrifício]]: violência lenta da poluição química e das zonas de sacrifício.
+- [[H/H.01 Evidências, indicadores empíricos, dados]]: dados sobre poluição, mortalidade ambiental, vulnerabilidade urbana.
+- [[H/H.02 Corpus jurídico-documental (protocolo de extração)]]: legislação brasileira (Lei 14.026/2020, Política Nacional de Resíduos Sólidos, leis estaduais).

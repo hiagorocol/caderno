@@ -6,24 +6,24 @@ status: rascunho
 data_criacao: 2026-05-09
 tags: [RamoV, modo-de-vida-imperial, externalizacao, brand, wissen, dorre, lessenich, sociedade-da-externalizacao, muda-compulsao]
 conexoes_ascendentes:
-  - [[B.06 Reprodução ampliada (esquemas)]]
-  - [[C.04 Dinheiro, crédito; finança como forma social]]
-  - [[D.01 Neoliberalismo e reestruturação produtiva]]
-  - [[D.05 Centro–periferia (estrutura histórica)]]
+  - [[B/B.06 Reprodução ampliada (esquemas)]]
+  - [[C/C.04 Dinheiro, crédito; finança como forma social]]
+  - [[D/D.01 Neoliberalismo e reestruturação produtiva]]
+  - [[D/D.05 Centro–periferia (estrutura histórica)]]
 conexoes_relacionadas:
-  - [[G.10 Ecofeminismos]]
-  - [[G.20 Racismo ambiental & justiça ambiental crítica]]
-  - [[G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]
-  - [[G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]
-  - [[G.60 Ecologia decolonial & colonialismo ambiental]]
-  - [[G.70 Ecologismo dos pobres & conflitos territoriais]]
+  - [[G/G.10 Ecofeminismos]]
+  - [[G/G.20 Racismo ambiental & justiça ambiental crítica]]
+  - [[G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]
+  - [[G/G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]
+  - [[G/G.60 Ecologia decolonial & colonialismo ambiental]]
+  - [[G/G.70 Ecologismo dos pobres & conflitos territoriais]]
 conexoes_descendentes:
-  - [[E.3 Governança corporativa e disclosure]]
-  - [[E.5 Governança internacional e participação]]
-  - [[F.1 Território e recursos naturais]]
-  - [[F.2 Energia, carbono e clima]]
-  - [[F.3 Resíduos, poluição e urbanização]]
-  - [[H.01 Evidências, indicadores empíricos, dados]]
+  - [[E/E.3 Governança corporativa e disclosure]]
+  - [[E/E.5 Governança internacional e participação]]
+  - [[F/F.1 Território e recursos naturais]]
+  - [[F/F.2 Energia, carbono e clima]]
+  - [[F/F.3 Resíduos, poluição e urbanização]]
+  - [[H/H.01 Evidências, indicadores empíricos, dados]]
 ---
 
 # G.40 Modo de vida imperial & externalização
@@ -73,26 +73,26 @@ A articulação da vertente com as quatro problemáticas do capítulo 3 (J.03) �
 ## Conexões
 
 ### ↑ Fundamentação
-- [[4 - Zettelkasten/B/B.06 Reprodução ampliada (esquemas)]]: a reprodução cuja face cotidiana e cultural articula o modo de vida imperial.
-- [[4 - Zettelkasten/C/C.04 Dinheiro, crédito; finança como forma social]]: a finança cuja face de reprodução cotidiana (crédito ao consumo, financiamento imobiliário) articula o modo de vida.
-- [[4 - Zettelkasten/D/D.01 Neoliberalismo e reestruturação produtiva]]: o neoliberalismo cuja dimensão cultural articula o modo de vida imperial.
-- [[4 - Zettelkasten/D/D.05 Centro–periferia (estrutura histórica)]]: a estrutura centro-periferia cuja face sociológica é o modo de vida imperial.
+- [[B/B.06 Reprodução ampliada (esquemas)]]: a reprodução cuja face cotidiana e cultural articula o modo de vida imperial.
+- [[C/C.04 Dinheiro, crédito; finança como forma social]]: a finança cuja face de reprodução cotidiana (crédito ao consumo, financiamento imobiliário) articula o modo de vida.
+- [[D/D.01 Neoliberalismo e reestruturação produtiva]]: o neoliberalismo cuja dimensão cultural articula o modo de vida imperial.
+- [[D/D.05 Centro–periferia (estrutura histórica)]]: a estrutura centro-periferia cuja face sociológica é o modo de vida imperial.
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/G/G.10 Ecofeminismos]]: a reprodução articulada à divisão internacional do trabalho doméstico.
-- [[4 - Zettelkasten/G/G.20 Racismo ambiental & justiça ambiental crítica]]: a face racial do modo de vida imperial nas sociedades centrais.
-- [[G.30 Imperialismo ecológico & troca ecologicamente desigual]]: a vertente estrutural-marxista do mesmo problema.
-- [[4 - Zettelkasten/G/G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]: a face climática da externalização.
-- [[4 - Zettelkasten/G/G.60 Ecologia decolonial & colonialismo ambiental]]: o *bem viver* como crítica ao modo de vida imperial.
-- [[4 - Zettelkasten/G/G.70 Ecologismo dos pobres & conflitos territoriais]]: as práticas de subsistência como alternativa.
+- [[G/G.10 Ecofeminismos]]: a reprodução articulada à divisão internacional do trabalho doméstico.
+- [[G/G.20 Racismo ambiental & justiça ambiental crítica]]: a face racial do modo de vida imperial nas sociedades centrais.
+- [[G/G.30 Imperialismo ecológico & troca ecologicamente desigual]]: a vertente estrutural-marxista do mesmo problema.
+- [[G/G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]: a face climática da externalização.
+- [[G/G.60 Ecologia decolonial & colonialismo ambiental]]: o *bem viver* como crítica ao modo de vida imperial.
+- [[G/G.70 Ecologismo dos pobres & conflitos territoriais]]: as práticas de subsistência como alternativa.
 
 ### ↓ Manifestações concretas
-- [[4 - Zettelkasten/E/E.3 Governança corporativa e disclosure]]: cadeias globais de valor como infraestrutura material do modo de vida imperial.
-- [[4 - Zettelkasten/E/E.5 Governança internacional e participação]]: regime internacional como mediação institucional da externalização.
-- [[4 - Zettelkasten/F/F.1 Território e recursos naturais]]: *land grabbing* como apropriação territorial subjacente.
-- [[4 - Zettelkasten/F/F.2 Energia, carbono e clima]]: matriz energética e padrão de consumo que sustentam emissões.
-- [[4 - Zettelkasten/F/F.3 Resíduos, poluição e urbanização]]: transferência de resíduos como face residual da externalização.
-- [[4 - Zettelkasten/H/H.01 Evidências, indicadores empíricos, dados]]: dados de pegada ecológica e consumo desigual.
+- [[E/E.3 Governança corporativa e disclosure]]: cadeias globais de valor como infraestrutura material do modo de vida imperial.
+- [[E/E.5 Governança internacional e participação]]: regime internacional como mediação institucional da externalização.
+- [[F/F.1 Território e recursos naturais]]: *land grabbing* como apropriação territorial subjacente.
+- [[F/F.2 Energia, carbono e clima]]: matriz energética e padrão de consumo que sustentam emissões.
+- [[F/F.3 Resíduos, poluição e urbanização]]: transferência de resíduos como face residual da externalização.
+- [[H/H.01 Evidências, indicadores empíricos, dados]]: dados de pegada ecológica e consumo desigual.
 
 ## Lacunas e referências a confirmar
 

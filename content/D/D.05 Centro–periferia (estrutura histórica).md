@@ -6,18 +6,18 @@ status: rascunho
 data_criacao: 2026-05-09
 tags: [RamoIII, centro-periferia, dependencia, capital-imperialismo, marini, fontes, superexploracao]
 conexoes_ascendentes:
-  - [[B.06 Reprodução ampliada (esquemas)]]
-  - [[C.05 Mercado mundial]]
+  - [[B/B.06 Reprodução ampliada (esquemas)]]
+  - [[C/C.05 Mercado mundial]]
 conexoes_relacionadas:
-  - [[D.02 Financeirização (pós-1980)]]
-  - [[D.03 Reprimarização e neoextrativismo]]
-  - [[D.04 Periodizações da crise]]
+  - [[D/D.02 Financeirização (pós-1980)]]
+  - [[D/D.03 Reprimarização e neoextrativismo]]
+  - [[D/D.04 Periodizações da crise]]
 conexoes_descendentes:
-  - [[E.4 Judicialização e responsabilização]]
-  - [[E.5 Governança internacional e participação]]
-  - [[F.1 Território e recursos naturais]]
-  - [[G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]
-  - [[G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]
+  - [[E/E.4 Judicialização e responsabilização]]
+  - [[E/E.5 Governança internacional e participação]]
+  - [[F/F.1 Território e recursos naturais]]
+  - [[G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]
+  - [[G/G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]
 ---
 
 # D.05 Centro–periferia (estrutura histórica)
@@ -82,17 +82,17 @@ A tensão preservada em D.05 é tripla. Primeiro, dependência como estrutura pe
 ## Conexões
 
 ### ↑ Fundamentação
-- [[4 - Zettelkasten/B/B.06 Reprodução ampliada (esquemas)]]: a reprodução em escala internacional cuja face concreta é a estrutura centro-periferia.
-- [[4 - Zettelkasten/C/C.05 Mercado mundial]]: o mercado mundial cuja configuração contemporânea é tematizada aqui.
+- [[B/B.06 Reprodução ampliada (esquemas)]]: a reprodução em escala internacional cuja face concreta é a estrutura centro-periferia.
+- [[C/C.05 Mercado mundial]]: o mercado mundial cuja configuração contemporânea é tematizada aqui.
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/D/D.02 Financeirização (pós-1980)]]: a financeirização cuja face periférica é a dívida climática brasileira.
-- [[4 - Zettelkasten/D/D.03 Reprimarização e neoextrativismo]]: a reprimarização cuja matriz é a estrutura centro-periferia.
-- [[4 - Zettelkasten/D/D.04 Periodizações da crise]]: a periodização da dependência na crise contemporânea.
+- [[D/D.02 Financeirização (pós-1980)]]: a financeirização cuja face periférica é a dívida climática brasileira.
+- [[D/D.03 Reprimarização e neoextrativismo]]: a reprimarização cuja matriz é a estrutura centro-periferia.
+- [[D/D.04 Periodizações da crise]]: a periodização da dependência na crise contemporânea.
 
 ### ↓ Manifestações concretas
-- [[4 - Zettelkasten/E/E.4 Judicialização e responsabilização]]: criminalização socioambiental brasileira e Marco Temporal.
-- [[4 - Zettelkasten/E/E.5 Governança internacional e participação]]: tratados de investimento e ISDS contra o Brasil.
-- [[4 - Zettelkasten/F/F.1 Território e recursos naturais]]: degradação dos biomas brasileiros como manifestação concreta.
-- [[4 - Zettelkasten/G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]: troca ecologicamente desigual e dependência brasileira.
-- [[4 - Zettelkasten/G/G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]: dívida climática como categoria.
+- [[E/E.4 Judicialização e responsabilização]]: criminalização socioambiental brasileira e Marco Temporal.
+- [[E/E.5 Governança internacional e participação]]: tratados de investimento e ISDS contra o Brasil.
+- [[F/F.1 Território e recursos naturais]]: degradação dos biomas brasileiros como manifestação concreta.
+- [[G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]: troca ecologicamente desigual e dependência brasileira.
+- [[G/G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]: dívida climática como categoria.

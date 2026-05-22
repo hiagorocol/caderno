@@ -7,8 +7,8 @@ data_criacao: 2025-10-30
 tags: [A, workflow, glossario, terminologia, multilingue]
 conexoes_ascendentes: []
 conexoes_relacionadas:
-  - [[A.01 Como funciona este sistema]]
-  - [[A.03 Método dialético]]
+  - [[A/A.01 Como funciona este sistema]]
+  - [[A/A.03 Método dialético]]
 conexoes_descendentes: []
 ---
 
@@ -328,8 +328,8 @@ A.02 e o Apêndice C cumprem funções distintas e não redundantes. A.02 é glo
 Não se aplica. A.02 é infraestrutura terminológica, não nota categorial; a convenção ↑ designa fundamentação teórica entre notas substantivas.
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/A/A.01 Como funciona este sistema]]: workflow do Zettelkasten que articula a operação cotidiana do glossário.
-- [[4 - Zettelkasten/A/A.03 Método dialético]]: as categorias metodológicas mobilizadas pelo glossário em chave substantiva.
+- [[A/A.01 Como funciona este sistema]]: workflow do Zettelkasten que articula a operação cotidiana do glossário.
+- [[A/A.03 Método dialético]]: as categorias metodológicas mobilizadas pelo glossário em chave substantiva.
 
 ### ↓ Uso prático
 - Fichamentos de textos em EN, ES e DE.

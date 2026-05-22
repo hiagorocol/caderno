@@ -5,9 +5,9 @@ bloco: F
 status: rascunho
 data_criacao: 2026-05-15
 tags: [F, agua, hidropolitica, financeirizacao, ruptura-metabolica]
-conexoes_ascendentes: "[[B.05]], [[B.06]], [[C.01]]"
-conexoes_relacionadas: "[[F.1]], [[F.2]], [[F.3]], [[G.30]], [[G.40]], [[G.70]]"
-conexoes_descendentes: "[[H.01]] (dados empíricos), [[H.02]] (corpus jurídico)"
+conexoes_ascendentes: "[[B/B.05]], [[B/B.06]], [[C/C.01]]"
+conexoes_relacionadas: "[[F/F.1]], [[F/F.2]], [[F/F.3]], [[G/G.30]], [[G/G.40 Modo de vida imperial & externalização]], [[G/G.70]]"
+conexoes_descendentes: "[[H/H.01]] (dados empíricos), [[H/H.02]] (corpus jurídico)"
 ---
 
 # F.4 Água como domínio material da desigualdade ecológica
@@ -62,24 +62,24 @@ A literatura sobre a água diverge em três tensões que a nota preserva. A prim
 ## Conexões
 
 ### ↑ Fundamentação
-- [[4 - Zettelkasten/B/B.05 Ruptura metabólica — dedução e limites]]: a ruptura metabólica em sua manifestação concreta no ciclo hidrossocial.
-- [[4 - Zettelkasten/B/B.06 Reprodução ampliada (esquemas)]]: a reprodução ampliada cuja condição material hídrica é o substrato em questão.
-- [[4 - Zettelkasten/C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: a forma jurídica que converte a água em objeto de propriedade, contrato e concessão.
-- [[4 - Zettelkasten/D/D.02 Financeirização (pós-1980)]]: a financeirização cuja face hídrica articula mercados e futuros de água.
-- [[4 - Zettelkasten/D/D.03 Reprimarização e neoextrativismo]]: o neoextrativismo intensivo em água (hidroeletricidade, mineração de lítio, cobre e ouro).
+- [[B/B.05 Ruptura metabólica — dedução e limites]]: a ruptura metabólica em sua manifestação concreta no ciclo hidrossocial.
+- [[B/B.06 Reprodução ampliada (esquemas)]]: a reprodução ampliada cuja condição material hídrica é o substrato em questão.
+- [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: a forma jurídica que converte a água em objeto de propriedade, contrato e concessão.
+- [[D/D.02 Financeirização (pós-1980)]]: a financeirização cuja face hídrica articula mercados e futuros de água.
+- [[D/D.03 Reprimarização e neoextrativismo]]: o neoextrativismo intensivo em água (hidroeletricidade, mineração de lítio, cobre e ouro).
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/F/F.1 Território e recursos naturais]]: o domínio material articulado ao substrato territorial e fundiário.
-- [[4 - Zettelkasten/F/F.2 Energia, carbono e clima]]: o domínio material articulado à hidroeletricidade e ao regime energético.
-- [[4 - Zettelkasten/F/F.3 Resíduos, poluição e urbanização]]: o domínio material articulado ao saneamento e à contaminação hídrica urbana.
-- [[4 - Zettelkasten/G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]: a água virtual como dimensão da troca ecologicamente desigual.
-- [[4 - Zettelkasten/G/G.40 Modo de vida imperial & externalização]]: a externalização do consumo hídrico das classes centrais.
-- [[4 - Zettelkasten/G/G.70 Ecologismo dos pobres & conflitos territoriais]]: os conflitos hídricos como conflitos distributivos e territoriais.
+- [[F/F.1 Território e recursos naturais]]: o domínio material articulado ao substrato territorial e fundiário.
+- [[F/F.2 Energia, carbono e clima]]: o domínio material articulado à hidroeletricidade e ao regime energético.
+- [[F/F.3 Resíduos, poluição e urbanização]]: o domínio material articulado ao saneamento e à contaminação hídrica urbana.
+- [[G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]: a água virtual como dimensão da troca ecologicamente desigual.
+- [[G/G.40 Modo de vida imperial & externalização]]: a externalização do consumo hídrico das classes centrais.
+- [[G/G.70 Ecologismo dos pobres & conflitos territoriais]]: os conflitos hídricos como conflitos distributivos e territoriais.
 
 ### ↓ Manifestações concretas
-- [[4 - Zettelkasten/E/E.1 Regulação estatal por comando-e-controle]]: outorga, dominialidade pública e licenciamento de usos da água.
-- [[4 - Zettelkasten/E/E.2 Mercantilização e instrumentos econômicos]]: cobrança pelo uso da água, mercados e futuros hídricos.
-- [[4 - Zettelkasten/E/E.4 Judicialização e responsabilização]]: litígios sobre acesso, contaminação e desastres hídricos.
-- [[4 - Zettelkasten/E/E.5 Governança internacional e participação]]: tratados de bacias hidrográficas transfronteiriças e governança internacional da água.
-- [[4 - Zettelkasten/H/H.01 Evidências, indicadores empíricos, dados]]: dados sobre estresse hídrico, acesso e água virtual.
-- [[4 - Zettelkasten/H/H.02 Corpus jurídico-documental (protocolo de extração)]]: Lei 9.433/1997, Resolução 64/292 da ONU, marcos da privatização do saneamento.
+- [[E/E.1 Regulação estatal por comando-e-controle]]: outorga, dominialidade pública e licenciamento de usos da água.
+- [[E/E.2 Mercantilização e instrumentos econômicos]]: cobrança pelo uso da água, mercados e futuros hídricos.
+- [[E/E.4 Judicialização e responsabilização]]: litígios sobre acesso, contaminação e desastres hídricos.
+- [[E/E.5 Governança internacional e participação]]: tratados de bacias hidrográficas transfronteiriças e governança internacional da água.
+- [[H/H.01 Evidências, indicadores empíricos, dados]]: dados sobre estresse hídrico, acesso e água virtual.
+- [[H/H.02 Corpus jurídico-documental (protocolo de extração)]]: Lei 9.433/1997, Resolução 64/292 da ONU, marcos da privatização do saneamento.

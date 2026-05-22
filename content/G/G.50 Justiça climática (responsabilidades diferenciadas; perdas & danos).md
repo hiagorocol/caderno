@@ -6,22 +6,22 @@ status: rascunho
 data_criacao: 2026-05-09
 tags: [RamoV, justica-climatica, CBDR, perdas-e-danos, divida-climatica, colonialidade-climatica, climate-coloniality, clima]
 conexoes_ascendentes:
-  - [[B.05 Ruptura metabólica — dedução e limites]]
-  - [[C.05 Mercado mundial]]
-  - [[D.02 Financeirização (pós-1980)]]
-  - [[D.05 Centro–periferia (estrutura histórica)]]
+  - [[B/B.05 Ruptura metabólica — dedução e limites]]
+  - [[C/C.05 Mercado mundial]]
+  - [[D/D.02 Financeirização (pós-1980)]]
+  - [[D/D.05 Centro–periferia (estrutura histórica)]]
 conexoes_relacionadas:
-  - [[G.20 Racismo ambiental & justiça ambiental crítica]]
-  - [[G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]
-  - [[G.40 Modo de vida imperial & externalização]]
-  - [[G.60 Ecologia decolonial & colonialismo ambiental]]
-  - [[G.80 Violência lenta & zonas de sacrifício]]
+  - [[G/G.20 Racismo ambiental & justiça ambiental crítica]]
+  - [[G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]
+  - [[G/G.40 Modo de vida imperial & externalização]]
+  - [[G/G.60 Ecologia decolonial & colonialismo ambiental]]
+  - [[G/G.80 Violência lenta & zonas de sacrifício]]
 conexoes_descendentes:
-  - [[E.2 Mercantilização e instrumentos econômicos]]
-  - [[E.3 Governança corporativa e disclosure]]
-  - [[E.5 Governança internacional e participação]]
-  - [[F.2 Energia, carbono e clima]]
-  - [[H.01 Evidências, indicadores empíricos, dados]]
+  - [[E/E.2 Mercantilização e instrumentos econômicos]]
+  - [[E/E.3 Governança corporativa e disclosure]]
+  - [[E/E.5 Governança internacional e participação]]
+  - [[F/F.2 Energia, carbono e clima]]
+  - [[H/H.01 Evidências, indicadores empíricos, dados]]
 ---
 
 # G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)
@@ -98,21 +98,21 @@ A tensão preservada na nota é tripla. Primeiro, justiça climática como agend
 ## Conexões
 
 ### ↑ Fundamentação
-- [[4 - Zettelkasten/B/B.05 Ruptura metabólica — dedução e limites]]: a ruptura metabólica em sua face climática.
-- [[4 - Zettelkasten/C/C.05 Mercado mundial]]: a arquitetura internacional cuja face climática é o regime UNFCCC.
-- [[4 - Zettelkasten/D/D.02 Financeirização (pós-1980)]]: a financeirização cuja face climática é o Wall Street Consensus.
-- [[4 - Zettelkasten/D/D.05 Centro–periferia (estrutura histórica)]]: a estrutura centro-periferia cuja face climática é tematizada.
+- [[B/B.05 Ruptura metabólica — dedução e limites]]: a ruptura metabólica em sua face climática.
+- [[C/C.05 Mercado mundial]]: a arquitetura internacional cuja face climática é o regime UNFCCC.
+- [[D/D.02 Financeirização (pós-1980)]]: a financeirização cuja face climática é o Wall Street Consensus.
+- [[D/D.05 Centro–periferia (estrutura histórica)]]: a estrutura centro-periferia cuja face climática é tematizada.
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/G/G.20 Racismo ambiental & justiça ambiental crítica]]: a face racial da injustiça climática.
-- [[4 - Zettelkasten/G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]: dívida climática como manifestação do imperialismo ecológico.
-- [[4 - Zettelkasten/G/G.40 Modo de vida imperial & externalização]]: face climática da externalização das classes centrais.
-- [[4 - Zettelkasten/G/G.60 Ecologia decolonial & colonialismo ambiental]]: colonialidade climática como categoria de articulação.
-- [[4 - Zettelkasten/G/G.80 Violência lenta & zonas de sacrifício]]: a face temporal da injustiça climática.
+- [[G/G.20 Racismo ambiental & justiça ambiental crítica]]: a face racial da injustiça climática.
+- [[G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]: dívida climática como manifestação do imperialismo ecológico.
+- [[G/G.40 Modo de vida imperial & externalização]]: face climática da externalização das classes centrais.
+- [[G/G.60 Ecologia decolonial & colonialismo ambiental]]: colonialidade climática como categoria de articulação.
+- [[G/G.80 Violência lenta & zonas de sacrifício]]: a face temporal da injustiça climática.
 
 ### ↓ Manifestações concretas
-- [[4 - Zettelkasten/E/E.2 Mercantilização e instrumentos econômicos]]: mercantilização climática como modo de evasão da responsabilidade.
-- [[4 - Zettelkasten/E/E.3 Governança corporativa e disclosure]]: *greenwashing* corporativo como evasão.
-- [[4 - Zettelkasten/E/E.5 Governança internacional e participação]]: regime climático e perdas e danos como dispositivos.
-- [[4 - Zettelkasten/F/F.2 Energia, carbono e clima]]: o domínio material da injustiça climática.
-- [[4 - Zettelkasten/H/H.01 Evidências, indicadores empíricos, dados]]: dados sobre vulnerabilidade climática desigual.
+- [[E/E.2 Mercantilização e instrumentos econômicos]]: mercantilização climática como modo de evasão da responsabilidade.
+- [[E/E.3 Governança corporativa e disclosure]]: *greenwashing* corporativo como evasão.
+- [[E/E.5 Governança internacional e participação]]: regime climático e perdas e danos como dispositivos.
+- [[F/F.2 Energia, carbono e clima]]: o domínio material da injustiça climática.
+- [[H/H.01 Evidências, indicadores empíricos, dados]]: dados sobre vulnerabilidade climática desigual.

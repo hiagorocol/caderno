@@ -6,23 +6,23 @@ status: rascunho
 data_criacao: 2026-05-09
 tags: [RamoIII, governanca-internacional, regime-climatico, TWAIL, REDD, participacao, aarhus, CBDR, violencia-lenta]
 conexoes_ascendentes:
-  - [[C.01 Forma jurídica, propriedade; contrato; personalidade]]
-  - [[C.05 Mercado mundial]]
-  - [[D.02 Financeirização (pós-1980)]]
-  - [[D.05 Centro–periferia (estrutura histórica)]]
+  - [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]]
+  - [[C/C.05 Mercado mundial]]
+  - [[D/D.02 Financeirização (pós-1980)]]
+  - [[D/D.05 Centro–periferia (estrutura histórica)]]
 conexoes_relacionadas:
-  - [[E.1 Regulação estatal por comando-e-controle]]
-  - [[E.2 Mercantilização e instrumentos econômicos]]
-  - [[E.3 Governança corporativa e disclosure]]
-  - [[E.4 Judicialização e responsabilização]]
+  - [[E/E.1 Regulação estatal por comando-e-controle]]
+  - [[E/E.2 Mercantilização e instrumentos econômicos]]
+  - [[E/E.3 Governança corporativa e disclosure]]
+  - [[E/E.4 Judicialização e responsabilização]]
 conexoes_descendentes:
-  - [[F.1 Território e recursos naturais]]
-  - [[F.2 Energia, carbono e clima]]
-  - [[G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]
-  - [[G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]
-  - [[G.60 Ecologia decolonial & colonialismo ambiental]]
-  - [[G.80 Violência lenta & zonas de sacrifício]]
-  - [[H.02 Corpus jurídico-documental (protocolo de extração)]]
+  - [[F/F.1 Território e recursos naturais]]
+  - [[F/F.2 Energia, carbono e clima]]
+  - [[G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]
+  - [[G/G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]
+  - [[G/G.60 Ecologia decolonial & colonialismo ambiental]]
+  - [[G/G.80 Violência lenta & zonas de sacrifício]]
+  - [[H/H.02 Corpus jurídico-documental (protocolo de extração)]]
 ---
 
 # E.5 Governança internacional e participação
@@ -93,22 +93,22 @@ A tensão preservada na nota é tripla. Primeiro, governança internacional como
 ## Conexões
 
 ### ↑ Fundamentação
-- [[4 - Zettelkasten/C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: a forma jurídica em sua face internacional, articulada à soberania como forma proprietária.
-- [[4 - Zettelkasten/C/C.05 Mercado mundial]]: o mercado mundial cuja dimensão jurídica é a governança internacional.
-- [[4 - Zettelkasten/D/D.02 Financeirização (pós-1980)]]: a arquitetura institucional internacional da financeirização verde.
-- [[4 - Zettelkasten/D/D.05 Centro–periferia (estrutura histórica)]]: a estrutura centro-periferia cuja face jurídica internacional é a governança ambiental.
+- [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: a forma jurídica em sua face internacional, articulada à soberania como forma proprietária.
+- [[C/C.05 Mercado mundial]]: o mercado mundial cuja dimensão jurídica é a governança internacional.
+- [[D/D.02 Financeirização (pós-1980)]]: a arquitetura institucional internacional da financeirização verde.
+- [[D/D.05 Centro–periferia (estrutura histórica)]]: a estrutura centro-periferia cuja face jurídica internacional é a governança ambiental.
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/E/E.1 Regulação estatal por comando-e-controle]]: regulação interestatal opera por arquitetura análoga em escala internacional.
-- [[4 - Zettelkasten/E/E.2 Mercantilização e instrumentos econômicos]]: REDD+, MDL e mecanismos de mercado articulam-se ao regime internacional.
-- [[4 - Zettelkasten/E/E.3 Governança corporativa e disclosure]]: regimes internacionais articulam-se a esquemas privados (ICMA, ISSB).
-- [[4 - Zettelkasten/E/E.4 Judicialização e responsabilização]]: ITLOS, CIJ e a litigância climática internacional.
+- [[E/E.1 Regulação estatal por comando-e-controle]]: regulação interestatal opera por arquitetura análoga em escala internacional.
+- [[E/E.2 Mercantilização e instrumentos econômicos]]: REDD+, MDL e mecanismos de mercado articulam-se ao regime internacional.
+- [[E/E.3 Governança corporativa e disclosure]]: regimes internacionais articulam-se a esquemas privados (ICMA, ISSB).
+- [[E/E.4 Judicialização e responsabilização]]: ITLOS, CIJ e a litigância climática internacional.
 
 ### ↓ Manifestações concretas
-- [[4 - Zettelkasten/F/F.1 Território e recursos naturais]]: REDD jurisdicional, *land grabbing* e meta 30x30 articulados ao regime internacional.
-- [[4 - Zettelkasten/F/F.2 Energia, carbono e clima]]: regime climático internacional como dispositivo central.
-- [[4 - Zettelkasten/G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]: assimetria sistemática Norte-Sul no regime climático.
-- [[4 - Zettelkasten/G/G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]: CBDR, perdas e danos, dívida climática como categorias de contestação.
-- [[4 - Zettelkasten/G/G.60 Ecologia decolonial & colonialismo ambiental]]: continuidade colonial do regime internacional ambiental.
-- [[4 - Zettelkasten/G/G.80 Violência lenta & zonas de sacrifício]]: violência lenta institucionalizada do regime climático.
-- [[4 - Zettelkasten/H/H.02 Corpus jurídico-documental (protocolo de extração)]]: corpus normativo (Acordo de Paris, CDB, Protocolo de Nagoya, Aarhus, Escazú).
+- [[F/F.1 Território e recursos naturais]]: REDD jurisdicional, *land grabbing* e meta 30x30 articulados ao regime internacional.
+- [[F/F.2 Energia, carbono e clima]]: regime climático internacional como dispositivo central.
+- [[G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]: assimetria sistemática Norte-Sul no regime climático.
+- [[G/G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]: CBDR, perdas e danos, dívida climática como categorias de contestação.
+- [[G/G.60 Ecologia decolonial & colonialismo ambiental]]: continuidade colonial do regime internacional ambiental.
+- [[G/G.80 Violência lenta & zonas de sacrifício]]: violência lenta institucionalizada do regime climático.
+- [[H/H.02 Corpus jurídico-documental (protocolo de extração)]]: corpus normativo (Acordo de Paris, CDB, Protocolo de Nagoya, Aarhus, Escazú).

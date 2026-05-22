@@ -6,17 +6,17 @@ status: rascunho
 data_criacao: 2026-05-09
 tags: [RamoIII, neoliberalismo, reestruturacao-produtiva, cadeias-globais-de-valor, estado-neoliberal]
 conexoes_ascendentes:
-  - [[B.03 Mais-valor; TTSN]]
-  - [[C.02 Estado (escolas contemporâneas)]]
+  - [[B/B.03 Mais-valor; TTSN]]
+  - [[C/C.02 Estado (escolas contemporâneas)]]
 conexoes_relacionadas:
-  - [[D.02 Financeirização (pós-1980)]]
-  - [[D.04 Periodizações da crise]]
+  - [[D/D.02 Financeirização (pós-1980)]]
+  - [[D/D.04 Periodizações da crise]]
 conexoes_descendentes:
-  - [[D.05 Centro–periferia (estrutura histórica)]]
-  - [[E.1 Regulação estatal por comando-e-controle]]
-  - [[E.2 Mercantilização e instrumentos econômicos]]
-  - [[F.2 Energia, carbono e clima]]
-  - [[F.3 Resíduos, poluição e urbanização]]
+  - [[D/D.05 Centro–periferia (estrutura histórica)]]
+  - [[E/E.1 Regulação estatal por comando-e-controle]]
+  - [[E/E.2 Mercantilização e instrumentos econômicos]]
+  - [[F/F.2 Energia, carbono e clima]]
+  - [[F/F.3 Resíduos, poluição e urbanização]]
 ---
 
 # D.01 Neoliberalismo e reestruturação produtiva
@@ -78,16 +78,16 @@ A tensão preservada em D.01 é entre leituras estruturais que mobilizam a TTSN 
 ## Conexões
 
 ### ↑ Fundamentação
-- [[4 - Zettelkasten/B/B.03 Mais-valor; TTSN]]: a queda secular das taxas de lucro como pano de fundo categorial da reestruturação.
-- [[4 - Zettelkasten/C/C.02 Estado (escolas contemporâneas)]]: a forma estatal cuja reconfiguração neoliberal é tema desta nota.
+- [[B/B.03 Mais-valor; TTSN]]: a queda secular das taxas de lucro como pano de fundo categorial da reestruturação.
+- [[C/C.02 Estado (escolas contemporâneas)]]: a forma estatal cuja reconfiguração neoliberal é tema desta nota.
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/D/D.02 Financeirização (pós-1980)]]: a financeirização como face dominante da reestruturação.
-- [[4 - Zettelkasten/D/D.04 Periodizações da crise]]: a periodização da crise em que o neoliberalismo se inscreve.
+- [[D/D.02 Financeirização (pós-1980)]]: a financeirização como face dominante da reestruturação.
+- [[D/D.04 Periodizações da crise]]: a periodização da crise em que o neoliberalismo se inscreve.
 
 ### ↓ Manifestações concretas
-- [[4 - Zettelkasten/D/D.05 Centro–periferia (estrutura histórica)]]: a inscrição renovada do Sul global na reestruturação neoliberal.
-- [[4 - Zettelkasten/E/E.1 Regulação estatal por comando-e-controle]]: a regulação ambiental sob hegemonia neoliberal.
-- [[4 - Zettelkasten/E/E.2 Mercantilização e instrumentos econômicos]]: *neoliberalising nature* como faceta ambiental da reestruturação.
-- [[4 - Zettelkasten/F/F.2 Energia, carbono e clima]]: a base material energética da reestruturação.
-- [[4 - Zettelkasten/F/F.3 Resíduos, poluição e urbanização]]: implicações ecológicas da revolução digital.
+- [[D/D.05 Centro–periferia (estrutura histórica)]]: a inscrição renovada do Sul global na reestruturação neoliberal.
+- [[E/E.1 Regulação estatal por comando-e-controle]]: a regulação ambiental sob hegemonia neoliberal.
+- [[E/E.2 Mercantilização e instrumentos econômicos]]: *neoliberalising nature* como faceta ambiental da reestruturação.
+- [[F/F.2 Energia, carbono e clima]]: a base material energética da reestruturação.
+- [[F/F.3 Resíduos, poluição e urbanização]]: implicações ecológicas da revolução digital.

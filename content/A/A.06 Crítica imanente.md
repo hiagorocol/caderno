@@ -5,9 +5,9 @@ bloco: A
 status: rascunho
 data_criacao: 2026-05-15
 tags: [A, metodo, critica-imanente, dialetica-negativa, adorno, NLM, critica-do-direito]
-conexoes_ascendentes: "[[A.01]], [[A.02]], [[A.03]], [[A.04]], [[A.05]]"
-conexoes_relacionadas: "[[B.01]], [[B.05]], [[B.90]]"
-conexoes_descendentes: "[[C.01]], [[C.02]], [[G.10]], [[G.20]], [[G.30]], [[G.90]]"
+conexoes_ascendentes: "[[A/A.01]], [[A/A.02]], [[A/A.03]], [[A/A.04]], [[A/A.05]]"
+conexoes_relacionadas: "[[B/B.01]], [[B/B.05]], [[B/B.90]]"
+conexoes_descendentes: "[[C/C.01]], [[C/C.02]], [[G/G.10]], [[G/G.20]], [[G/G.30]], [[G/G.90]]"
 ---
 
 # A.06 Crítica imanente
@@ -51,21 +51,21 @@ A operação da crítica imanente encontra limite específico face a tradições
 ## Conexões
 
 ### ↑ Fundamentação
-- [[4 - Zettelkasten/A/A.01 Como funciona este sistema]]: o workflow do Zettelkasten cuja operação cotidiana materializa a crítica imanente como prática iterativa.
-- [[4 - Zettelkasten/A/A.02 Glossário multilíngue (PT-EN-ES-DE)]]: o registro do termo *immanente Kritik* em suas equivalências lexicais.
-- [[4 - Zettelkasten/A/A.03 Método dialético]]: a operação metodológica geral cuja face crítica é tematizada aqui.
-- [[4 - Zettelkasten/A/A.04 Níveis de abstração]]: a organização dos níveis cuja apreensão exige crítica imanente como operação interna.
-- [[4 - Zettelkasten/A/A.05 Forschung e Darstellung]]: a articulação investigação/exposição cujo trabalho crítico se materializa na crítica imanente.
+- [[A/A.01 Como funciona este sistema]]: o workflow do Zettelkasten cuja operação cotidiana materializa a crítica imanente como prática iterativa.
+- [[A/A.02 Glossário multilíngue (PT-EN-ES-DE)]]: o registro do termo *immanente Kritik* em suas equivalências lexicais.
+- [[A/A.03 Método dialético]]: a operação metodológica geral cuja face crítica é tematizada aqui.
+- [[A/A.04 Níveis de abstração]]: a organização dos níveis cuja apreensão exige crítica imanente como operação interna.
+- [[A/A.05 Forschung e Darstellung]]: a articulação investigação/exposição cujo trabalho crítico se materializa na crítica imanente.
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/B/B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]: a forma-valor cuja crítica em *O Capital* opera como crítica imanente paradigmática.
-- [[4 - Zettelkasten/B/B.05 Ruptura metabólica — dedução e limites]]: a operação concreta de dedução categorial articulada à crítica imanente da economia política.
-- [[4 - Zettelkasten/B/B.90 Síntese B]]: a síntese do bloco B em que a operação metodológica é sistematizada.
+- [[B/B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]: a forma-valor cuja crítica em *O Capital* opera como crítica imanente paradigmática.
+- [[B/B.05 Ruptura metabólica — dedução e limites]]: a operação concreta de dedução categorial articulada à crítica imanente da economia política.
+- [[B/B.90 Síntese B]]: a síntese do bloco B em que a operação metodológica é sistematizada.
 
 ### ↓ Manifestações concretas
-- [[4 - Zettelkasten/C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: a forma jurídica como objeto privilegiado da crítica imanente do direito.
-- [[4 - Zettelkasten/C/C.02 Estado (escolas contemporâneas)]]: o Estado capitalista cuja apreensão exige crítica imanente da forma estatal.
-- [[4 - Zettelkasten/G/G.10 Ecofeminismos]]: tradição cuja avaliação imanente articula categorias próprias antes da articulação à crítica da economia política.
-- [[4 - Zettelkasten/G/G.20 Racismo ambiental & justiça ambiental crítica]]: tradição cuja avaliação imanente preserva autonomia epistêmica e categorias específicas.
-- [[4 - Zettelkasten/G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]: tradição cuja avaliação imanente articula categorias materialistas próprias.
-- [[4 - Zettelkasten/G/G.90 Síntese G]]: a síntese do bloco G em que a operação de avaliação imanente das tradições é sistematizada.
+- [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: a forma jurídica como objeto privilegiado da crítica imanente do direito.
+- [[C/C.02 Estado (escolas contemporâneas)]]: o Estado capitalista cuja apreensão exige crítica imanente da forma estatal.
+- [[G/G.10 Ecofeminismos]]: tradição cuja avaliação imanente articula categorias próprias antes da articulação à crítica da economia política.
+- [[G/G.20 Racismo ambiental & justiça ambiental crítica]]: tradição cuja avaliação imanente preserva autonomia epistêmica e categorias específicas.
+- [[G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]: tradição cuja avaliação imanente articula categorias materialistas próprias.
+- [[G/G.90 Síntese G]]: a síntese do bloco G em que a operação de avaliação imanente das tradições é sistematizada.

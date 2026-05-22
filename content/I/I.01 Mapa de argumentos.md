@@ -107,14 +107,14 @@ A escrita opera articulando, sem dissolver, as tensões teóricas internas ident
 ## Conexões
 
 ### ↑ Fundamentação
-- [[4 - Zettelkasten/A/A.01 Como funciona este sistema]]: o workflow do vault que I.01 operacionaliza para a escrita.
-- [[4 - Zettelkasten/A/A.02 Glossário multilíngue (PT-EN-ES-DE)]]: vocabulário técnico para articulação multilíngue na escrita.
+- [[A/A.01 Como funciona este sistema]]: o workflow do vault que I.01 operacionaliza para a escrita.
+- [[A/A.02 Glossário multilíngue (PT-EN-ES-DE)]]: vocabulário técnico para articulação multilíngue na escrita.
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/I/I.02 Banco de sínteses e trechos]] [a criar]: o instrumento complementar para extração de formulações.
-- [[4 - Zettelkasten/I/I.90 Síntese I]] [a criar]: a articulação geral do bloco I.
-- [[4 - Zettelkasten/I/I.99 Índice I]] [a criar]: a navegação do bloco I.
-- [[4 - Zettelkasten/J/J.99 Mapa geral dos capítulos]]: o mapa de capítulos com itens transversais identificados.
+- [[I/I.02 Banco de sínteses e trechos]] [a criar]: o instrumento complementar para extração de formulações.
+- [[I/I.90 Síntese I]] [a criar]: a articulação geral do bloco I.
+- [[I/I.99 Índice I]] [a criar]: a navegação do bloco I.
+- [[J/J.99 Mapa geral dos capítulos]]: o mapa de capítulos com itens transversais identificados.
 
 ### ↓ Manifestações concretas
 - Todos os blocos B a H são mobilizados conforme arquitetura definida.

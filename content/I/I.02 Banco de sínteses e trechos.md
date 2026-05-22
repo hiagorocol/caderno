@@ -72,12 +72,12 @@ A continuidade da extração será iterativa e articulada à redação dos capí
 ## Conexões
 
 ### ↑ Fundamentação
-- [[4 - Zettelkasten/A/A.01 Como funciona este sistema]]: o workflow do vault que I.02 operacionaliza para a escrita.
-- [[4 - Zettelkasten/I/I.01 Mapa de argumentos]]: a arquitetura argumentativa geral que I.02 alimenta operacionalmente.
+- [[A/A.01 Como funciona este sistema]]: o workflow do vault que I.02 operacionaliza para a escrita.
+- [[I/I.01 Mapa de argumentos]]: a arquitetura argumentativa geral que I.02 alimenta operacionalmente.
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/I/I.90 Síntese I]] [a criar]: a articulação geral do bloco I.
-- [[4 - Zettelkasten/I/I.99 Índice I]] [a criar]: a navegação do bloco I.
+- [[I/I.90 Síntese I]] [a criar]: a articulação geral do bloco I.
+- [[I/I.99 Índice I]] [a criar]: a navegação do bloco I.
 
 ### ↓ Manifestações concretas
 - Todos os blocos A a H são fontes de extração para o banco.

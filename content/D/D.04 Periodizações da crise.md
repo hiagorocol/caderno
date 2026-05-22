@@ -6,14 +6,14 @@ status: rascunho
 data_criacao: 2026-05-09
 tags: [RamoIII, periodizacao, crise, pos-2008, recorte-temporal, ondas-longas, regulacao, policrise]
 conexoes_ascendentes:
-  - [[B.03 Mais-valor; TTSN]]
-  - [[B.05 Ruptura metabólica — dedução e limites]]
+  - [[B/B.03 Mais-valor; TTSN]]
+  - [[B/B.05 Ruptura metabólica — dedução e limites]]
 conexoes_relacionadas:
-  - [[D.01 Neoliberalismo e reestruturação produtiva]]
-  - [[D.02 Financeirização (pós-1980)]]
+  - [[D/D.01 Neoliberalismo e reestruturação produtiva]]
+  - [[D/D.02 Financeirização (pós-1980)]]
 conexoes_descendentes:
-  - [[D.05 Centro–periferia (estrutura histórica)]]
-  - [[H.01 Evidências, indicadores empíricos, dados]]
+  - [[D/D.05 Centro–periferia (estrutura histórica)]]
+  - [[H/H.01 Evidências, indicadores empíricos, dados]]
 ---
 
 # D.04 Periodizações da crise
@@ -93,13 +93,13 @@ A tensão preservada em D.04 é tripla. Primeiro, TTSN como motor único versus 
 ## Conexões
 
 ### ↑ Fundamentação
-- [[4 - Zettelkasten/B/B.03 Mais-valor; TTSN]]: a TTSN como motor explicativo cuja periodização atravessa este bloco.
-- [[4 - Zettelkasten/B/B.05 Ruptura metabólica — dedução e limites]]: a periodização da crise ecológica em chave categorial.
+- [[B/B.03 Mais-valor; TTSN]]: a TTSN como motor explicativo cuja periodização atravessa este bloco.
+- [[B/B.05 Ruptura metabólica — dedução e limites]]: a periodização da crise ecológica em chave categorial.
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/D/D.01 Neoliberalismo e reestruturação produtiva]]: a periodização da inflexão neoliberal.
-- [[4 - Zettelkasten/D/D.02 Financeirização (pós-1980)]]: a periodização da financeirização contemporânea.
+- [[D/D.01 Neoliberalismo e reestruturação produtiva]]: a periodização da inflexão neoliberal.
+- [[D/D.02 Financeirização (pós-1980)]]: a periodização da financeirização contemporânea.
 
 ### ↓ Manifestações concretas
-- [[4 - Zettelkasten/D/D.05 Centro–periferia (estrutura histórica)]]: a periodização da dependência brasileira na configuração contemporânea.
-- [[4 - Zettelkasten/H/H.01 Evidências, indicadores empíricos, dados]]: ancoragem empírica das periodizações ecológicas e econômicas.
+- [[D/D.05 Centro–periferia (estrutura histórica)]]: a periodização da dependência brasileira na configuração contemporânea.
+- [[H/H.01 Evidências, indicadores empíricos, dados]]: ancoragem empírica das periodizações ecológicas e econômicas.

@@ -6,19 +6,19 @@ status: rascunho
 data_criacao: 2026-05-09
 tags: [C, RamoII, forma-juridica, pachukanis, naves, goncalves-leite, propriedade, contrato, personalidade, violencia-juridica, NLM]
 conexoes_ascendentes:
-  - [[B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]
-  - [[B.02 Mercadoria; dinheiro; capital (circuitos)]]
-  - [[B.06 Reprodução ampliada (esquemas)]]
+  - [[B/B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]
+  - [[B/B.02 Mercadoria; dinheiro; capital (circuitos)]]
+  - [[B/B.06 Reprodução ampliada (esquemas)]]
 conexoes_relacionadas:
-  - [[C.02 Estado (escolas contemporâneas)]]
-  - [[C.04 Dinheiro, crédito; finança como forma social]]
-  - [[C.05 Mercado mundial]]
+  - [[C/C.02 Estado (escolas contemporâneas)]]
+  - [[C/C.04 Dinheiro, crédito; finança como forma social]]
+  - [[C/C.05 Mercado mundial]]
 conexoes_descendentes:
-  - [[E.1 Regulação estatal por comando-e-controle]]
-  - [[E.2 Mercantilização e instrumentos econômicos]]
-  - [[E.4 Judicialização e responsabilização]]
-  - [[F.1 Território e recursos naturais]]
-  - [[G.20 Racismo ambiental & justiça ambiental crítica]]
+  - [[E/E.1 Regulação estatal por comando-e-controle]]
+  - [[E/E.2 Mercantilização e instrumentos econômicos]]
+  - [[E/E.4 Judicialização e responsabilização]]
+  - [[F/F.1 Território e recursos naturais]]
+  - [[G/G.20 Racismo ambiental & justiça ambiental crítica]]
 ---
 
 # C.01 Forma jurídica, propriedade; contrato; personalidade
@@ -60,18 +60,18 @@ A tensão preservada na nota é dupla. Primeiro, derivação pura da forma jurí
 ## Conexões
 
 ### ↑ Fundamentação
-- [[4 - Zettelkasten/B/B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]: a forma-valor cuja homologia categorial sustenta a forma jurídica.
-- [[4 - Zettelkasten/B/B.02 Mercadoria; dinheiro; capital (circuitos)]]: a forma-mercadoria de que a forma jurídica é homóloga.
-- [[4 - Zettelkasten/B/B.06 Reprodução ampliada (esquemas)]]: a reprodução sociojurídica como uma das faces da reprodução ampliada.
+- [[B/B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]: a forma-valor cuja homologia categorial sustenta a forma jurídica.
+- [[B/B.02 Mercadoria; dinheiro; capital (circuitos)]]: a forma-mercadoria de que a forma jurídica é homóloga.
+- [[B/B.06 Reprodução ampliada (esquemas)]]: a reprodução sociojurídica como uma das faces da reprodução ampliada.
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/C/C.02 Estado (escolas contemporâneas)]]: o Estado como aparato cuja ossatura material é coextensiva à forma jurídica.
-- [[4 - Zettelkasten/C/C.04 Dinheiro, crédito; finança como forma social]]: a finança como forma social que articula propriedade, contrato e capital fictício.
-- [[4 - Zettelkasten/C/C.05 Mercado mundial]]: a soberania como forma jurídica proprietária em escala internacional.
+- [[C/C.02 Estado (escolas contemporâneas)]]: o Estado como aparato cuja ossatura material é coextensiva à forma jurídica.
+- [[C/C.04 Dinheiro, crédito; finança como forma social]]: a finança como forma social que articula propriedade, contrato e capital fictício.
+- [[C/C.05 Mercado mundial]]: a soberania como forma jurídica proprietária em escala internacional.
 
 ### ↓ Manifestações concretas
-- [[4 - Zettelkasten/E/E.1 Regulação estatal por comando-e-controle]]: a regulação ambiental como forma jurídica concreta.
-- [[4 - Zettelkasten/E/E.2 Mercantilização e instrumentos econômicos]]: o *commodity-form approach* aplicado à mercantilização ambiental.
-- [[4 - Zettelkasten/E/E.4 Judicialização e responsabilização]]: a litigância climática e os *Rights of Nature* como tensão da forma jurídica.
-- [[4 - Zettelkasten/F/F.1 Território e recursos naturais]]: a propriedade fundiária e o *land grabbing* como manifestações concretas.
-- [[4 - Zettelkasten/G/G.20 Racismo ambiental & justiça ambiental crítica]]: a propriedade racializada na gênese colonial (Bhandar).
+- [[E/E.1 Regulação estatal por comando-e-controle]]: a regulação ambiental como forma jurídica concreta.
+- [[E/E.2 Mercantilização e instrumentos econômicos]]: o *commodity-form approach* aplicado à mercantilização ambiental.
+- [[E/E.4 Judicialização e responsabilização]]: a litigância climática e os *Rights of Nature* como tensão da forma jurídica.
+- [[F/F.1 Território e recursos naturais]]: a propriedade fundiária e o *land grabbing* como manifestações concretas.
+- [[G/G.20 Racismo ambiental & justiça ambiental crítica]]: a propriedade racializada na gênese colonial (Bhandar).

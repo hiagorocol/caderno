@@ -6,28 +6,28 @@ status: rascunho
 data_criacao: 2026-05-09
 tags: [RamoIV, energia, carbono, clima, capital-fossil, transicao-energetica, regime-fossil, ruptura-metabolica]
 conexoes_ascendentes:
-  - [[B.05 Ruptura metabólica — dedução e limites]]
-  - [[B.06 Reprodução ampliada (esquemas)]]
-  - [[C.04 Dinheiro, crédito; finança como forma social]]
-  - [[D.02 Financeirização (pós-1980)]]
-  - [[D.04 Periodizações da crise]]
+  - [[B/B.05 Ruptura metabólica — dedução e limites]]
+  - [[B/B.06 Reprodução ampliada (esquemas)]]
+  - [[C/C.04 Dinheiro, crédito; finança como forma social]]
+  - [[D/D.02 Financeirização (pós-1980)]]
+  - [[D/D.04 Periodizações da crise]]
 conexoes_relacionadas:
-  - [[F.1 Território e recursos naturais]]
-  - [[F.3 Resíduos, poluição e urbanização]]
-  - [[F.4 Água como domínio material da desigualdade ecológica]]
-  - [[F.5 Cadeias alimentares e agricultura como domínio material da desigualdade ecológica]]
+  - [[F/F.1 Território e recursos naturais]]
+  - [[F/F.3 Resíduos, poluição e urbanização]]
+  - [[F/F.4 Água como domínio material da desigualdade ecológica]]
+  - [[F/F.5 Cadeias alimentares e agricultura como domínio material da desigualdade ecológica]]
 conexoes_descendentes:
-  - [[E.1 Regulação estatal por comando-e-controle]]
-  - [[E.2 Mercantilização e instrumentos econômicos]]
-  - [[E.3 Governança corporativa e disclosure]]
-  - [[E.4 Judicialização e responsabilização]]
-  - [[E.5 Governança internacional e participação]]
-  - [[G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]
-  - [[G.40 Modo de vida imperial & externalização]]
-  - [[G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]
-  - [[G.80 Violência lenta & zonas de sacrifício]]
-  - [[H.01 Evidências, indicadores empíricos, dados]]
-  - [[H.02 Corpus jurídico-documental (protocolo de extração)]]
+  - [[E/E.1 Regulação estatal por comando-e-controle]]
+  - [[E/E.2 Mercantilização e instrumentos econômicos]]
+  - [[E/E.3 Governança corporativa e disclosure]]
+  - [[E/E.4 Judicialização e responsabilização]]
+  - [[E/E.5 Governança internacional e participação]]
+  - [[G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]
+  - [[G/G.40 Modo de vida imperial & externalização]]
+  - [[G/G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]
+  - [[G/G.80 Violência lenta & zonas de sacrifício]]
+  - [[H/H.01 Evidências, indicadores empíricos, dados]]
+  - [[H/H.02 Corpus jurídico-documental (protocolo de extração)]]
 ---
 
 # F.2 Energia, carbono e clima
@@ -100,27 +100,27 @@ A tensão preservada na nota é tripla. Primeiro, energia como recurso natural m
 ## Conexões
 
 ### ↑ Fundamentação
-- [[4 - Zettelkasten/B/B.05 Ruptura metabólica — dedução e limites]]: a ruptura metabólica em sua manifestação concreta nos ciclos biogeoquímicos.
-- [[4 - Zettelkasten/B/B.06 Reprodução ampliada (esquemas)]]: a reprodução cuja base energética é o substrato em questão.
-- [[4 - Zettelkasten/C/C.04 Dinheiro, crédito; finança como forma social]]: a finança cuja face climática articula F.2 ao capital fictício.
-- [[4 - Zettelkasten/D/D.02 Financeirização (pós-1980)]]: a financeirização verde cuja base material é o carbono e a energia.
-- [[4 - Zettelkasten/D/D.04 Periodizações da crise]]: a periodização da crise ecológica e climática.
+- [[B/B.05 Ruptura metabólica — dedução e limites]]: a ruptura metabólica em sua manifestação concreta nos ciclos biogeoquímicos.
+- [[B/B.06 Reprodução ampliada (esquemas)]]: a reprodução cuja base energética é o substrato em questão.
+- [[C/C.04 Dinheiro, crédito; finança como forma social]]: a finança cuja face climática articula F.2 ao capital fictício.
+- [[D/D.02 Financeirização (pós-1980)]]: a financeirização verde cuja base material é o carbono e a energia.
+- [[D/D.04 Periodizações da crise]]: a periodização da crise ecológica e climática.
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/F/F.1 Território e recursos naturais]]: o domínio material articulado ao substrato territorial em que a infraestrutura fóssil se inscreve.
-- [[4 - Zettelkasten/F/F.3 Resíduos, poluição e urbanização]]: o domínio material articulado à face urbana e industrial da combustão.
-- [[4 - Zettelkasten/F/F.4 Água como domínio material da desigualdade ecológica]]: a articulação hidroenergética (hidroeletricidade, fracking).
-- [[4 - Zettelkasten/F/F.5 Cadeias alimentares e agricultura como domínio material da desigualdade ecológica]]: emissões agrícolas e biocombustíveis.
+- [[F/F.1 Território e recursos naturais]]: o domínio material articulado ao substrato territorial em que a infraestrutura fóssil se inscreve.
+- [[F/F.3 Resíduos, poluição e urbanização]]: o domínio material articulado à face urbana e industrial da combustão.
+- [[F/F.4 Água como domínio material da desigualdade ecológica]]: a articulação hidroenergética (hidroeletricidade, fracking).
+- [[F/F.5 Cadeias alimentares e agricultura como domínio material da desigualdade ecológica]]: emissões agrícolas e biocombustíveis.
 
 ### ↓ Manifestações concretas
-- [[4 - Zettelkasten/E/E.1 Regulação estatal por comando-e-controle]]: padrões regulatórios de emissões e regime de licenciamento de empreendimentos energéticos.
-- [[4 - Zettelkasten/E/E.2 Mercantilização e instrumentos econômicos]]: mercados de carbono, créditos, *green bonds* climáticos.
-- [[4 - Zettelkasten/E/E.3 Governança corporativa e disclosure]]: TCFD, ISSB, divulgação climática corporativa.
-- [[4 - Zettelkasten/E/E.4 Judicialização e responsabilização]]: litigância climática estratégica.
-- [[4 - Zettelkasten/E/E.5 Governança internacional e participação]]: regime climático internacional (UNFCCC, Paris).
-- [[4 - Zettelkasten/G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]: *carbon imperialism* e assimetria Norte-Sul de emissões.
-- [[4 - Zettelkasten/G/G.40 Modo de vida imperial & externalização]]: modo de vida imperial e externalização dos custos climáticos.
-- [[4 - Zettelkasten/G/G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]: dívida climática, perdas e danos, CBDR.
-- [[4 - Zettelkasten/G/G.80 Violência lenta & zonas de sacrifício]]: violência lenta climática e zonas de sacrifício energético.
-- [[4 - Zettelkasten/H/H.01 Evidências, indicadores empíricos, dados]]: dados sobre emissões, fronteiras planetárias, vulnerabilidades climáticas.
-- [[4 - Zettelkasten/H/H.02 Corpus jurídico-documental (protocolo de extração)]]: corpus normativo (UNFCCC, Paris, lei climática brasileira em formação).
+- [[E/E.1 Regulação estatal por comando-e-controle]]: padrões regulatórios de emissões e regime de licenciamento de empreendimentos energéticos.
+- [[E/E.2 Mercantilização e instrumentos econômicos]]: mercados de carbono, créditos, *green bonds* climáticos.
+- [[E/E.3 Governança corporativa e disclosure]]: TCFD, ISSB, divulgação climática corporativa.
+- [[E/E.4 Judicialização e responsabilização]]: litigância climática estratégica.
+- [[E/E.5 Governança internacional e participação]]: regime climático internacional (UNFCCC, Paris).
+- [[G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]: *carbon imperialism* e assimetria Norte-Sul de emissões.
+- [[G/G.40 Modo de vida imperial & externalização]]: modo de vida imperial e externalização dos custos climáticos.
+- [[G/G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]: dívida climática, perdas e danos, CBDR.
+- [[G/G.80 Violência lenta & zonas de sacrifício]]: violência lenta climática e zonas de sacrifício energético.
+- [[H/H.01 Evidências, indicadores empíricos, dados]]: dados sobre emissões, fronteiras planetárias, vulnerabilidades climáticas.
+- [[H/H.02 Corpus jurídico-documental (protocolo de extração)]]: corpus normativo (UNFCCC, Paris, lei climática brasileira em formação).

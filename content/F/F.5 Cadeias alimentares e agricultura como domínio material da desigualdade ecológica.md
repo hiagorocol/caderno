@@ -5,9 +5,9 @@ bloco: F
 status: rascunho
 data_criacao: 2026-05-15
 tags: [F, agricultura, cadeias-alimentares, regime-alimentar, agronegocio, ruptura-metabolica, soberania-alimentar]
-conexoes_ascendentes: "[[B.05]], [[B.06]], [[C.01]], [[D.02]], [[D.03]]"
-conexoes_relacionadas: "[[F.1]], [[F.2]], [[F.3]], [[F.4]], [[G.10]], [[G.30]], [[G.40]], [[G.70]]"
-conexoes_descendentes: "[[E.1]], [[E.2]], [[E.5]], [[H.01]], [[H.02]]"
+conexoes_ascendentes: "[[B/B.05]], [[B/B.06]], [[C/C.01]], [[D/D.02]], [[D/D.03]]"
+conexoes_relacionadas: "[[F/F.1]], [[F/F.2]], [[F/F.3]], [[F/F.4]], [[G/G.10]], [[G/G.30]], [[G/G.40 Modo de vida imperial & externalização]], [[G/G.70]]"
+conexoes_descendentes: "[[E/E.1]], [[E/E.2]], [[E/E.5]], [[H/H.01]], [[H/H.02]]"
 ---
 
 # F.5 Cadeias alimentares e agricultura como domínio material da desigualdade ecológica
@@ -62,25 +62,25 @@ A literatura sobre cadeias alimentares diverge em três tensões que a nota pres
 ## Conexões
 
 ### ↑ Fundamentação
-- [[4 - Zettelkasten/B/B.05 Ruptura metabólica — dedução e limites]]: a ruptura metabólica em seu caso paradigmático originário (Marx-Liebig sobre agricultura).
-- [[4 - Zettelkasten/B/B.06 Reprodução ampliada (esquemas)]]: a reprodução ampliada cuja base agroalimentar é o substrato em questão.
-- [[4 - Zettelkasten/C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: a forma jurídica da propriedade fundiária e do contrato agrícola.
-- [[4 - Zettelkasten/D/D.02 Financeirização (pós-1980)]]: a financeirização da agricultura, dos traders e das terras agrícolas.
-- [[4 - Zettelkasten/D/D.03 Reprimarização e neoextrativismo]]: a expansão do agronegócio como face da reprimarização periférica.
+- [[B/B.05 Ruptura metabólica — dedução e limites]]: a ruptura metabólica em seu caso paradigmático originário (Marx-Liebig sobre agricultura).
+- [[B/B.06 Reprodução ampliada (esquemas)]]: a reprodução ampliada cuja base agroalimentar é o substrato em questão.
+- [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: a forma jurídica da propriedade fundiária e do contrato agrícola.
+- [[D/D.02 Financeirização (pós-1980)]]: a financeirização da agricultura, dos traders e das terras agrícolas.
+- [[D/D.03 Reprimarização e neoextrativismo]]: a expansão do agronegócio como face da reprimarização periférica.
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/F/F.1 Território e recursos naturais]]: o substrato fundiário sobre o qual o agronegócio se estrutura.
-- [[4 - Zettelkasten/F/F.2 Energia, carbono e clima]]: emissões agrícolas, pecuária e desmatamento.
-- [[4 - Zettelkasten/F/F.3 Resíduos, poluição e urbanização]]: contaminação por agrotóxicos e ruptura cidade-campo.
-- [[4 - Zettelkasten/F/F.4 Água como domínio material da desigualdade ecológica]]: estresse hídrico agrícola e água virtual incorporada às commodities.
-- [[4 - Zettelkasten/G/G.10 Ecofeminismos]]: trabalho agrícola feminino e soberania alimentar em chave ecofeminista.
-- [[4 - Zettelkasten/G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]: cadeias agroindustriais como face da troca ecologicamente desigual.
-- [[4 - Zettelkasten/G/G.40 Modo de vida imperial & externalização]]: padrões alimentares centrais sustentados por agricultura no Sul.
-- [[4 - Zettelkasten/G/G.70 Ecologismo dos pobres & conflitos territoriais]]: MST, Vía Campesina e conflitos agrários.
+- [[F/F.1 Território e recursos naturais]]: o substrato fundiário sobre o qual o agronegócio se estrutura.
+- [[F/F.2 Energia, carbono e clima]]: emissões agrícolas, pecuária e desmatamento.
+- [[F/F.3 Resíduos, poluição e urbanização]]: contaminação por agrotóxicos e ruptura cidade-campo.
+- [[F/F.4 Água como domínio material da desigualdade ecológica]]: estresse hídrico agrícola e água virtual incorporada às commodities.
+- [[G/G.10 Ecofeminismos]]: trabalho agrícola feminino e soberania alimentar em chave ecofeminista.
+- [[G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]: cadeias agroindustriais como face da troca ecologicamente desigual.
+- [[G/G.40 Modo de vida imperial & externalização]]: padrões alimentares centrais sustentados por agricultura no Sul.
+- [[G/G.70 Ecologismo dos pobres & conflitos territoriais]]: MST, Vía Campesina e conflitos agrários.
 
 ### ↓ Manifestações concretas
-- [[4 - Zettelkasten/E/E.1 Regulação estatal por comando-e-controle]]: marco regulatório dos agrotóxicos, código florestal, licenciamento agropecuário.
-- [[4 - Zettelkasten/E/E.2 Mercantilização e instrumentos econômicos]]: PSA agrícolas, mercados de soja sustentável, créditos de carbono agro.
-- [[4 - Zettelkasten/E/E.5 Governança internacional e participação]]: tratados de comércio agrícola, FAO, codex alimentarius.
-- [[4 - Zettelkasten/H/H.01 Evidências, indicadores empíricos, dados]]: dados de desmatamento, agrotóxicos, concentração do agronegócio.
-- [[4 - Zettelkasten/H/H.02 Corpus jurídico-documental (protocolo de extração)]]: Lei 14.785/2023, Código Florestal (Lei 12.651/2012), Lei de Terras de 1850.
+- [[E/E.1 Regulação estatal por comando-e-controle]]: marco regulatório dos agrotóxicos, código florestal, licenciamento agropecuário.
+- [[E/E.2 Mercantilização e instrumentos econômicos]]: PSA agrícolas, mercados de soja sustentável, créditos de carbono agro.
+- [[E/E.5 Governança internacional e participação]]: tratados de comércio agrícola, FAO, codex alimentarius.
+- [[H/H.01 Evidências, indicadores empíricos, dados]]: dados de desmatamento, agrotóxicos, concentração do agronegócio.
+- [[H/H.02 Corpus jurídico-documental (protocolo de extração)]]: Lei 14.785/2023, Código Florestal (Lei 12.651/2012), Lei de Terras de 1850.

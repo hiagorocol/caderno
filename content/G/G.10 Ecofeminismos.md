@@ -11,19 +11,19 @@ tags:
   - #reproducao
   - #interseccionalidade
 conexoes_ascendentes:
-  - [[B.06 Reprodução ampliada (esquemas)]]
-  - [[B.07 Expropriação como categoria]]
-  - [[C.01 Forma jurídica, propriedade; contrato; personalidade]]
+  - [[B/B.06 Reprodução ampliada (esquemas)]]
+  - [[B/B.07 Expropriação como categoria]]
+  - [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]]
 conexoes_relacionadas:
-  - [[G.20 Racismo ambiental & justiça ambiental crítica]]
-  - [[G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]
-  - [[G.60 Ecologia decolonial & colonialismo ambiental]]
-  - [[G.70 Ecologismo dos pobres & conflitos territoriais]]
-  - [[G.80 Violência lenta & zonas de sacrifício]]
+  - [[G/G.20 Racismo ambiental & justiça ambiental crítica]]
+  - [[G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]
+  - [[G/G.60 Ecologia decolonial & colonialismo ambiental]]
+  - [[G/G.70 Ecologismo dos pobres & conflitos territoriais]]
+  - [[G/G.80 Violência lenta & zonas de sacrifício]]
 conexoes_descendentes:
-  - [[F.4 Água como domínio material da desigualdade ecológica]]
-  - [[F.5 Cadeias alimentares e agricultura como domínio material da desigualdade ecológica]]
-  - [[H.01 Evidências, indicadores empíricos, dados]]
+  - [[F/F.4 Água como domínio material da desigualdade ecológica]]
+  - [[F/F.5 Cadeias alimentares e agricultura como domínio material da desigualdade ecológica]]
+  - [[H/H.01 Evidências, indicadores empíricos, dados]]
 ---
 
 # G.10 Ecofeminismos

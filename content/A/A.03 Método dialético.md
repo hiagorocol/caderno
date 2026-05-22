@@ -6,18 +6,18 @@ status: rascunho
 data_criacao: 2026-05-15
 tags: [A, metodo, dialetica, abstrato-concreto, NLM, wertformanalyse, darstellung]
 conexoes_ascendentes:
-  - "[[A.01]]"
-  - "[[A.02]]"
+  - "[[A/A.01]]"
+  - "[[A/A.02]]"
 conexoes_relacionadas:
-  - "[[B.01]]"
-  - "[[B.05]]"
-  - "[[B.06]]"
-  - "[[B.90]]"
+  - "[[B/B.01]]"
+  - "[[B/B.05]]"
+  - "[[B/B.06]]"
+  - "[[B/B.90]]"
 conexoes_descendentes:
-  - "[[C.01]]"
-  - "[[C.02]]"
-  - "[[D.04]]"
-  - "[[F.90]]"
+  - "[[C/C.01]]"
+  - "[[C/C.02]]"
+  - "[[D/D.04]]"
+  - "[[F/F.90]]"
 ---
 
 # A.03 Método dialético
@@ -61,18 +61,18 @@ A tradição dialética organiza-se em torno de três tensões que esta nota pre
 ## Conexões
 
 ### ↑ Fundamentação
-- [[4 - Zettelkasten/A/A.01 Como funciona este sistema]]: o workflow do Zettelkasten que materializa, na operação cotidiana, o movimento do abstrato ao concreto.
-- [[4 - Zettelkasten/A/A.02 Glossário multilíngue (PT-EN-ES-DE)]]: o registro lexical dos termos técnicos da *Wertformanalyse* nas quatro línguas mobilizadas pela pesquisa.
+- [[A/A.01 Como funciona este sistema]]: o workflow do Zettelkasten que materializa, na operação cotidiana, o movimento do abstrato ao concreto.
+- [[A/A.02 Glossário multilíngue (PT-EN-ES-DE)]]: o registro lexical dos termos técnicos da *Wertformanalyse* nas quatro línguas mobilizadas pela pesquisa.
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/B/B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]: a forma-valor como ponto de partida sistemático da apresentação dialética.
-- [[4 - Zettelkasten/B/B.05 Ruptura metabólica — dedução e limites]]: a dedução categorial como operação metodológica concreta da *Wertformanalyse* aplicada à ruptura metabólica.
-- [[4 - Zettelkasten/B/B.06 Reprodução ampliada (esquemas)]]: a reprodução ampliada como categoria-ponte que articula determinações simples e formas sociais.
-- [[4 - Zettelkasten/B/B.90 Síntese B]]: a síntese do bloco B em que a operação metodológica é sistematizada.
+- [[B/B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]: a forma-valor como ponto de partida sistemático da apresentação dialética.
+- [[B/B.05 Ruptura metabólica — dedução e limites]]: a dedução categorial como operação metodológica concreta da *Wertformanalyse* aplicada à ruptura metabólica.
+- [[B/B.06 Reprodução ampliada (esquemas)]]: a reprodução ampliada como categoria-ponte que articula determinações simples e formas sociais.
+- [[B/B.90 Síntese B]]: a síntese do bloco B em que a operação metodológica é sistematizada.
 
 ### ↓ Manifestações concretas
-- [[4 - Zettelkasten/C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: a forma jurídica como derivação dialética da forma-valor, ilustração concreta do método.
-- [[4 - Zettelkasten/C/C.02 Estado (escolas contemporâneas)]]: a derivação do Estado como exemplo paradigmático da *Staatsableitung* operando metodologicamente.
-- [[4 - Zettelkasten/D/D.04 Periodizações da crise]]: a periodização histórica como articulação entre dialética categorial e história concreta.
-- [[4 - Zettelkasten/F/F.90 Síntese F]]: a síntese do bloco F em que os domínios materiais são apreendidos como concreto pensado.
-- [[4 - Zettelkasten/G/G.90 Síntese G]]: a síntese do bloco G em que as teorias críticas da desigualdade ecológica atravessam dialeticamente os níveis precedentes.
+- [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: a forma jurídica como derivação dialética da forma-valor, ilustração concreta do método.
+- [[C/C.02 Estado (escolas contemporâneas)]]: a derivação do Estado como exemplo paradigmático da *Staatsableitung* operando metodologicamente.
+- [[D/D.04 Periodizações da crise]]: a periodização histórica como articulação entre dialética categorial e história concreta.
+- [[F/F.90 Síntese F]]: a síntese do bloco F em que os domínios materiais são apreendidos como concreto pensado.
+- [[G/G.90 Síntese G]]: a síntese do bloco G em que as teorias críticas da desigualdade ecológica atravessam dialeticamente os níveis precedentes.

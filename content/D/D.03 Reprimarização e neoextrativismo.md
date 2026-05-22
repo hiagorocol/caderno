@@ -6,18 +6,18 @@ status: rascunho
 data_criacao: 2026-05-09
 tags: [RamoIII, reprimarizacao, neoextrativismo, consenso-de-commodities, land-grabbing]
 conexoes_ascendentes:
-  - [[B.03 Mais-valor; TTSN]]
-  - [[C.03 Concorrência; preços de produção]]
-  - [[C.05 Mercado mundial]]
+  - [[B/B.03 Mais-valor; TTSN]]
+  - [[C/C.03 Concorrência; preços de produção]]
+  - [[C/C.05 Mercado mundial]]
 conexoes_relacionadas:
-  - [[D.02 Financeirização (pós-1980)]]
-  - [[D.05 Centro–periferia (estrutura histórica)]]
+  - [[D/D.02 Financeirização (pós-1980)]]
+  - [[D/D.05 Centro–periferia (estrutura histórica)]]
 conexoes_descendentes:
-  - [[E.5 Governança internacional e participação]]
-  - [[F.1 Território e recursos naturais]]
-  - [[G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]
-  - [[G.60 Ecologia decolonial & colonialismo ambiental]]
-  - [[G.70 Ecologismo dos pobres & conflitos territoriais]]
+  - [[E/E.5 Governança internacional e participação]]
+  - [[F/F.1 Território e recursos naturais]]
+  - [[G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]
+  - [[G/G.60 Ecologia decolonial & colonialismo ambiental]]
+  - [[G/G.70 Ecologismo dos pobres & conflitos territoriais]]
 ---
 
 # D.03 Reprimarização e neoextrativismo
@@ -84,17 +84,17 @@ A tensão preservada em D.03 é tripla. Primeiro, neoextrativismo como categoria
 ## Conexões
 
 ### ↑ Fundamentação
-- [[4 - Zettelkasten/B/B.03 Mais-valor; TTSN]]: a apropriação de mais-valor pela renda diferencial e absoluta da terra.
-- [[4 - Zettelkasten/C/C.03 Concorrência; preços de produção]]: a renda da terra como categoria que sustenta a reprimarização.
-- [[4 - Zettelkasten/C/C.05 Mercado mundial]]: a divisão internacional do trabalho cuja face ambiental é a reprimarização.
+- [[B/B.03 Mais-valor; TTSN]]: a apropriação de mais-valor pela renda diferencial e absoluta da terra.
+- [[C/C.03 Concorrência; preços de produção]]: a renda da terra como categoria que sustenta a reprimarização.
+- [[C/C.05 Mercado mundial]]: a divisão internacional do trabalho cuja face ambiental é a reprimarização.
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/D/D.02 Financeirização (pós-1980)]]: a financeirização das *commodities* e a *Landnahme* temporal sobre territórios.
-- [[4 - Zettelkasten/D/D.05 Centro–periferia (estrutura histórica)]]: o capital-imperialismo dependente brasileiro como matriz da reprimarização.
+- [[D/D.02 Financeirização (pós-1980)]]: a financeirização das *commodities* e a *Landnahme* temporal sobre territórios.
+- [[D/D.05 Centro–periferia (estrutura histórica)]]: o capital-imperialismo dependente brasileiro como matriz da reprimarização.
 
 ### ↓ Manifestações concretas
-- [[4 - Zettelkasten/E/E.5 Governança internacional e participação]]: tratados de investimento e ISDS como blindagem do extrativismo.
-- [[4 - Zettelkasten/F/F.1 Território e recursos naturais]]: o domínio material da intensificação extrativa.
-- [[4 - Zettelkasten/G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]: troca ecologicamente desigual nas cadeias do agronegócio e da mineração.
-- [[4 - Zettelkasten/G/G.60 Ecologia decolonial & colonialismo ambiental]]: colonialismos verdes contemporâneos.
-- [[4 - Zettelkasten/G/G.70 Ecologismo dos pobres & conflitos territoriais]]: ecologia política latino-americana e Consenso de Commodities.
+- [[E/E.5 Governança internacional e participação]]: tratados de investimento e ISDS como blindagem do extrativismo.
+- [[F/F.1 Território e recursos naturais]]: o domínio material da intensificação extrativa.
+- [[G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]: troca ecologicamente desigual nas cadeias do agronegócio e da mineração.
+- [[G/G.60 Ecologia decolonial & colonialismo ambiental]]: colonialismos verdes contemporâneos.
+- [[G/G.70 Ecologismo dos pobres & conflitos territoriais]]: ecologia política latino-americana e Consenso de Commodities.

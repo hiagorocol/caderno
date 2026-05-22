@@ -6,17 +6,17 @@ status: rascunho
 data_criacao: 2026-05-09
 tags: [C, RamoII, estado, poulantzas, derivacao-do-estado, neoderivacionismo, militarizacao-ambiental, NLM]
 conexoes_ascendentes:
-  - [[B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]
-  - [[B.06 Reprodução ampliada (esquemas)]]
-  - [[C.01 Forma jurídica, propriedade; contrato; personalidade]]
+  - [[B/B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]
+  - [[B/B.06 Reprodução ampliada (esquemas)]]
+  - [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]]
 conexoes_relacionadas:
-  - [[C.04 Dinheiro, crédito; finança como forma social]]
-  - [[C.05 Mercado mundial]]
+  - [[C/C.04 Dinheiro, crédito; finança como forma social]]
+  - [[C/C.05 Mercado mundial]]
 conexoes_descendentes:
-  - [[D.01 Neoliberalismo e reestruturação produtiva]]
-  - [[D.05 Centro–periferia (estrutura histórica)]]
-  - [[E.1 Regulação estatal por comando-e-controle]]
-  - [[E.4 Judicialização e responsabilização]]
+  - [[D/D.01 Neoliberalismo e reestruturação produtiva]]
+  - [[D/D.05 Centro–periferia (estrutura histórica)]]
+  - [[E/E.1 Regulação estatal por comando-e-controle]]
+  - [[E/E.4 Judicialização e responsabilização]]
 ---
 
 # C.02 Estado (escolas contemporâneas)
@@ -89,16 +89,16 @@ A tensão preservada na nota é tripla. Primeiro, derivação lógica do Estado 
 ## Conexões
 
 ### ↑ Fundamentação
-- [[4 - Zettelkasten/B/B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]: a forma-valor cuja generalidade política é a forma estatal.
-- [[4 - Zettelkasten/B/B.06 Reprodução ampliada (esquemas)]]: o Estado como momento da reprodução em escala expandida.
-- [[4 - Zettelkasten/C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: a forma jurídica complementar à forma estatal no mesmo plano categorial.
+- [[B/B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]: a forma-valor cuja generalidade política é a forma estatal.
+- [[B/B.06 Reprodução ampliada (esquemas)]]: o Estado como momento da reprodução em escala expandida.
+- [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: a forma jurídica complementar à forma estatal no mesmo plano categorial.
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/C/C.04 Dinheiro, crédito; finança como forma social]]: a função estatal na garantia do sistema de crédito e da arquitetura financeira.
-- [[4 - Zettelkasten/C/C.05 Mercado mundial]]: o Estado em escala internacional, soberania e tratados.
+- [[C/C.04 Dinheiro, crédito; finança como forma social]]: a função estatal na garantia do sistema de crédito e da arquitetura financeira.
+- [[C/C.05 Mercado mundial]]: o Estado em escala internacional, soberania e tratados.
 
 ### ↓ Manifestações concretas
-- [[4 - Zettelkasten/D/D.01 Neoliberalismo e reestruturação produtiva]]: a reconfiguração neoliberal do Estado pós-1980.
-- [[4 - Zettelkasten/D/D.05 Centro–periferia (estrutura histórica)]]: o Estado capitalista periférico e o capital-imperialismo dependente brasileiro.
-- [[4 - Zettelkasten/E/E.1 Regulação estatal por comando-e-controle]]: a regulação ambiental como forma da função estatal.
-- [[4 - Zettelkasten/E/E.4 Judicialização e responsabilização]]: criminalização socioambiental e Marco Temporal.
+- [[D/D.01 Neoliberalismo e reestruturação produtiva]]: a reconfiguração neoliberal do Estado pós-1980.
+- [[D/D.05 Centro–periferia (estrutura histórica)]]: o Estado capitalista periférico e o capital-imperialismo dependente brasileiro.
+- [[E/E.1 Regulação estatal por comando-e-controle]]: a regulação ambiental como forma da função estatal.
+- [[E/E.4 Judicialização e responsabilização]]: criminalização socioambiental e Marco Temporal.

@@ -6,17 +6,17 @@ status: rascunho
 data_criacao: 2026-05-09
 tags: [B, RamoI, reproducao-ampliada, esquemas-reproducao, reproducao-social, SRT, luxemburgo, federici, vogel, NLM]
 conexoes_ascendentes:
-  - [[B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]
-  - [[B.02 Mercadoria; dinheiro; capital (circuitos)]]
-  - [[B.03 Mais-valor; TTSN]]
+  - [[B/B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]
+  - [[B/B.02 Mercadoria; dinheiro; capital (circuitos)]]
+  - [[B/B.03 Mais-valor; TTSN]]
 conexoes_relacionadas:
-  - [[B.04 Metabolismo social (Stoffwechsel)]]
-  - [[B.05 Ruptura metabólica — dedução e limites]]
+  - [[B/B.04 Metabolismo social (Stoffwechsel)]]
+  - [[B/B.05 Ruptura metabólica — dedução e limites]]
 conexoes_descendentes:
-  - [[C.01 Forma jurídica, propriedade; contrato; personalidade]]
-  - [[C.05 Mercado mundial]]
-  - [[D.05 Centro–periferia (estrutura histórica)]]
-  - [[G.10 Ecofeminismos]]
+  - [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]]
+  - [[C/C.05 Mercado mundial]]
+  - [[D/D.05 Centro–periferia (estrutura histórica)]]
+  - [[G/G.10 Ecofeminismos]]
 ---
 
 # B.06 Reprodução ampliada (esquemas)
@@ -92,13 +92,13 @@ A tensão preservada na nota é tripla. Primeiro, possibilidade lógica da repro
 ## Conexões
 
 ### ↑ Fundamentação
-- [[4 - Zettelkasten/B/B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]: a forma-valor cuja reprodução em escala se opera nos esquemas.
-- [[4 - Zettelkasten/B/B.02 Mercadoria; dinheiro; capital (circuitos)]]: os circuitos cuja reprodução em escala é tema dos esquemas.
-- [[4 - Zettelkasten/B/B.03 Mais-valor; TTSN]]: o excedente apropriado e reinvestido na acumulação.
+- [[B/B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]: a forma-valor cuja reprodução em escala se opera nos esquemas.
+- [[B/B.02 Mercadoria; dinheiro; capital (circuitos)]]: os circuitos cuja reprodução em escala é tema dos esquemas.
+- [[B/B.03 Mais-valor; TTSN]]: o excedente apropriado e reinvestido na acumulação.
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/B/B.04 Metabolismo social (Stoffwechsel)]]: a reprodução metabólica como uma das faces da reprodução ampliada.
-- [[4 - Zettelkasten/B/B.05 Ruptura metabólica — dedução e limites]]: a falha do pressuposto material da reprodução.
+- [[B/B.04 Metabolismo social (Stoffwechsel)]]: a reprodução metabólica como uma das faces da reprodução ampliada.
+- [[B/B.05 Ruptura metabólica — dedução e limites]]: a falha do pressuposto material da reprodução.
 
 ### ↓ Manifestações concretas
 - [[2 - Source Material/BACKUP_2026-05-16/C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: a reprodução sociojurídica como uma das faces da reprodução ampliada.

@@ -11,24 +11,24 @@ tags:
   - #ecomarxismo
   - #NML
 conexoes_ascendentes:
-  - [[B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]
-  - [[B.02 Mercadoria; dinheiro; capital (circuitos)]]
-  - [[B.03 Mais-valor; TTSN]]
-  - [[A.03 Método dialético]]
-  - [[A.04 Níveis de abstração]]
+  - [[B/B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]
+  - [[B/B.02 Mercadoria; dinheiro; capital (circuitos)]]
+  - [[B/B.03 Mais-valor; TTSN]]
+  - [[A/A.03 Método dialético]]
+  - [[A/A.04 Níveis de abstração]]
 conexoes_relacionadas:
-  - [[B.05 Ruptura metabólica — dedução e limites]]
-  - [[B.06 Reprodução ampliada (esquemas)]]
-  - [[B.07 Expropriação como categoria]]
+  - [[B/B.05 Ruptura metabólica — dedução e limites]]
+  - [[B/B.06 Reprodução ampliada (esquemas)]]
+  - [[B/B.07 Expropriação como categoria]]
 conexoes_descendentes:
-  - [[F.1 Território e recursos naturais]]
-  - [[F.2 Energia, carbono e clima]]
-  - [[F.3 Resíduos, poluição e urbanização]]
-  - [[F.4 Água como domínio material da desigualdade ecológica]]
-  - [[F.5 Cadeias alimentares e agricultura como domínio material da desigualdade ecológica]]
-  - [[G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]
-  - [[G.60 Ecologia decolonial & colonialismo ambiental]]
-  - [[G.80 Violência lenta & zonas de sacrifício]]
+  - [[F/F.1 Território e recursos naturais]]
+  - [[F/F.2 Energia, carbono e clima]]
+  - [[F/F.3 Resíduos, poluição e urbanização]]
+  - [[F/F.4 Água como domínio material da desigualdade ecológica]]
+  - [[F/F.5 Cadeias alimentares e agricultura como domínio material da desigualdade ecológica]]
+  - [[G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]
+  - [[G/G.60 Ecologia decolonial & colonialismo ambiental]]
+  - [[G/G.80 Violência lenta & zonas de sacrifício]]
 ---
 
 # B.04 Metabolismo social (Stoffwechsel)

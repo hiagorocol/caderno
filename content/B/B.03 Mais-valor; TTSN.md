@@ -6,15 +6,15 @@ status: rascunho
 data_criacao: 2026-05-09
 tags: [B, RamoI, mais-valor, TTSN, crise, NLM]
 conexoes_ascendentes:
-  - [[B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]
-  - [[B.02 Mercadoria; dinheiro; capital (circuitos)]]
+  - [[B/B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]
+  - [[B/B.02 Mercadoria; dinheiro; capital (circuitos)]]
 conexoes_relacionadas:
-  - [[B.06 Reprodução ampliada (esquemas)]]
-  - [[B.05 Ruptura metabólica — dedução e limites]]
+  - [[B/B.06 Reprodução ampliada (esquemas)]]
+  - [[B/B.05 Ruptura metabólica — dedução e limites]]
 conexoes_descendentes:
-  - [[D.01 Neoliberalismo e reestruturação produtiva]]
-  - [[D.02 Financeirização (pós-1980)]]
-  - [[D.04 Periodizações da crise]]
+  - [[D/D.01 Neoliberalismo e reestruturação produtiva]]
+  - [[D/D.02 Financeirização (pós-1980)]]
+  - [[D/D.04 Periodizações da crise]]
 ---
 
 # B.03 Mais-valor; TTSN
@@ -66,12 +66,12 @@ A tradição organiza-se em torno de uma tensão fundamental cuja preservação 
 ## Conexões
 
 ### ↑ Fundamentação
-- [[4 - Zettelkasten/B/B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]: o valor que se valoriza pela apropriação do trabalho excedente.
-- [[4 - Zettelkasten/B/B.02 Mercadoria; dinheiro; capital (circuitos)]]: o circuito D-M-D' cujo excedente é o mais-valor.
+- [[B/B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]: o valor que se valoriza pela apropriação do trabalho excedente.
+- [[B/B.02 Mercadoria; dinheiro; capital (circuitos)]]: o circuito D-M-D' cujo excedente é o mais-valor.
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/B/B.06 Reprodução ampliada (esquemas)]]: condições de reprodução em escala em que o mais-valor é apropriado e reinvestido.
-- [[4 - Zettelkasten/B/B.05 Ruptura metabólica — dedução e limites]]: a contradição ecológica articulada à crise de lucratividade pela tradição Foster-Magdoff.
+- [[B/B.06 Reprodução ampliada (esquemas)]]: condições de reprodução em escala em que o mais-valor é apropriado e reinvestido.
+- [[B/B.05 Ruptura metabólica — dedução e limites]]: a contradição ecológica articulada à crise de lucratividade pela tradição Foster-Magdoff.
 
 ### ↓ Manifestações concretas
 - [[2 - Source Material/BACKUP_2026-05-16/D/D.01 Neoliberalismo e reestruturação produtiva]]: a queda secular da produtividade e das taxas de lucro como pano de fundo histórico-estrutural.

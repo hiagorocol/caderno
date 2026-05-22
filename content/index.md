@@ -9,126 +9,126 @@
 ### A — Workflow & metodologia
 **Operações de infraestrutura e operações metodológicas da tese**
 
-- [[4 - Zettelkasten/A/A.01 Como funciona este sistema]]
-- [[4 - Zettelkasten/A/A.02 Glossário multilíngue (PT-EN-ES-DE)]]
-- [[4 - Zettelkasten/A/A.03 Método dialético]]
-- [[4 - Zettelkasten/A/A.04 Níveis de abstração]]
-- [[4 - Zettelkasten/A/A.05 Forschung e Darstellung]]
-- [[4 - Zettelkasten/A/A.06 Crítica imanente]]
-- [[4 - Zettelkasten/A/A.07 NML como matriz metodológica]]
+- [[A/A.01 Como funciona este sistema]]
+- [[A/A.02 Glossário multilíngue (PT-EN-ES-DE)]]
+- [[A/A.03 Método dialético]]
+- [[A/A.04 Níveis de abstração]]
+- [[A/A.05 Forschung e Darstellung]]
+- [[A/A.06 Crítica imanente]]
+- [[A/A.07 NML como matriz metodológica]]
 
 ---
 
 ### B — Determinações simples (Wertformanalyse)
 **Fundamentos da crítica da economia política → Objetivo Específico 1**
 
-- [[4 - Zettelkasten/B/B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]
-- [[4 - Zettelkasten/B/B.02 Mercadoria; dinheiro; capital (circuitos)]]
-- [[4 - Zettelkasten/B/B.03 Mais-valor; TTSN]]
-- [[4 - Zettelkasten/B/B.04 Metabolismo social (Stoffwechsel)]]
-- [[4 - Zettelkasten/B/B.05 Ruptura metabólica — dedução e limites]]
-- [[4 - Zettelkasten/B/B.06 Reprodução ampliada (esquemas)]]
-- [[4 - Zettelkasten/B/B.07 Expropriação como categoria]]
-- [[4 - Zettelkasten/B/B.90 Síntese B]]
-- [[4 - Zettelkasten/B/B.99 Índice B]]
+- [[B/B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]
+- [[B/B.02 Mercadoria; dinheiro; capital (circuitos)]]
+- [[B/B.03 Mais-valor; TTSN]]
+- [[B/B.04 Metabolismo social (Stoffwechsel)]]
+- [[B/B.05 Ruptura metabólica — dedução e limites]]
+- [[B/B.06 Reprodução ampliada (esquemas)]]
+- [[B/B.07 Expropriação como categoria]]
+- [[B/B.90 Síntese B]]
+- [[B/B.99 Índice B]]
 
 ---
 
 ### C — Formas sociais & mediações
 **Estado e forma jurídica como mediações constitutivas → Objetivo Específico 1**
 
-- [[4 - Zettelkasten/C/C.01 Forma jurídica, propriedade; contrato; personalidade]]
-- [[4 - Zettelkasten/C/C.02 Estado (escolas contemporâneas)]]
-- [[4 - Zettelkasten/C/C.03 Concorrência; preços de produção]]
-- [[4 - Zettelkasten/C/C.04 Dinheiro, crédito; finança como forma social]]
-- [[4 - Zettelkasten/C/C.05 Mercado mundial]]
-- [[4 - Zettelkasten/C/C.90 Síntese C]]
-- [[4 - Zettelkasten/C/C.99 Índice C]]
+- [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]]
+- [[C/C.02 Estado (escolas contemporâneas)]]
+- [[C/C.03 Concorrência; preços de produção]]
+- [[C/C.04 Dinheiro, crédito; finança como forma social]]
+- [[C/C.05 Mercado mundial]]
+- [[C/C.90 Síntese C]]
+- [[C/C.99 Índice C]]
 
 ---
 
 ### D — Configurações histórico-estruturais
 **Capitalismo pós-1980 e crise ecológica → Objetivo Específico 3**
 
-- [[4 - Zettelkasten/D/D.01 Neoliberalismo e reestruturação produtiva]]
-- [[4 - Zettelkasten/D/D.02 Financeirização (pós-1980)]]
-- [[4 - Zettelkasten/D/D.03 Reprimarização e neoextrativismo]]
-- [[4 - Zettelkasten/D/D.04 Periodizações da crise]]
-- [[4 - Zettelkasten/D/D.05 Centro–periferia (estrutura histórica)]]
-- [[4 - Zettelkasten/D/D.90 Síntese D]]
-- [[4 - Zettelkasten/D/D.99 Índice D]]
+- [[D/D.01 Neoliberalismo e reestruturação produtiva]]
+- [[D/D.02 Financeirização (pós-1980)]]
+- [[D/D.03 Reprimarização e neoextrativismo]]
+- [[D/D.04 Periodizações da crise]]
+- [[D/D.05 Centro–periferia (estrutura histórica)]]
+- [[D/D.90 Síntese D]]
+- [[D/D.99 Índice D]]
 
 ---
 
 ### E — Dispositivos jurídico-ambientais
 **Formas jurídicas concretas da governança ambiental → Objetivo Específico 5**
 
-- [[4 - Zettelkasten/E/E.1 Regulação estatal por comando-e-controle]]
-- [[4 - Zettelkasten/E/E.2 Mercantilização e instrumentos econômicos]]
-- [[4 - Zettelkasten/E/E.3 Governança corporativa e disclosure]]
-- [[4 - Zettelkasten/E/E.4 Judicialização e responsabilização]]
-- [[4 - Zettelkasten/E/E.5 Governança internacional e participação]]
-- [[4 - Zettelkasten/E/E.90 Síntese E]]
-- [[4 - Zettelkasten/E/E.99 Índice E]]
+- [[E/E.1 Regulação estatal por comando-e-controle]]
+- [[E/E.2 Mercantilização e instrumentos econômicos]]
+- [[E/E.3 Governança corporativa e disclosure]]
+- [[E/E.4 Judicialização e responsabilização]]
+- [[E/E.5 Governança internacional e participação]]
+- [[E/E.90 Síntese E]]
+- [[E/E.99 Índice E]]
 
 ---
 
 ### F — Domínios materiais da ruptura metabólica
 
-- [[4 - Zettelkasten/F/F.1 Território e recursos naturais]]
-- [[4 - Zettelkasten/F/F.2 Energia, carbono e clima]]
-- [[4 - Zettelkasten/F/F.3 Resíduos, poluição e urbanização]]
-- [[4 - Zettelkasten/F/F.4 Água como domínio material da desigualdade ecológica]]
-- [[4 - Zettelkasten/F/F.5 Cadeias alimentares e agricultura como domínio material da desigualdade ecológica]]
-- [[4 - Zettelkasten/F/F.90 Síntese F]]
-- [[4 - Zettelkasten/F/F.99 Índice F]]
+- [[F/F.1 Território e recursos naturais]]
+- [[F/F.2 Energia, carbono e clima]]
+- [[F/F.3 Resíduos, poluição e urbanização]]
+- [[F/F.4 Água como domínio material da desigualdade ecológica]]
+- [[F/F.5 Cadeias alimentares e agricultura como domínio material da desigualdade ecológica]]
+- [[F/F.90 Síntese F]]
+- [[F/F.99 Índice F]]
 
 ---
 
 ### G — Teorias da desigualdade ecológica
 **Cartografia crítica das tradições materialistas → Objetivo Específico 4**
 
-- [[4 - Zettelkasten/G/G.10 Ecofeminismos]]
-- [[4 - Zettelkasten/G/G.20 Racismo ambiental & justiça ambiental crítica]]
-- [[4 - Zettelkasten/G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]
-- [[4 - Zettelkasten/G/G.40 Modo de vida imperial & externalização]]
-- [[4 - Zettelkasten/G/G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]
-- [[4 - Zettelkasten/G/G.60 Ecologia decolonial & colonialismo ambiental]]
-- [[4 - Zettelkasten/G/G.70 Ecologismo dos pobres & conflitos territoriais]]
-- [[4 - Zettelkasten/G/G.80 Violência lenta & zonas de sacrifício]]
-- [[4 - Zettelkasten/G/G.90 Síntese G]]
-- [[4 - Zettelkasten/G/G.99 Índice G]]
+- [[G/G.10 Ecofeminismos]]
+- [[G/G.20 Racismo ambiental & justiça ambiental crítica]]
+- [[G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]
+- [[G/G.40 Modo de vida imperial & externalização]]
+- [[G/G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]
+- [[G/G.60 Ecologia decolonial & colonialismo ambiental]]
+- [[G/G.70 Ecologismo dos pobres & conflitos territoriais]]
+- [[G/G.80 Violência lenta & zonas de sacrifício]]
+- [[G/G.90 Síntese G]]
+- [[G/G.99 Índice G]]
 
 ---
 
 ### H — Dados & método empírico
 
-- [[4 - Zettelkasten/H/H.01 Evidências, indicadores empíricos, dados]]
-- [[4 - Zettelkasten/H/H.02 Corpus jurídico-documental (protocolo de extração)]]
-- [[4 - Zettelkasten/H/H.90 Síntese H]]
-- [[4 - Zettelkasten/H/H.99 Índice H]]
+- [[H/H.01 Evidências, indicadores empíricos, dados]]
+- [[H/H.02 Corpus jurídico-documental (protocolo de extração)]]
+- [[H/H.90 Síntese H]]
+- [[H/H.99 Índice H]]
 
 ---
 
 ### I — Escrita
 
-- [[4 - Zettelkasten/I/I.01 Mapa de argumentos]]
-- [[4 - Zettelkasten/I/I.02 Banco de sínteses e trechos]]
-- [[4 - Zettelkasten/I/I.90 Síntese I]]
-- [[4 - Zettelkasten/I/I.99 Índice I]]
+- [[I/I.01 Mapa de argumentos]]
+- [[I/I.02 Banco de sínteses e trechos]]
+- [[I/I.90 Síntese I]]
+- [[I/I.99 Índice I]]
 
 ---
 
 ### J — Mapa de capítulos da tese
 
-- [[4 - Zettelkasten/J/J.01 Capítulo 1]]
-- [[4 - Zettelkasten/J/J.02 Capítulo 2]]
-- [[4 - Zettelkasten/J/J.03 Capítulo 3]]
-- [[4 - Zettelkasten/J/J.04 Capítulo 4]]
-- [[4 - Zettelkasten/J/J.05 Capítulo 5]]
-- [[4 - Zettelkasten/J/J.06 Capítulo 6]]
-- [[J.99 Índice J]]
-- [[4 - Zettelkasten/J/J.A Apêndices]]
+- [[J/J.01 Capítulo 1]]
+- [[J/J.02 Capítulo 2]]
+- [[J/J.03 Capítulo 3]]
+- [[J/J.04 Capítulo 4]]
+- [[J/J.05 Capítulo 5]]
+- [[J/J.06 Capítulo 6]]
+- [[J/J.99 Índice J]]
+- [[J/J.A Apêndices]]
 
 ---
 

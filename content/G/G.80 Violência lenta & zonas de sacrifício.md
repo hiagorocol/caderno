@@ -6,23 +6,23 @@ status: rascunho
 data_criacao: 2026-05-09
 tags: [RamoV, violencia-lenta, zona-de-sacrificio, nixon, wastelanding, voyles, temporalidade, slow-death, climate-coloniality, dehm]
 conexoes_ascendentes:
-  - [[B.05 Ruptura metabólica — dedução e limites]]
-  - [[B.06 Reprodução ampliada (esquemas)]]
-  - [[D.04 Periodizações da crise]]
-  - [[D.05 Centro–periferia (estrutura histórica)]]
+  - [[B/B.05 Ruptura metabólica — dedução e limites]]
+  - [[B/B.06 Reprodução ampliada (esquemas)]]
+  - [[D/D.04 Periodizações da crise]]
+  - [[D/D.05 Centro–periferia (estrutura histórica)]]
 conexoes_relacionadas:
-  - [[G.10 Ecofeminismos]]
-  - [[G.20 Racismo ambiental & justiça ambiental crítica]]
-  - [[G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]
-  - [[G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]
-  - [[G.60 Ecologia decolonial & colonialismo ambiental]]
-  - [[G.70 Ecologismo dos pobres & conflitos territoriais]]
+  - [[G/G.10 Ecofeminismos]]
+  - [[G/G.20 Racismo ambiental & justiça ambiental crítica]]
+  - [[G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]
+  - [[G/G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]
+  - [[G/G.60 Ecologia decolonial & colonialismo ambiental]]
+  - [[G/G.70 Ecologismo dos pobres & conflitos territoriais]]
 conexoes_descendentes:
-  - [[E.4 Judicialização e responsabilização]]
-  - [[E.5 Governança internacional e participação]]
-  - [[F.2 Energia, carbono e clima]]
-  - [[F.3 Resíduos, poluição e urbanização]]
-  - [[H.01 Evidências, indicadores empíricos, dados]]
+  - [[E/E.4 Judicialização e responsabilização]]
+  - [[E/E.5 Governança internacional e participação]]
+  - [[F/F.2 Energia, carbono e clima]]
+  - [[F/F.3 Resíduos, poluição e urbanização]]
+  - [[H/H.01 Evidências, indicadores empíricos, dados]]
 ---
 
 # G.80 Violência lenta & zonas de sacrifício
@@ -82,25 +82,25 @@ A articulação da vertente com as quatro problemáticas do capítulo 3 (J.03) �
 ## Conexões
 
 ### ↑ Fundamentação
-- [[4 - Zettelkasten/B/B.05 Ruptura metabólica — dedução e limites]]: a ruptura metabólica em sua dimensão temporal estendida.
-- [[4 - Zettelkasten/B/B.06 Reprodução ampliada (esquemas)]]: a reprodução cuja temporalidade longa articula a violência lenta.
-- [[4 - Zettelkasten/D/D.04 Periodizações da crise]]: a periodização da crise cuja face temporal estendida articula G.80.
-- [[4 - Zettelkasten/D/D.05 Centro–periferia (estrutura histórica)]]: a estrutura centro-periferia cuja face temporal é tematizada.
+- [[B/B.05 Ruptura metabólica — dedução e limites]]: a ruptura metabólica em sua dimensão temporal estendida.
+- [[B/B.06 Reprodução ampliada (esquemas)]]: a reprodução cuja temporalidade longa articula a violência lenta.
+- [[D/D.04 Periodizações da crise]]: a periodização da crise cuja face temporal estendida articula G.80.
+- [[D/D.05 Centro–periferia (estrutura histórica)]]: a estrutura centro-periferia cuja face temporal é tematizada.
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/G/G.10 Ecofeminismos]]: intensificação temporal do trabalho reprodutivo em contextos de degradação.
-- [[4 - Zettelkasten/G/G.20 Racismo ambiental & justiça ambiental crítica]]: zonas de sacrifício racializadas.
-- [[G.30 Imperialismo ecológico & troca ecologicamente desigual]]: temporalidade longa das transferências.
-- [[G.50 Justiça climática]]: violência lenta climática e adiamento da responsabilidade.
-- [[4 - Zettelkasten/G/G.60 Ecologia decolonial & colonialismo ambiental]]: continuidade colonial como temporalidade longa.
-- [[4 - Zettelkasten/G/G.70 Ecologismo dos pobres & conflitos territoriais]]: face temporal e territorial dos conflitos.
+- [[G/G.10 Ecofeminismos]]: intensificação temporal do trabalho reprodutivo em contextos de degradação.
+- [[G/G.20 Racismo ambiental & justiça ambiental crítica]]: zonas de sacrifício racializadas.
+- [[G/G.30 Imperialismo ecológico & troca ecologicamente desigual]]: temporalidade longa das transferências.
+- [[G/G.50 Justiça climática]]: violência lenta climática e adiamento da responsabilidade.
+- [[G/G.60 Ecologia decolonial & colonialismo ambiental]]: continuidade colonial como temporalidade longa.
+- [[G/G.70 Ecologismo dos pobres & conflitos territoriais]]: face temporal e territorial dos conflitos.
 
 ### ↓ Manifestações concretas
-- [[4 - Zettelkasten/E/E.4 Judicialização e responsabilização]]: dificuldade jurídica de constituição da causalidade na violência lenta (Mariana, Brumadinho, Cubatão).
-- [[4 - Zettelkasten/E/E.5 Governança internacional e participação]]: REDD+ como adiamento indefinido da responsabilidade (Dehm).
-- [[4 - Zettelkasten/F/F.2 Energia, carbono e clima]]: violência lenta climática.
-- [[4 - Zettelkasten/F/F.3 Resíduos, poluição e urbanização]]: violência lenta da poluição química e das zonas de sacrifício.
-- [[4 - Zettelkasten/H/H.01 Evidências, indicadores empíricos, dados]]: dados sobre temporalidade da degradação e mortalidade desigual.
+- [[E/E.4 Judicialização e responsabilização]]: dificuldade jurídica de constituição da causalidade na violência lenta (Mariana, Brumadinho, Cubatão).
+- [[E/E.5 Governança internacional e participação]]: REDD+ como adiamento indefinido da responsabilidade (Dehm).
+- [[F/F.2 Energia, carbono e clima]]: violência lenta climática.
+- [[F/F.3 Resíduos, poluição e urbanização]]: violência lenta da poluição química e das zonas de sacrifício.
+- [[H/H.01 Evidências, indicadores empíricos, dados]]: dados sobre temporalidade da degradação e mortalidade desigual.
 
 ## Lacunas e referências a confirmar
 

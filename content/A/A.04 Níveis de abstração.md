@@ -6,19 +6,19 @@ status: rascunho
 data_criacao: 2026-05-15
 tags: [A, metodo, niveis-de-abstracao, abstracao-determinada, darstellung, NLM, wertformanalyse]
 conexoes_ascendentes:
-  - "[[A.01]]"
-  - "[[A.02]]"
-  - "[[A.03]]"
+  - "[[A/A.01]]"
+  - "[[A/A.02]]"
+  - "[[A/A.03]]"
 conexoes_relacionadas:
-  - "[[B.01]]"
-  - "[[B.05]]"
-  - "[[B.06]]"
-  - "[[B.90]]"
+  - "[[B/B.01]]"
+  - "[[B/B.05]]"
+  - "[[B/B.06]]"
+  - "[[B/B.90]]"
 conexoes_descendentes:
-  - "[[C.01]]"
-  - "[[C.02]]"
-  - "[[D.04]]"
-  - "[[E.90]]"
+  - "[[C/C.01]]"
+  - "[[C/C.02]]"
+  - "[[D/D.04]]"
+  - "[[E/E.90]]"
 ---
 
 # A.04 Níveis de abstração
@@ -63,20 +63,20 @@ A reflexão sobre níveis de abstração organiza-se em torno de três tensões 
 ## Conexões
 
 ### ↑ Fundamentação
-- [[4 - Zettelkasten/A/A.01 Como funciona este sistema]]: o workflow operacional do Zettelkasten que materializa, no cotidiano da pesquisa, o movimento entre níveis de abstração.
-- [[4 - Zettelkasten/A/A.02 Glossário multilíngue (PT-EN-ES-DE)]]: o vocabulário técnico em quatro línguas que estabiliza a tradução das categorias entre os níveis.
-- [[4 - Zettelkasten/A/A.03 Método dialético]]: a operação metodológica geral cuja face de organização dos níveis é tematizada aqui.
+- [[A/A.01 Como funciona este sistema]]: o workflow operacional do Zettelkasten que materializa, no cotidiano da pesquisa, o movimento entre níveis de abstração.
+- [[A/A.02 Glossário multilíngue (PT-EN-ES-DE)]]: o vocabulário técnico em quatro línguas que estabiliza a tradução das categorias entre os níveis.
+- [[A/A.03 Método dialético]]: a operação metodológica geral cuja face de organização dos níveis é tematizada aqui.
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/B/B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]: a forma-valor como ponto de partida do nível lógico-categorial e momento da determinação reflexiva subsequente.
-- [[4 - Zettelkasten/B/B.05 Ruptura metabólica — dedução e limites]]: a operação concreta de dedução categorial que articula nível lógico-categorial e nível histórico-concreto.
-- [[4 - Zettelkasten/B/B.06 Reprodução ampliada (esquemas)]]: a reprodução ampliada como categoria-ponte que articula as quatro faces da reprodução nos diferentes níveis.
-- [[4 - Zettelkasten/B/B.90 Síntese B]]: a síntese do bloco B em que a organização do nível lógico-categorial é sistematizada.
+- [[B/B.01 Valor; valor de uso × valor de troca; trabalho abstrato]]: a forma-valor como ponto de partida do nível lógico-categorial e momento da determinação reflexiva subsequente.
+- [[B/B.05 Ruptura metabólica — dedução e limites]]: a operação concreta de dedução categorial que articula nível lógico-categorial e nível histórico-concreto.
+- [[B/B.06 Reprodução ampliada (esquemas)]]: a reprodução ampliada como categoria-ponte que articula as quatro faces da reprodução nos diferentes níveis.
+- [[B/B.90 Síntese B]]: a síntese do bloco B em que a organização do nível lógico-categorial é sistematizada.
 
 ### ↓ Manifestações concretas
-- [[4 - Zettelkasten/C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: a forma jurídica como mediação categorialmente coextensiva à forma-valor, com momento histórico-genético irredutível.
-- [[4 - Zettelkasten/C/C.02 Estado (escolas contemporâneas)]]: o Estado capitalista como mediação que articula nível lógico-categorial (derivação) e nível histórico-concreto (formações sociais específicas).
-- [[4 - Zettelkasten/D/D.04 Periodizações da crise]]: a periodização histórica como articulação entre dialética categorial e história concreta.
-- [[4 - Zettelkasten/E/E.90 Síntese E]]: a síntese do bloco E em que os dispositivos jurídico-ambientais são apreendidos no nível histórico-concreto.
-- [[4 - Zettelkasten/F/F.90 Síntese F]]: a síntese do bloco F em que os domínios materiais operam como concreto pensado articulado às mediações.
-- [[4 - Zettelkasten/G/G.90 Síntese G]]: a síntese do bloco G em que as teorias críticas da desigualdade ecológica atravessam dialeticamente os três níveis.
+- [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: a forma jurídica como mediação categorialmente coextensiva à forma-valor, com momento histórico-genético irredutível.
+- [[C/C.02 Estado (escolas contemporâneas)]]: o Estado capitalista como mediação que articula nível lógico-categorial (derivação) e nível histórico-concreto (formações sociais específicas).
+- [[D/D.04 Periodizações da crise]]: a periodização histórica como articulação entre dialética categorial e história concreta.
+- [[E/E.90 Síntese E]]: a síntese do bloco E em que os dispositivos jurídico-ambientais são apreendidos no nível histórico-concreto.
+- [[F/F.90 Síntese F]]: a síntese do bloco F em que os domínios materiais operam como concreto pensado articulado às mediações.
+- [[G/G.90 Síntese G]]: a síntese do bloco G em que as teorias críticas da desigualdade ecológica atravessam dialeticamente os três níveis.

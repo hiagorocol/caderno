@@ -6,23 +6,23 @@ status: rascunho
 data_criacao: 2026-05-09
 tags: [RamoIII, governanca-corporativa, disclosure, certificacao, ESG, due-diligence, cadeias-globais-de-valor, greenwashing]
 conexoes_ascendentes:
-  - [[C.01 Forma jurídica, propriedade; contrato; personalidade]]
-  - [[C.04 Dinheiro, crédito; finança como forma social]]
-  - [[C.05 Mercado mundial]]
-  - [[D.01 Neoliberalismo e reestruturação produtiva]]
-  - [[D.02 Financeirização (pós-1980)]]
+  - [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]]
+  - [[C/C.04 Dinheiro, crédito; finança como forma social]]
+  - [[C/C.05 Mercado mundial]]
+  - [[D/D.01 Neoliberalismo e reestruturação produtiva]]
+  - [[D/D.02 Financeirização (pós-1980)]]
 conexoes_relacionadas:
-  - [[E.1 Regulação estatal por comando-e-controle]]
-  - [[E.2 Mercantilização e instrumentos econômicos]]
-  - [[E.4 Judicialização e responsabilização]]
-  - [[E.5 Governança internacional e participação]]
+  - [[E/E.1 Regulação estatal por comando-e-controle]]
+  - [[E/E.2 Mercantilização e instrumentos econômicos]]
+  - [[E/E.4 Judicialização e responsabilização]]
+  - [[E/E.5 Governança internacional e participação]]
 conexoes_descendentes:
-  - [[F.1 Território e recursos naturais]]
-  - [[F.2 Energia, carbono e clima]]
-  - [[F.3 Resíduos, poluição e urbanização]]
-  - [[G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]
-  - [[G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]
-  - [[H.02 Corpus jurídico-documental (protocolo de extração)]]
+  - [[F/F.1 Território e recursos naturais]]
+  - [[F/F.2 Energia, carbono e clima]]
+  - [[F/F.3 Resíduos, poluição e urbanização]]
+  - [[G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]
+  - [[G/G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]
+  - [[H/H.02 Corpus jurídico-documental (protocolo de extração)]]
 ---
 
 # E.3 Governança corporativa e disclosure
@@ -80,22 +80,22 @@ A tensão preservada na nota é tripla. Primeiro, governança corporativa como c
 ## Conexões
 
 ### ↑ Fundamentação
-- [[4 - Zettelkasten/C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: a forma jurídica não-estatal e a homologia certificação/forma-mercadoria.
-- [[4 - Zettelkasten/C/C.04 Dinheiro, crédito; finança como forma social]]: a finança cuja face contemporânea exige *disclosure* padronizado.
-- [[4 - Zettelkasten/C/C.05 Mercado mundial]]: as cadeias globais de valor cuja governança o dispositivo organiza.
-- [[4 - Zettelkasten/D/D.01 Neoliberalismo e reestruturação produtiva]]: a fragmentação produtiva e a hegemonia neoliberal como condições históricas do dispositivo.
-- [[4 - Zettelkasten/D/D.02 Financeirização (pós-1980)]]: a financeirização cuja face de divulgação climática é o TCFD.
+- [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: a forma jurídica não-estatal e a homologia certificação/forma-mercadoria.
+- [[C/C.04 Dinheiro, crédito; finança como forma social]]: a finança cuja face contemporânea exige *disclosure* padronizado.
+- [[C/C.05 Mercado mundial]]: as cadeias globais de valor cuja governança o dispositivo organiza.
+- [[D/D.01 Neoliberalismo e reestruturação produtiva]]: a fragmentação produtiva e a hegemonia neoliberal como condições históricas do dispositivo.
+- [[D/D.02 Financeirização (pós-1980)]]: a financeirização cuja face de divulgação climática é o TCFD.
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/E/E.1 Regulação estatal por comando-e-controle]]: a base regulatória sobre a qual a governança privada se articula ou sobre cuja ausência se institui.
-- [[4 - Zettelkasten/E/E.2 Mercantilização e instrumentos econômicos]]: certificação como condição da circulação de produtos sustentáveis em mercados.
-- [[4 - Zettelkasten/E/E.4 Judicialização e responsabilização]]: litigância climática contra empresas opera frequentemente sobre o descumprimento de compromissos de *disclosure*.
-- [[4 - Zettelkasten/E/E.5 Governança internacional e participação]]: os regimes internacionais (Acordo de Paris, biodiversidade) articulam-se à governança privada.
+- [[E/E.1 Regulação estatal por comando-e-controle]]: a base regulatória sobre a qual a governança privada se articula ou sobre cuja ausência se institui.
+- [[E/E.2 Mercantilização e instrumentos econômicos]]: certificação como condição da circulação de produtos sustentáveis em mercados.
+- [[E/E.4 Judicialização e responsabilização]]: litigância climática contra empresas opera frequentemente sobre o descumprimento de compromissos de *disclosure*.
+- [[E/E.5 Governança internacional e participação]]: os regimes internacionais (Acordo de Paris, biodiversidade) articulam-se à governança privada.
 
 ### ↓ Manifestações concretas
-- [[4 - Zettelkasten/F/F.1 Território e recursos naturais]]: certificação fundiária e cadeias de *commodities* como apropriação territorial mediada.
-- [[4 - Zettelkasten/F/F.2 Energia, carbono e clima]]: TCFD e ISSB como dispositivos da financeirização climática.
-- [[4 - Zettelkasten/F/F.3 Resíduos, poluição e urbanização]]: padrões corporativos de gestão de resíduos e emissões industriais.
-- [[4 - Zettelkasten/G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]: efeitos extraterritoriais da regulação europeia sobre o Sul global.
-- [[4 - Zettelkasten/G/G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]: *greenwashing* corporativo como modo de evasão da responsabilidade climática.
-- [[4 - Zettelkasten/H/H.02 Corpus jurídico-documental (protocolo de extração)]]: corpus normativo (CSRD, CSDDD, EUDR, padrões FSC/RSPO/MSC).
+- [[F/F.1 Território e recursos naturais]]: certificação fundiária e cadeias de *commodities* como apropriação territorial mediada.
+- [[F/F.2 Energia, carbono e clima]]: TCFD e ISSB como dispositivos da financeirização climática.
+- [[F/F.3 Resíduos, poluição e urbanização]]: padrões corporativos de gestão de resíduos e emissões industriais.
+- [[G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]: efeitos extraterritoriais da regulação europeia sobre o Sul global.
+- [[G/G.50 Justiça climática (responsabilidades diferenciadas; perdas & danos)]]: *greenwashing* corporativo como modo de evasão da responsabilidade climática.
+- [[H/H.02 Corpus jurídico-documental (protocolo de extração)]]: corpus normativo (CSRD, CSDDD, EUDR, padrões FSC/RSPO/MSC).

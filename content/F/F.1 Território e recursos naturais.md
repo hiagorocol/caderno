@@ -6,28 +6,28 @@ status: rascunho
 data_criacao: 2026-05-09
 tags: [RamoIV, territorio, land-grabbing, green-grabbing, renda-da-terra, mineracao, agronegocio, ruptura-metabolica]
 conexoes_ascendentes:
-  - [[B.05 Ruptura metabólica — dedução e limites]]
-  - [[B.06 Reprodução ampliada (esquemas)]]
-  - [[C.01 Forma jurídica, propriedade; contrato; personalidade]]
-  - [[C.03 Concorrência; preços de produção]]
-  - [[D.03 Reprimarização e neoextrativismo]]
-  - [[D.05 Centro–periferia (estrutura histórica)]]
+  - [[B/B.05 Ruptura metabólica — dedução e limites]]
+  - [[B/B.06 Reprodução ampliada (esquemas)]]
+  - [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]]
+  - [[C/C.03 Concorrência; preços de produção]]
+  - [[D/D.03 Reprimarização e neoextrativismo]]
+  - [[D/D.05 Centro–periferia (estrutura histórica)]]
 conexoes_relacionadas:
-  - [[F.2 Energia, carbono e clima]]
-  - [[F.3 Resíduos, poluição e urbanização]]
-  - [[F.4 Água como domínio material da desigualdade ecológica]]
-  - [[F.5 Cadeias alimentares e agricultura como domínio material da desigualdade ecológica]]
+  - [[F/F.2 Energia, carbono e clima]]
+  - [[F/F.3 Resíduos, poluição e urbanização]]
+  - [[F/F.4 Água como domínio material da desigualdade ecológica]]
+  - [[F/F.5 Cadeias alimentares e agricultura como domínio material da desigualdade ecológica]]
 conexoes_descendentes:
-  - [[E.1 Regulação estatal por comando-e-controle]]
-  - [[E.2 Mercantilização e instrumentos econômicos]]
-  - [[E.4 Judicialização e responsabilização]]
-  - [[E.5 Governança internacional e participação]]
-  - [[G.20 Racismo ambiental & justiça ambiental crítica]]
-  - [[G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]
-  - [[G.60 Ecologia decolonial & colonialismo ambiental]]
-  - [[G.70 Ecologismo dos pobres & conflitos territoriais]]
-  - [[H.01 Evidências, indicadores empíricos, dados]]
-  - [[H.02 Corpus jurídico-documental (protocolo de extração)]]
+  - [[E/E.1 Regulação estatal por comando-e-controle]]
+  - [[E/E.2 Mercantilização e instrumentos econômicos]]
+  - [[E/E.4 Judicialização e responsabilização]]
+  - [[E/E.5 Governança internacional e participação]]
+  - [[G/G.20 Racismo ambiental & justiça ambiental crítica]]
+  - [[G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]
+  - [[G/G.60 Ecologia decolonial & colonialismo ambiental]]
+  - [[G/G.70 Ecologismo dos pobres & conflitos territoriais]]
+  - [[H/H.01 Evidências, indicadores empíricos, dados]]
+  - [[H/H.02 Corpus jurídico-documental (protocolo de extração)]]
 ---
 
 # F.1 Território e recursos naturais
@@ -94,27 +94,27 @@ A tensão preservada na nota é tripla. Primeiro, o território como recurso nat
 ## Conexões
 
 ### ↑ Fundamentação
-- [[4 - Zettelkasten/B/B.05 Ruptura metabólica — dedução e limites]]: a ruptura cuja manifestação concreta no domínio territorial é tematizada aqui.
-- [[4 - Zettelkasten/B/B.06 Reprodução ampliada (esquemas)]]: a reprodução cuja base territorial é o substrato em questão.
-- [[4 - Zettelkasten/C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: a propriedade fundiária como manifestação concreta da forma jurídica.
-- [[4 - Zettelkasten/C/C.03 Concorrência; preços de produção]]: a teoria da renda da terra cuja manifestação contemporânea articula F.1.
-- [[4 - Zettelkasten/D/D.03 Reprimarização e neoextrativismo]]: a reprimarização cuja base territorial é tematizada.
-- [[4 - Zettelkasten/D/D.05 Centro–periferia (estrutura histórica)]]: a estrutura centro-periferia cuja base territorial é o substrato brasileiro.
+- [[B/B.05 Ruptura metabólica — dedução e limites]]: a ruptura cuja manifestação concreta no domínio territorial é tematizada aqui.
+- [[B/B.06 Reprodução ampliada (esquemas)]]: a reprodução cuja base territorial é o substrato em questão.
+- [[C/C.01 Forma jurídica, propriedade; contrato; personalidade]]: a propriedade fundiária como manifestação concreta da forma jurídica.
+- [[C/C.03 Concorrência; preços de produção]]: a teoria da renda da terra cuja manifestação contemporânea articula F.1.
+- [[D/D.03 Reprimarização e neoextrativismo]]: a reprimarização cuja base territorial é tematizada.
+- [[D/D.05 Centro–periferia (estrutura histórica)]]: a estrutura centro-periferia cuja base territorial é o substrato brasileiro.
 
 ### ↔ Relacionadas
-- [[4 - Zettelkasten/F/F.2 Energia, carbono e clima]]: o domínio material articulado a outro substrato (energético-climático).
-- [[4 - Zettelkasten/F/F.3 Resíduos, poluição e urbanização]]: o domínio material articulado à face urbana e industrial.
-- [[4 - Zettelkasten/F/F.4 Água como domínio material da desigualdade ecológica]]: o domínio material hídrico em articulação direta.
-- [[4 - Zettelkasten/F/F.5 Cadeias alimentares e agricultura como domínio material da desigualdade ecológica]]: o domínio material agroalimentar em articulação direta.
+- [[F/F.2 Energia, carbono e clima]]: o domínio material articulado a outro substrato (energético-climático).
+- [[F/F.3 Resíduos, poluição e urbanização]]: o domínio material articulado à face urbana e industrial.
+- [[F/F.4 Água como domínio material da desigualdade ecológica]]: o domínio material hídrico em articulação direta.
+- [[F/F.5 Cadeias alimentares e agricultura como domínio material da desigualdade ecológica]]: o domínio material agroalimentar em articulação direta.
 
 ### ↓ Manifestações concretas
-- [[4 - Zettelkasten/E/E.1 Regulação estatal por comando-e-controle]]: licenciamento de empreendimentos e regularização fundiária como dispositivos.
-- [[4 - Zettelkasten/E/E.2 Mercantilização e instrumentos econômicos]]: PSA, REDD+, *green grabbing* como dispositivos operando sobre território.
-- [[4 - Zettelkasten/E/E.4 Judicialização e responsabilização]]: conflitos fundiários e mineração como objeto de litigância.
-- [[4 - Zettelkasten/E/E.5 Governança internacional e participação]]: meta 30x30, regime de biodiversidade, governança internacional da terra.
-- [[4 - Zettelkasten/G/G.20 Racismo ambiental & justiça ambiental crítica]]: distribuição racializada do risco territorial.
-- [[4 - Zettelkasten/G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]: troca ecologicamente desigual e *land grabbing* internacional.
-- [[4 - Zettelkasten/G/G.60 Ecologia decolonial & colonialismo ambiental]]: território como cosmologia indígena versus território como propriedade moderna.
-- [[4 - Zettelkasten/G/G.70 Ecologismo dos pobres & conflitos territoriais]]: ecologia política latino-americana e conflitos territoriais.
-- [[4 - Zettelkasten/H/H.01 Evidências, indicadores empíricos, dados]]: dados sobre desmatamento, conflitos territoriais, defensores ambientais.
-- [[4 - Zettelkasten/H/H.02 Corpus jurídico-documental (protocolo de extração)]]: legislação fundiária brasileira, Convenção 169 OIT, regularização amazônica.
+- [[E/E.1 Regulação estatal por comando-e-controle]]: licenciamento de empreendimentos e regularização fundiária como dispositivos.
+- [[E/E.2 Mercantilização e instrumentos econômicos]]: PSA, REDD+, *green grabbing* como dispositivos operando sobre território.
+- [[E/E.4 Judicialização e responsabilização]]: conflitos fundiários e mineração como objeto de litigância.
+- [[E/E.5 Governança internacional e participação]]: meta 30x30, regime de biodiversidade, governança internacional da terra.
+- [[G/G.20 Racismo ambiental & justiça ambiental crítica]]: distribuição racializada do risco territorial.
+- [[G/G.30 Imperialismo ecológico & troca ecologicamente desigual (Norte-Sul)]]: troca ecologicamente desigual e *land grabbing* internacional.
+- [[G/G.60 Ecologia decolonial & colonialismo ambiental]]: território como cosmologia indígena versus território como propriedade moderna.
+- [[G/G.70 Ecologismo dos pobres & conflitos territoriais]]: ecologia política latino-americana e conflitos territoriais.
+- [[H/H.01 Evidências, indicadores empíricos, dados]]: dados sobre desmatamento, conflitos territoriais, defensores ambientais.
+- [[H/H.02 Corpus jurídico-documental (protocolo de extração)]]: legislação fundiária brasileira, Convenção 169 OIT, regularização amazônica.
